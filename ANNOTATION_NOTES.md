@@ -268,4 +268,3 @@ See `MANIFEST.md` for full corpus versioning contract and SHA256.
 5. **NTSB-only** - no cross-agency generalization (ASRS, EASA not included)
 6. **Refusal definition** - 4 cases (8%) reflect NTSB's "undetermined" PC, not system's natural failure modes
 ```
----
