@@ -1,0 +1,6 @@
+Category,Count,Share
+"TP: correct factor, correct report_id",1,0.1%
+FP: hallucinated (report_id not in retrieved),25,2.7%
+"FP: lexical (right report, wrong factor name)",165,17.6%
+FN: retrieval miss (report not retrieved),632,67.5%
+"FN: extraction miss (report retrieved, factor not extracted)",113,12.1%

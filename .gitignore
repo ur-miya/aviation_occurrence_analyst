@@ -1,0 +1,33 @@
+# Secrets 
+.env
+.env.local
+*.key
+.venv/
+
+# Large source data 
+data/final_reports_2016-23_cons_2024-12-24.csv
+data/corpus/
+*.csv.gz
+
+# Heavy index caches (rebuilt on run) 
+outputs/index/
+outputs/b0/index/
+outputs/b1/index/
+outputs/sanity
+outputs/sanity_v2
+outputs/sanity_v3
+*.pkl
+*.faiss
+
+# Python / Jupyter 
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Some extra tests
+data/corpus_manifest.json
+scripts/evaluate_b1_only.py
+scripts/inspect_b1_predictions.py
+scripts/test_extractions.py 
+

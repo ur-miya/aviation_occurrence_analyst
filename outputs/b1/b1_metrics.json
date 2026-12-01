@@ -1,0 +1,215 @@
+{
+  "answer": {
+    "attributed_f1": {
+      "count": 50,
+      "mean": 0.0817391304347826,
+      "std": 0.2710533956423069
+    },
+    "attribution_breakdown": {
+      "QUERY": 26,
+      "invalid_report": 0,
+      "specific_report": 180
+    },
+    "hallucinated_recommendation_rate": {
+      "count": 2,
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "latency_ms": {
+      "count": 50,
+      "mean": 5347.1851444244385,
+      "std": 794.3426879965504
+    },
+    "refusal_accuracy": {
+      "count": 4,
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "pipeline": "b1",
+  "retrieval": {
+    "metrics": {
+      "binary_ndcg_at_k": {
+        "count": 46,
+        "mean": 0.13421030615943197,
+        "std": 0.20811709641960638
+      },
+      "by_aircraft_category_binary_ndcg_at_k": {
+        "AIR": {
+          "count": 36,
+          "mean": 0.12340815293263341,
+          "std": 0.20519980129289994
+        },
+        "GYRO": {
+          "count": 2,
+          "mean": 0.3183412193664158,
+          "std": 0.3183412193664158
+        },
+        "HELI": {
+          "count": 4,
+          "mean": 0.1759795222585337,
+          "std": 0.19455268203918424
+        },
+        "PPAR": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "UNMANNED": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "WSFT": {
+          "count": 2,
+          "mean": 0.19519002499605084,
+          "std": 0.0
+        }
+      },
+      "by_aircraft_category_recall_at_k": {
+        "AIR": {
+          "count": 36,
+          "mean": 0.13472222222222222,
+          "std": 0.22513284829787955
+        },
+        "GYRO": {
+          "count": 2,
+          "mean": 0.25,
+          "std": 0.25
+        },
+        "HELI": {
+          "count": 4,
+          "mean": 0.16666666666666666,
+          "std": 0.16666666666666666
+        },
+        "PPAR": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "UNMANNED": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "WSFT": {
+          "count": 2,
+          "mean": 0.25,
+          "std": 0.0
+        }
+      },
+      "by_phase_binary_ndcg_at_k": {
+        "Approach": {
+          "count": 4,
+          "mean": 0.07402047774146632,
+          "std": 0.12820722824874084
+        },
+        "Emergency Descent": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "Enroute": {
+          "count": 11,
+          "mean": 0.17233497471800055,
+          "std": 0.25076211115374364
+        },
+        "Initial Climb": {
+          "count": 4,
+          "mean": 0.3170086976885609,
+          "std": 0.2655721409318427
+        },
+        "Landing": {
+          "count": 13,
+          "mean": 0.12458265543765533,
+          "std": 0.19166500310597498
+        },
+        "Maneuvering": {
+          "count": 7,
+          "mean": 0.12844401629002652,
+          "std": 0.16813780147116467
+        },
+        "Standing": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "Takeoff": {
+          "count": 5,
+          "mean": 0.03903800499921017,
+          "std": 0.07807600999842033
+        }
+      },
+      "by_phase_recall_at_k": {
+        "Approach": {
+          "count": 4,
+          "mean": 0.08333333333333333,
+          "std": 0.14433756729740643
+        },
+        "Emergency Descent": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "Enroute": {
+          "count": 11,
+          "mean": 0.20606060606060606,
+          "std": 0.2957845864466752
+        },
+        "Initial Climb": {
+          "count": 4,
+          "mean": 0.3125,
+          "std": 0.2724311839712921
+        },
+        "Landing": {
+          "count": 13,
+          "mean": 0.11538461538461539,
+          "std": 0.15858098560067926
+        },
+        "Maneuvering": {
+          "count": 7,
+          "mean": 0.13095238095238096,
+          "std": 0.15338212769910864
+        },
+        "Standing": {
+          "count": 1,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "Takeoff": {
+          "count": 5,
+          "mean": 0.05,
+          "std": 0.1
+        }
+      },
+      "leakage_subset": {
+        "binary_ndcg_at_k": {
+          "count": 17,
+          "mean": 0.24952319794834482,
+          "std": 0.25988239169419824
+        },
+        "recall_at_k": {
+          "count": 17,
+          "mean": 0.2656862745098039,
+          "std": 0.2756733045787396
+        }
+      },
+      "recall_at_k": {
+        "count": 46,
+        "mean": 0.14166666666666666,
+        "std": 0.21629706491271458
+      }
+    },
+    "notes": [
+      "graded nDCG@5: skipped (no graded_labels.json)"
+    ],
+    "sanity": {
+      "eligible_records": 46,
+      "excluded_records": 4,
+      "golden_records": 50,
+      "missing_relevant_ids": [],
+      "refusal_records": 4,
+      "unique_relevant_ids": 165
+    }
+  }
+}
