@@ -9,7 +9,8 @@ from aviation_b1.llm import LLMClient
 from .index import build_index
 from .tools import ReportTools
 from .models import Response
-from .prompts import build_prompt
+from .prompts import build_prompt, build_repair_prompt
+from pydantic import ValidationError
 from .citations import verify
 from .tracing import append_jsonl
 
@@ -93,6 +94,9 @@ def run(
     tracepath = out / "v1_traces.jsonl"
 
     for path in (predpath, tracepath):
+        if path.exists():
+            raise FileExistsError(f"Choose a new output directory: {path}")
+    for path in (predpath, tracepath):
         path.write_text("", encoding="utf-8")
 
     for number, record in enumerate(records, start=1):
@@ -158,6 +162,11 @@ def run(
                 hit["score"] for hit in hits
             ],
             "schema_valid": False,
+            "repair_attempted": False,
+            "repair_success": False,
+            "llm_calls": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
             "raw_json_valid": False,
             "format_normalized": False,
             "final_schema_valid": False,
@@ -200,47 +209,49 @@ def run(
             ]
         }
 
+        trace["llm_calls"] = []
+
+        def call_model(call_prompt, stage):
+            call = {"stage": stage, "prompt": call_prompt,
+                    "model": config.llm_model,
+                    "temperature": config.llm_temperature,
+                    "max_tokens": config.llm_max_tokens}
+            trace["llm_calls"].append(call)
+            prediction["llm_calls"] += 1
+            t0 = time.perf_counter()
+            try:
+                result = llm.chat(call_prompt, temperature=config.llm_temperature,
+                                  max_tokens=config.llm_max_tokens, enable_thinking=False)
+                call.update(asdict(result))
+                prediction["prompt_tokens"] += result.prompt_tokens
+                prediction["completion_tokens"] += result.completion_tokens
+                return result
+            except Exception as error:
+                call["error"] = str(error)
+                raise
+            finally:
+                call["wall_latency_ms"] = (time.perf_counter() - t0) * 1000
+
         try:
-            result = llm.chat(
-                prompt,
-                temperature=config.llm_temperature,
-                max_tokens=config.llm_max_tokens,
-                enable_thinking=False
-            )
-
+            result = call_model(prompt, "initial")
             trace.update(asdict(result))
-
-            prediction["prompt_tokens"] = (
-                result.prompt_tokens
-            )
-
-            prediction["completion_tokens"] = (
-                result.completion_tokens
-            )
-
-            # Measure raw JSON compliance.
             try:
                 json.loads(result.text)
                 prediction["raw_json_valid"] = True
-
             except json.JSONDecodeError:
                 pass
-
-            # Remove harmless formatting only.
-            cleaned_text = clean_json_response(
-                result.text
-            )
-
-            prediction["format_normalized"] = (
-                cleaned_text != result.text.strip()
-            )
-
-            # Strict schema validation.
-            response = Response.model_validate_json(
-                cleaned_text
-            )
-
-            prediction["schema_valid"] = True
+            cleaned_text = clean_json_response(result.text)
+            prediction["format_normalized"] = cleaned_text != result.text.strip()
+            try:
+                response = Response.model_validate_json(cleaned_text)
+                prediction["schema_valid"] = True
+            except ValidationError as error:
+                prediction["initial_validation_error"] = str(error)
+                prediction["repair_attempted"] = True
+                repair_prompt = build_repair_prompt(prompt, result.text, str(error))
+                repaired = call_model(repair_prompt, "repair")
+                response = Response.model_validate_json(clean_json_response(repaired.text))
+                prediction["repair_success"] = True
 
             prediction["raw_response"] = (
                 response.model_dump()
@@ -345,6 +356,8 @@ def run(
             prediction["latency_ms"]
         )
 
+        for key in ("repair_attempted", "repair_success", "prompt_tokens", "completion_tokens"):
+            trace[key] = prediction[key]
         append_jsonl(tracepath, trace)
         append_jsonl(predpath, prediction)
 
