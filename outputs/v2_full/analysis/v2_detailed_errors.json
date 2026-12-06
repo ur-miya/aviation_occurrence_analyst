@@ -1,0 +1,4724 @@
+[
+  {
+    "id": "ANC19TA017",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN18FA037",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "CEN19FA078",
+        "pilot - aircraft control"
+      ],
+      [
+        "ANC19FA033",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN19FA078",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "ANC19FA033",
+        "low visibility - effect on operation"
+      ],
+      [
+        "CEN18FA037",
+        "pilot - decision to continue vfr into imc"
+      ],
+      [
+        "CEN19FA078",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "ANC19FA033",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "CEN18FA037",
+        "aircraft (general) - not attained/maintained"
+      ],
+      [
+        "CEN19FA078",
+        "pilot - decision to continue vfr into imc"
+      ],
+      [
+        "ANC19FA033",
+        "pilot - decision to continue vfr into imc"
+      ],
+      [
+        "CEN19FA078",
+        "low visibility - decision related to condition"
+      ],
+      [
+        "CEN18FA037",
+        "pilot - aircraft control"
+      ],
+      [
+        "ANC19FA033",
+        "low visibility - decision related to condition"
+      ],
+      [
+        "CEN19FA078",
+        "aircraft (general) - not attained/maintained"
+      ],
+      [
+        "ANC19FA033",
+        "aircraft (general) - not attained/maintained"
+      ],
+      [
+        "CEN18FA037",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "CEN18FA037",
+        "below vfr minima - decision related to condition"
+      ],
+      [
+        "CEN18FA037",
+        "below vfr minima - effect on operation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "WPR17FA065",
+        "weather planning"
+      ],
+      [
+        "ERA18FA030",
+        "loss of control due to spatial disorientation while maneuvering in imc"
+      ],
+      [
+        "WPR17FA065",
+        "below vfr minima"
+      ],
+      [
+        "WPR17FA065",
+        "inadequate preflight weather planning"
+      ],
+      [
+        "ERA23FA048",
+        "decision making/judgment"
+      ],
+      [
+        "ERA23FA048",
+        "hazardous anti-authority attitude"
+      ],
+      [
+        "WPR17FA065",
+        "decision making/judgment"
+      ],
+      [
+        "ERA18FA030",
+        "lack of instrument currency"
+      ],
+      [
+        "WPR17FA065",
+        "dark"
+      ],
+      [
+        "ERA23FA048",
+        "low ceiling and low visibility"
+      ],
+      [
+        "WPR17FA065",
+        "continued vfr flight into imc resulting in cfit"
+      ],
+      [
+        "ERA18FA030",
+        "spatial disorientation"
+      ],
+      [
+        "ERA18FA030",
+        "recent experience"
+      ],
+      [
+        "ERA18FA030",
+        "aircraft control"
+      ],
+      [
+        "WPR17FA065",
+        "mountainous/hilly terrain"
+      ],
+      [
+        "ERA23FA048",
+        "vfr flight into imc during approach in mountainous terrain"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ANC22LA048",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ANC23LA057",
+        "pilot - failure to maintain directional control"
+      ],
+      [
+        "GAA19CA513",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA19CA513",
+        "lateral/bank control - not attained/maintained"
+      ],
+      [
+        "ANC23LA057",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "ANC23LA057",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA513",
+        "pilot - inadequate preflight inspection of floats"
+      ],
+      [
+        "GAA19CA513",
+        "pilot - preflight inspection"
+      ],
+      [
+        "ANC23LA057",
+        "tailwind - effect on operation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA24LA063",
+        "failure to maintain adequate clearance from bushes alongside the runway"
+      ],
+      [
+        "ERA24LA086",
+        "aircraft control"
+      ],
+      [
+        "ERA24LA086",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA24LA063",
+        "decision making/judgment"
+      ],
+      [
+        "ERA23LA387",
+        "aircraft control"
+      ],
+      [
+        "ERA24LA086",
+        "failure to maintain directional control during takeoff roll"
+      ],
+      [
+        "ERA23LA387",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA23LA387",
+        "failure to maintain directional control during takeoff roll"
+      ],
+      [
+        "ERA24LA063",
+        "awareness of trees/obstacles"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN16LA134",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA22LA420",
+        "pilot - inadequate preflight fuel planning and inspection"
+      ],
+      [
+        "CEN16LA129",
+        "pilot - use of equip/system"
+      ],
+      [
+        "CEN16LA129",
+        "fuel - fluid management"
+      ],
+      [
+        "CEN16LA129",
+        "pilot - improper fuel management"
+      ],
+      [
+        "CEN17LA060",
+        "pilot - improper in-flight fuel management"
+      ],
+      [
+        "CEN17LA060",
+        "pilot - use of equip/system"
+      ],
+      [
+        "CEN17LA060",
+        "pilot - use of checklist"
+      ],
+      [
+        "ERA22LA420",
+        "pilot - fuel planning"
+      ],
+      [
+        "ERA22LA420",
+        "fuel - fluid level"
+      ],
+      [
+        "CEN17LA060",
+        "fuel - fluid management"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ANC20CA011",
+        "fuel fluid level"
+      ],
+      [
+        "CEN16LA090",
+        "decision making/judgment"
+      ],
+      [
+        "ANC23LA060",
+        "fuel planning"
+      ],
+      [
+        "CEN16LA090",
+        "fuel planning"
+      ],
+      [
+        "CEN19FA093",
+        "inadequate preflight fuel planning and in-flight fuel monitoring"
+      ],
+      [
+        "CEN19FA093",
+        "total loss of engine power due to fuel exhaustion"
+      ],
+      [
+        "ANC20CA011",
+        "fuel planning"
+      ],
+      [
+        "CEN19FA093",
+        "fuel fluid level"
+      ],
+      [
+        "CEN16LA090",
+        "fuel fluid level"
+      ],
+      [
+        "ANC20CA011",
+        "improper fuel planning resulting in total loss of engine power due to fuel exhaustion"
+      ],
+      [
+        "ANC23LA060",
+        "fuel fluid level"
+      ],
+      [
+        "ANC23LA060",
+        "inadequate fuel management"
+      ],
+      [
+        "CEN19FA093",
+        "fuel planning"
+      ],
+      [
+        "CEN16LA090",
+        "inadequate preflight fuel planning resulting in total loss of engine power due to fuel exhaustion"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN16LA297",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA18LA259",
+        "recip eng cyl section - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN19LA265",
+        "recip engine power section - damaged/degraded"
+      ],
+      [
+        "ERA18LA259",
+        "fractured exhaust valve causing partial loss of engine power"
+      ],
+      [
+        "CEN19LA265",
+        "exhaust valve failure due to excessively lean fuel mixture"
+      ],
+      [
+        "WPR23LA031",
+        "recip eng cyl section - failure"
+      ],
+      [
+        "WPR23LA031",
+        "cylinder valve failure resulting in partial loss of engine power"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN17LA317",
+        "exhaust valve - stuck"
+      ],
+      [
+        "ERA16LA235",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "CEN17LA317",
+        "aircraft (general) - not serviced/maintained"
+      ],
+      [
+        "CEN17LA317",
+        "reciprocating engine cylinder section - failure"
+      ],
+      [
+        "CEN17LA317",
+        "engine - extended time since last overhaul"
+      ],
+      [
+        "ERA17LA176",
+        "maintenance personnel - scheduled/routine inspection"
+      ],
+      [
+        "ERA16LA235",
+        "reciprocating engine power section - damaged/degraded"
+      ],
+      [
+        "ERA16LA235",
+        "exhaust valve - fatigue failure"
+      ],
+      [
+        "ERA17LA176",
+        "reciprocating engine cylinder section - failure"
+      ],
+      [
+        "ERA17LA176",
+        "reciprocating engine cylinder section - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN17LA317",
+        "reciprocating engine cylinder section - fatigue/wear/corrosion"
+      ],
+      [
+        "ERA17LA176",
+        "reciprocating engine cylinder section - not inspected"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA18LA259",
+        "reciprocating engine cylinder section - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN19LA265",
+        "pilot - incorrect action performance"
+      ],
+      [
+        "CEN19LA265",
+        "exhaust valve - failure"
+      ],
+      [
+        "CEN19LA265",
+        "reciprocating engine power section - damaged/degraded"
+      ],
+      [
+        "CEN19LA265",
+        "fuel mixture - excessively lean"
+      ],
+      [
+        "ERA18LA259",
+        "environmental issues (general) - effect on operation"
+      ],
+      [
+        "ERA18LA259",
+        "exhaust valve - fractured"
+      ]
+    ]
+  },
+  {
+    "id": "CEN18LA313",
+    "tp": [
+      [
+        "WPR19LA255",
+        "tail rotor blade - fatigue/wear/corrosion"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "WPR19LA255",
+        "in-flight separation of tail rotor blade due to fatigue crack"
+      ],
+      [
+        "WPR22LA221",
+        "tail rotor blade - damaged/degraded"
+      ],
+      [
+        "WPR22LA221",
+        "tail rotor blade impact with unidentified object"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN16LA401",
+        "tail rotor blade erosion shield extension - fatigue failure"
+      ],
+      [
+        "CEN17LA174",
+        "tail rotor blade - failure"
+      ],
+      [
+        "CEN17LA174",
+        "postrepair test procedures - inadequate"
+      ],
+      [
+        "CEN17LA174",
+        "tail rotor blade - incorrect service/maintenance"
+      ],
+      [
+        "CEN16LA401",
+        "aircraft (general) - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN17LA174",
+        "maintenance personnel - repair"
+      ],
+      [
+        "CEN17LA174",
+        "rotor imbalance leading to cracked gearbox attachment studs and support assembly"
+      ],
+      [
+        "CEN16LA401",
+        "organizational issues - equipment manufacture (manufacturer)"
+      ],
+      [
+        "CEN17LA174",
+        "organizational issues - adequacy of policy/procedures (manufacturer)"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "WPR19LA255",
+        "tail rotor blade - in-flight separation"
+      ]
+    ]
+  },
+  {
+    "id": "CEN19FA124",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN18FA371",
+        "pilot - incorrect action performance"
+      ],
+      [
+        "CEN18FA371",
+        "pilot - failure to properly configure the airplane for the go-around"
+      ],
+      [
+        "ERA23LA320",
+        "pilot - lack of action"
+      ],
+      [
+        "CEN18FA371",
+        "pilot - use of checklist"
+      ],
+      [
+        "CEN18FA371",
+        "pilot - failure to secure the right engine following the loss of power"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA18LA071",
+        "decision making/judgment"
+      ],
+      [
+        "ERA18LA071",
+        "fuel planning"
+      ],
+      [
+        "WPR18LA092",
+        "inadequate preflight fuel planning and in-flight fuel monitoring resulting in total loss of engine power due to fuel exhaustion"
+      ],
+      [
+        "WPR18LA092",
+        "use of equipment/system"
+      ],
+      [
+        "WPR18LA092",
+        "fuel fluid level"
+      ],
+      [
+        "ERA18LA071",
+        "inadequate preflight fuel planning and improper in-flight decision-making resulting in total loss of engine power due to fuel exhaustion"
+      ],
+      [
+        "CEN16LA134",
+        "loss of engine power due to fuel exhaustion from inadequate preflight fuel planning and in-flight fuel management"
+      ],
+      [
+        "CEN16LA134",
+        "use of equipment/system"
+      ],
+      [
+        "WPR18LA092",
+        "fuel planning"
+      ],
+      [
+        "ERA18LA071",
+        "fuel fluid level"
+      ],
+      [
+        "CEN16LA134",
+        "fuel fluid level"
+      ],
+      [
+        "CEN16LA134",
+        "fuel planning"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN19FA155",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ANC17FA049",
+        "spatial disorientation - pilot"
+      ],
+      [
+        "ERA18FA197",
+        "spatial disorientation - pilot"
+      ],
+      [
+        "ERA18FA197",
+        "decision making/judgment - pilot"
+      ],
+      [
+        "ERA18FA197",
+        "pilot - intentional vfr flight into imc resulting in spatial disorientation"
+      ],
+      [
+        "ANC17FA049",
+        "pilot - decision to initiate vfr flight into dark night/marginal conditions"
+      ],
+      [
+        "ANC17FA049",
+        "dark - effect on operation"
+      ],
+      [
+        "ANC17FA049",
+        "aircraft control - pilot"
+      ],
+      [
+        "ERA18FA197",
+        "aircraft control - pilot"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA19FA181",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "WPR17FA044",
+        "non-instrument-rated pilot continued night vfr into ifr conditions"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - total experience"
+      ],
+      [
+        "CEN19FA332",
+        "pilot - noninstrument-rated"
+      ],
+      [
+        "ERA19FA181",
+        "weather - deteriorating conditions"
+      ],
+      [
+        "CEN19FA332",
+        "aircraft (general) - not attained/maintained"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN19FA332",
+        "dark - effect on personnel"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - failure to obtain official weather briefing"
+      ],
+      [
+        "CEN19FA332",
+        "clouds - effect on personnel"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "ERA19FA181",
+        "aircraft (general) - not attained/maintained"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - predisposing condition"
+      ],
+      [
+        "CEN19FA332",
+        "weather - instrument meteorological conditions"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - weather planning"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "CEN19FA332",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA19FA181",
+        "dark - effect on operation"
+      ],
+      [
+        "ERA19FA181",
+        "low visibility - effect on operation"
+      ],
+      [
+        "CEN19FA332",
+        "pilot - total instrument experience"
+      ],
+      [
+        "WPR17FA044",
+        "pilot - use of medication/drugs"
+      ],
+      [
+        "CEN19FA332",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - lack of night flying experience"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - total instrument experience"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - weather planning"
+      ],
+      [
+        "WPR17FA044",
+        "environmental issues (general) - effect on operation"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA23FA079",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "ERA23FA079",
+        "dark - effect on personnel"
+      ],
+      [
+        "ERA23FA079",
+        "pilot - failure to maintain positive rate of climb"
+      ]
+    ]
+  },
+  {
+    "id": "CEN19LA125",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA19CA500",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA17CA364",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA364",
+        "pilot - failure to maintain directional control during landing roll in crosswind conditions"
+      ],
+      [
+        "GAA19CA500",
+        "pilot - excessive rudder input"
+      ],
+      [
+        "GAA19CA500",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA19CA500",
+        "rudder control system - incorrect use/operation"
+      ],
+      [
+        "GAA19CA500",
+        "pilot - failure to maintain directional control during landing"
+      ],
+      [
+        "GAA17CA364",
+        "crosswind - effect on operation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA24LA052",
+        "flight instructor's delayed remedial action"
+      ],
+      [
+        "CEN24LA081",
+        "aircraft control"
+      ],
+      [
+        "ERA24LA052",
+        "crosswind response/compensation"
+      ],
+      [
+        "WPR23LA359",
+        "failure to maintain directional control during landing in gusty wind conditions"
+      ],
+      [
+        "CEN24LA074",
+        "loss of directional control during landing in gusty crosswind conditions"
+      ],
+      [
+        "ERA24LA052",
+        "failure to maintain directional control during wheel landing in crosswind conditions"
+      ],
+      [
+        "CEN24LA081",
+        "crosswind response/compensation"
+      ],
+      [
+        "CEN24LA081",
+        "failure to maintain directional control during landing in crosswind conditions"
+      ],
+      [
+        "CEN24LA074",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN24LA074",
+        "gusts effect on operation"
+      ],
+      [
+        "CEN24LA078",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN24LA078",
+        "failure to maintain directional control during go-around with crosswind"
+      ],
+      [
+        "ERA24LA052",
+        "aircraft control (student)"
+      ],
+      [
+        "WPR23LA359",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN24LA074",
+        "aircraft control"
+      ],
+      [
+        "ERA24LA052",
+        "delayed action by instructor"
+      ],
+      [
+        "WPR23LA359",
+        "gusts effect on equipment"
+      ],
+      [
+        "CEN24LA078",
+        "aircraft control"
+      ],
+      [
+        "ERA24LA052",
+        "directional control not attained/maintained"
+      ],
+      [
+        "WPR23LA359",
+        "aircraft control"
+      ],
+      [
+        "CEN24LA074",
+        "crosswind effect on operation"
+      ],
+      [
+        "CEN24LA081",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN24LA078",
+        "crosswind effect on operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN23LA188",
+    "tp": [
+      [
+        "ERA22LA410",
+        "aircraft (general) - incorrect service/maintenance"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "CEN22LA141",
+        "fatigue fracture of no. 1 cylinder’s rocker shaft bosses"
+      ],
+      [
+        "ERA19LA079",
+        "recip eng cyl section - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN22LA141",
+        "recip eng cyl section - failure"
+      ],
+      [
+        "ERA22LA410",
+        "installation of incompatible rocker arms and bushings"
+      ],
+      [
+        "ERA19LA079",
+        "fatigue fracture of no. 2 exhaust rocker arm stud"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN16LA273",
+        "reciprocating engine cylinder section - failure"
+      ],
+      [
+        "CEN16LA273",
+        "other - fabrication"
+      ],
+      [
+        "CEN16LA273",
+        "owner/builder - installation"
+      ],
+      [
+        "ERA23LA372",
+        "no. 6 cylinder exhaust valve rocker boss - fatigue failure"
+      ],
+      [
+        "ERA23LA372",
+        "reciprocating engine cylinder section - fatigue/wear/corrosion"
+      ],
+      [
+        "CEN16LA273",
+        "rocker arm assembly - separated (undetermined reasons)"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA22LA410",
+        "scheduled maintenance checks - incorrect service/maintenance"
+      ],
+      [
+        "ERA22LA410",
+        "rocker arms and rocker arm bushings - incompatible installation during engine overhaul"
+      ],
+      [
+        "ERA22LA410",
+        "maintenance personnel - scheduled/routine maintenance"
+      ]
+    ]
+  },
+  {
+    "id": "CEN23LA397",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA23LA072",
+        "tailwind - decision related to condition"
+      ],
+      [
+        "GAA19CA359",
+        "rudder control system - not used/operated"
+      ],
+      [
+        "GAA19CA359",
+        "pilot - insufficient rudder input during takeoff"
+      ],
+      [
+        "GAA19CA359",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA23LA072",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA19CA359",
+        "yaw control - not attained/maintained"
+      ],
+      [
+        "ERA23LA072",
+        "pilot - decision to take off from runway midpoint with tailwind"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "WPR19TA034",
+        "climb rate - capability exceeded"
+      ],
+      [
+        "WPR20FA008",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "CEN16LA255",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA526",
+        "crosswind - decision related to condition"
+      ],
+      [
+        "GAA17CA526",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "GAA17CA526",
+        "high density altitude - decision related to condition"
+      ],
+      [
+        "WPR19TA034",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "CEN16LA255",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "CEN16LA255",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA17CA526",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR20FA008",
+        "pilot - total experience"
+      ],
+      [
+        "WPR20FA008",
+        "climb rate - attain/maintain not possible"
+      ],
+      [
+        "GAA17CA526",
+        "tailwind - decision related to condition"
+      ],
+      [
+        "WPR20FA008",
+        "high elevation - effect on equipment"
+      ],
+      [
+        "CEN16LA255",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "GAA17CA526",
+        "altitude - attain/maintain not possible"
+      ],
+      [
+        "WPR20FA008",
+        "pilot - lack of high-altitude flying experience"
+      ],
+      [
+        "CEN16LA255",
+        "maximum weight - not specified"
+      ],
+      [
+        "WPR19TA034",
+        "high density altitude - effect on operation"
+      ],
+      [
+        "WPR20FA008",
+        "gusts - effect on equipment"
+      ],
+      [
+        "GAA17CA526",
+        "gusts - decision related to condition"
+      ],
+      [
+        "CEN16LA255",
+        "high density altitude - effect on operation"
+      ],
+      [
+        "WPR19TA034",
+        "tailwind - effect on operation"
+      ],
+      [
+        "WPR19TA034",
+        "sloped/uneven terrain - effect on operation"
+      ],
+      [
+        "CEN16LA255",
+        "tailwind - effect on operation"
+      ],
+      [
+        "WPR20FA008",
+        "high density altitude - effect on equipment"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN24LA050",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR22LA213",
+        "fuel - fluid management"
+      ],
+      [
+        "ERA23LA232",
+        "pilot - use of checklist"
+      ],
+      [
+        "ERA23LA232",
+        "fuel - fluid management"
+      ],
+      [
+        "ERA23LA232",
+        "pilot - preflight inspection"
+      ],
+      [
+        "CEN18LA142",
+        "pilot - inadequate in-flight fuel management"
+      ],
+      [
+        "WPR22LA213",
+        "pilot - fuel planning"
+      ],
+      [
+        "ERA23LA232",
+        "pilot - incorrect action performance"
+      ],
+      [
+        "ERA23LA232",
+        "pilot - failure to follow emergency checklist"
+      ],
+      [
+        "CEN18LA142",
+        "pilot - use of equip/system"
+      ],
+      [
+        "ERA23LA232",
+        "pilot - improper preflight inspection"
+      ],
+      [
+        "CEN18LA142",
+        "pilot - incorrect action performance"
+      ],
+      [
+        "WPR22LA213",
+        "total loss of engine power due to fuel starvation"
+      ],
+      [
+        "CEN18LA142",
+        "fuel - fluid management"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA23LA325",
+        "fuel filter-strainer - failure"
+      ],
+      [
+        "CEN17LA034",
+        "clamp - rubbed hole in fuel drain line"
+      ],
+      [
+        "CEN17LA034",
+        "aircraft (general) - damaged/degraded"
+      ],
+      [
+        "ERA17LA334",
+        "fuel filter - clogged"
+      ],
+      [
+        "CEN17LA316",
+        "gascolator - leak"
+      ],
+      [
+        "CEN17LA316",
+        "fuel distribution - not serviced/maintained"
+      ],
+      [
+        "CEN17LA316",
+        "fuel distribution - damaged/degraded"
+      ],
+      [
+        "ERA23LA325",
+        "fuel - fluid level"
+      ],
+      [
+        "ERA17LA334",
+        "fuel - fluid condition"
+      ],
+      [
+        "CEN17LA316",
+        "maintenance personnel - scheduled/routine maintenance"
+      ],
+      [
+        "CEN17LA316",
+        "maintenance personnel - scheduled/routine inspection"
+      ],
+      [
+        "ERA23LA325",
+        "leaking fuel drain valve"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "CEN24LA053",
+    "tp": [
+      [
+        "WPR23LA066",
+        "animal(s)/bird(s) - effect on equipment"
+      ],
+      [
+        "WPR23LA066",
+        "animal(s)/bird(s) - ability to respond/compensate"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA18CA071",
+        "dark - effect on operation"
+      ],
+      [
+        "GAA18CA071",
+        "encounter with a flock of birds during takeoff at night, resulting in multiple bird strikes and structural damage"
+      ],
+      [
+        "GAA18CA071",
+        "animal(s)/bird(s) - effect on operation"
+      ],
+      [
+        "GAA17CA060",
+        "in-flight collision with multiple birds"
+      ],
+      [
+        "WPR23LA066",
+        "in-flight collision with a bird while in cruise flight"
+      ],
+      [
+        "GAA17CA060",
+        "animal(s)/bird(s) - ability to respond/compensate"
+      ],
+      [
+        "GAA17CA060",
+        "animal(s)/bird(s) - effect on equipment"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA19CA168",
+        "animal(s)/bird(s) - effect on operation"
+      ],
+      [
+        "CEN24LA017",
+        "animal(s)/bird(s) - effect on equipment"
+      ],
+      [
+        "ERA23LA044",
+        "animal(s)/bird(s) - ability to respond/compensate"
+      ],
+      [
+        "ERA23LA044",
+        "animal(s)/bird(s) - effect on equipment"
+      ],
+      [
+        "GAA19CA168",
+        "animal(s)/bird(s) - ability to respond/compensate"
+      ],
+      [
+        "CEN24LA017",
+        "animal(s)/bird(s) - ability to respond/compensate"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "DCA23LA290",
+    "tp": [],
+    "fp_lexical": [],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN18LA025",
+        "pilot - loss of situational awareness"
+      ],
+      [
+        "CEN19CA062",
+        "pilot - situational awareness"
+      ],
+      [
+        "CEN18LA025",
+        "wire - awareness of condition"
+      ],
+      [
+        "CEN18FA078",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN19CA062",
+        "clouds - effect on operation"
+      ],
+      [
+        "CEN18FA078",
+        "pilot - flight planning/navigation"
+      ],
+      [
+        "WPR22FA098",
+        "pilot - decision to operate while ill and fatigued"
+      ],
+      [
+        "CEN18FA078",
+        "mountainous terrain - contributed to outcome"
+      ],
+      [
+        "CEN18LA025",
+        "altitude - not attained/maintained"
+      ],
+      [
+        "WPR22FA098",
+        "pilot - physical fitness"
+      ],
+      [
+        "CEN18FA078",
+        "environmental issues (general) - effect on personnel"
+      ],
+      [
+        "CEN18FA078",
+        "dark - contributed to outcome"
+      ],
+      [
+        "CEN19CA062",
+        "pilot - attention"
+      ],
+      [
+        "WPR22FA098",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN19CA062",
+        "snowy/icy terrain - contributed to outcome"
+      ],
+      [
+        "CEN18LA025",
+        "pilot - monitoring environment"
+      ],
+      [
+        "CEN19CA062",
+        "pilot - loss of visual horizon"
+      ],
+      [
+        "WPR22FA098",
+        "pilot - loss of situational awareness"
+      ],
+      [
+        "CEN18FA078",
+        "altitude - incorrect use/operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "DCA23LA462",
+    "tp": [
+      [
+        "DCA23LA382",
+        "convective turbulence - effect on personnel"
+      ],
+      [
+        "DCA16CA220",
+        "convective turbulence - effect on personnel"
+      ],
+      [
+        "DCA23LA382",
+        "convective turbulence - awareness of condition"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "DCA23LA382",
+        "flight crew - knowledge of meteorologic cond"
+      ],
+      [
+        "DCA16CA220",
+        "inadvertent encounter with severe convective turbulence"
+      ],
+      [
+        "DCA23LA382",
+        "encounter with convectively induced turbulence (cit) while in cruise flight"
+      ],
+      [
+        "DCA16IA215",
+        "convective turbulence - effect on personnel"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "DCA23LA378",
+        "convective turbulence - awareness of condition"
+      ],
+      [
+        "DCA23LA383",
+        "flight crew - knowledge of meteorological conditions"
+      ],
+      [
+        "DCA23LA383",
+        "convective turbulence - effect on personnel"
+      ],
+      [
+        "DCA23LA378",
+        "convective turbulence - effect on personnel"
+      ],
+      [
+        "DCA23LA383",
+        "convective turbulence - awareness of condition"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "DCA23LA382",
+        "flight crew - knowledge of meteorological conditions"
+      ]
+    ]
+  },
+  {
+    "id": "ERA16LA137",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA16CA246",
+        "unforecast extreme turbulence - loss of control and structural damage"
+      ],
+      [
+        "CEN22LA166",
+        "clear air turbulence - not forecasted"
+      ],
+      [
+        "CEN22LA166",
+        "clear air turbulence - effect on personnel"
+      ],
+      [
+        "ERA16CA246",
+        "environmental conditions - effect on operation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [],
+    "fn_extraction_miss": [
+      [
+        "ERA16CA246",
+        "encounter with unforecast extreme turbulence resulting in loss of control and structural damage"
+      ],
+      [
+        "ERA16CA246",
+        "turbulence effect on operation"
+      ]
+    ]
+  },
+  {
+    "id": "ERA17FA144",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN18LA206",
+        "high density altitude - contributed to outcome"
+      ],
+      [
+        "GAA16LA199",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN18LA206",
+        "pilot's improper decision to take off with a passenger in high-density altitude conditions from a runway with tall grass present, which resulted in the powered-parachute's poor takeoff performance and its inability to clear a tree line and led to a subsequent forced landing."
+      ],
+      [
+        "GAA16LA199",
+        "noncertificated pilot's failure to attain a climb in the powered-parachute and its subsequent impact with a tree."
+      ],
+      [
+        "CEN18LA206",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA16LA199",
+        "climb rate - not attained/maintained"
+      ],
+      [
+        "CEN18LA206",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "GAA16LA199",
+        "tree(s) - contributed to outcome"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA18CA145",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR17FA170",
+        "decision making/judgment"
+      ],
+      [
+        "WPR17FA170",
+        "altitude not attained/maintained"
+      ],
+      [
+        "GAA18CA145",
+        "improper decision to enter a canyon surrounded by steep rising terrain and failure to maintain clearance while maneuvering at low altitude"
+      ],
+      [
+        "GAA18CA145",
+        "decision making/judgment (student)"
+      ],
+      [
+        "WPR16FA131",
+        "mountainous/hilly terrain effect on operation"
+      ],
+      [
+        "GAA18CA145",
+        "mountainous/hilly terrain effect on operation"
+      ],
+      [
+        "GAA18CA145",
+        "decision making/judgment (instructor)"
+      ],
+      [
+        "WPR16FA131",
+        "failure to maintain clearance from trees while maneuvering at low altitude in mountainous terrain"
+      ],
+      [
+        "WPR17FA170",
+        "mountainous/hilly terrain contributed to outcome"
+      ],
+      [
+        "GAA18CA145",
+        "aircraft control (instructor)"
+      ],
+      [
+        "WPR16FA131",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR17FA101",
+        "failure to maintain clearance from terrain while maneuvering at low altitude"
+      ],
+      [
+        "WPR16FA131",
+        "trees contributed to outcome"
+      ],
+      [
+        "WPR17FA101",
+        "mountainous/hilly terrain ability to respond/compensate"
+      ],
+      [
+        "WPR17FA101",
+        "mistaken entry into a canyon surrounded by steep rising terrain"
+      ],
+      [
+        "WPR17FA101",
+        "geographic disorientation"
+      ],
+      [
+        "WPR17FA101",
+        "decision making/judgment"
+      ],
+      [
+        "WPR17FA170",
+        "controlled flight into terrain (undetermined reason)"
+      ],
+      [
+        "WPR16FA131",
+        "decision making/judgment"
+      ],
+      [
+        "WPR17FA170",
+        "decision to fly at low altitude in close proximity to rising terrain"
+      ],
+      [
+        "WPR17FA101",
+        "altitude not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA17FA279",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR22FA298",
+        "pilot - continued flight into instrument meteorological conditions"
+      ],
+      [
+        "WPR22FA298",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR22FA298",
+        "below vfr minima - decision related to condition"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "WPR17FA065",
+        "weather planning"
+      ],
+      [
+        "ERA19FA003",
+        "below vfr minima - effect on operation"
+      ],
+      [
+        "WPR17FA065",
+        "decision making/judgment"
+      ],
+      [
+        "WPR17FA065",
+        "dark"
+      ],
+      [
+        "WPR17FA125",
+        "mountainous/hilly terrain"
+      ],
+      [
+        "WPR17FA125",
+        "obscuration response/compensation"
+      ],
+      [
+        "WPR17FA125",
+        "continued vfr flight into imc and mountain obscuration resulting in cfit"
+      ],
+      [
+        "WPR17FA125",
+        "below vfr minima - decision related to condition"
+      ],
+      [
+        "WPR17FA065",
+        "below vfr minima"
+      ],
+      [
+        "WPR17FA125",
+        "decision making/judgment"
+      ],
+      [
+        "WPR17FA125",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR17FA065",
+        "inadequate preflight weather planning"
+      ],
+      [
+        "ERA19FA003",
+        "mountainous/hilly terrain"
+      ],
+      [
+        "WPR17FA125",
+        "below vfr minima - effect on operation"
+      ],
+      [
+        "WPR17FA065",
+        "continued vfr flight into imc resulting in cfit"
+      ],
+      [
+        "ERA19FA003",
+        "decision making/judgment"
+      ],
+      [
+        "ERA19FA003",
+        "improper decision to undertake flight into forecast imc and continue after encountering imc"
+      ],
+      [
+        "WPR17FA065",
+        "mountainous/hilly terrain"
+      ],
+      [
+        "ERA19FA003",
+        "below vfr minima - decision related to condition"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA17FA317",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN18FA391",
+        "pilot - incorrect action performance"
+      ],
+      [
+        "CEN18FA391",
+        "pilot - delayed action"
+      ],
+      [
+        "CEN18FA391",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN18FA391",
+        "pilot - incorrect action selection"
+      ],
+      [
+        "CEN18FA391",
+        "pilot - failure to maintain main rotor speed after setting engine fuel control to idle"
+      ],
+      [
+        "CEN18FA391",
+        "pilot - use of equip/system"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN24LA004",
+        "maintenance installation error"
+      ],
+      [
+        "WPR16IA100",
+        "power lever not installed/available"
+      ],
+      [
+        "ERA22LA217",
+        "maintenance installation error"
+      ],
+      [
+        "WPR16IA100",
+        "maintenance installation error"
+      ],
+      [
+        "CEN24LA004",
+        "improper engine idle setting and carburetor heat control rigging"
+      ],
+      [
+        "ERA22LA217",
+        "aircraft related maintenance info"
+      ],
+      [
+        "CEN24LA004",
+        "landing flare not attained/maintained"
+      ],
+      [
+        "CEN24LA004",
+        "inadequate inspection"
+      ],
+      [
+        "ERA22LA217",
+        "loss of engine power due to throttle linkage becoming disconnected in flight due to improper maintenance"
+      ],
+      [
+        "WPR18LA164",
+        "partial loss of engine power for undetermined reasons"
+      ],
+      [
+        "WPR18LA164",
+        "loss of main rotor rpm during autorotation"
+      ],
+      [
+        "WPR16IA100",
+        "failure of maintenance personnel to properly install and secure the input swivel boot"
+      ],
+      [
+        "WPR16IA100",
+        "power lever fatigue/wear/corrosion"
+      ],
+      [
+        "ERA22LA217",
+        "operator oversight of maintenance"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA17LA252",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ANC19FA019",
+        "crosswind - response/compensation"
+      ],
+      [
+        "ANC19FA019",
+        "pilot - inadequate compensation for quartering tailwind"
+      ],
+      [
+        "ANC19FA019",
+        "tailwind - response/compensation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA16CA310",
+        "choppy surface - contributed to outcome"
+      ],
+      [
+        "ERA17FA167",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA19CA029",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA19CA029",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA310",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA029",
+        "tree(s) - effect on operation"
+      ],
+      [
+        "GAA19CA029",
+        "pilot - lack of action"
+      ],
+      [
+        "GAA19CA029",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "ERA17FA167",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "ERA17FA167",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "ERA17FA167",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA17FA167",
+        "pilot - total experience with equipment"
+      ],
+      [
+        "GAA19CA029",
+        "trailing edge flaps - incorrect use/operation"
+      ],
+      [
+        "GAA16CA310",
+        "pitch control - incorrect use/operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA18FA016",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA19FA181",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA16FA100",
+        "pilot - inadequate preflight and inflight weather planning resulting in selection of unsuitable alternate airport"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "ERA16FA100",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA19FA181",
+        "pilot - loss of control due to spatial disorientation in dark night conditions"
+      ],
+      [
+        "ERA16FA100",
+        "pilot - spatial disorientation"
+      ],
+      [
+        "ERA16FA100",
+        "pilot - loss of airplane control during missed approach due to spatial disorientation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN23FA057",
+        "aircraft (general) not attained/maintained"
+      ],
+      [
+        "CEN23FA057",
+        "low visibility"
+      ],
+      [
+        "CEN23FA057",
+        "dark"
+      ],
+      [
+        "CEN23FA057",
+        "in-flight loss of control due to spatial disorientation in night imc"
+      ],
+      [
+        "CEN23FA057",
+        "spatial disorientation"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA18FA114",
+        "aircraft control"
+      ],
+      [
+        "ERA18FA114",
+        "decision to continue night vfr flight into imc resulting in loss of control due to spatial disorientation"
+      ],
+      [
+        "ERA19FA181",
+        "aircraft control"
+      ],
+      [
+        "ERA19FA181",
+        "weather planning"
+      ],
+      [
+        "ERA18FA114",
+        "decision making/judgment"
+      ],
+      [
+        "ERA18FA114",
+        "dark"
+      ],
+      [
+        "ERA19FA181",
+        "loss of control due to spatial disorientation in dark night conditions"
+      ],
+      [
+        "ERA18FA114",
+        "lack of instrument/night currency"
+      ],
+      [
+        "ERA19FA181",
+        "low visibility"
+      ],
+      [
+        "ERA19FA181",
+        "dark"
+      ],
+      [
+        "ERA18FA114",
+        "spatial disorientation"
+      ],
+      [
+        "ERA19FA181",
+        "inadequate weather planning"
+      ],
+      [
+        "ERA19FA181",
+        "spatial disorientation"
+      ]
+    ]
+  },
+  {
+    "id": "ERA18LA158",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN18TA374",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "ERA17LA141",
+        "trailing edge flaps - incorrect use/operation"
+      ],
+      [
+        "CEN18TA374",
+        "pilot - delayed decision to abort takeoff"
+      ],
+      [
+        "ERA17LA141",
+        "pilot - forgotten action/omission"
+      ],
+      [
+        "ERA17LA141",
+        "fence/fence post - contributed to outcome"
+      ],
+      [
+        "CEN18TA374",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "ERA17LA141",
+        "pilot - failure to properly configure flaps for takeoff"
+      ],
+      [
+        "CEN18TA374",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "CEN18TA374",
+        "pilot - inadequate preflight planning of weight and balance and runway length data"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA16CA395",
+        "high density altitude"
+      ],
+      [
+        "CEN20TA031",
+        "takeoff distance capability exceeded"
+      ],
+      [
+        "CEN20TA031",
+        "inadequate preflight performance planning"
+      ],
+      [
+        "GAA16CA395",
+        "failure to maintain directional control during takeoff in high density altitude"
+      ],
+      [
+        "CEN20TA031",
+        "performance calculations"
+      ],
+      [
+        "CEN20TA031",
+        "weight/balance calculations"
+      ],
+      [
+        "ERA17LA286",
+        "inadequate preflight planning"
+      ],
+      [
+        "GAA17CA239",
+        "directional control not attained/maintained"
+      ],
+      [
+        "GAA17CA239",
+        "inaccurate takeoff performance calculations"
+      ],
+      [
+        "ERA17LA286",
+        "decision making/judgment"
+      ],
+      [
+        "GAA17CA239",
+        "performance calculations"
+      ],
+      [
+        "GAA17CA239",
+        "aircraft control"
+      ],
+      [
+        "GAA17CA239",
+        "failure to maintain directional control during aborted takeoff"
+      ],
+      [
+        "GAA16CA395",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA17LA286",
+        "performance calculations"
+      ],
+      [
+        "ERA17LA286",
+        "weight/balance calculations"
+      ],
+      [
+        "CEN20TA031",
+        "operation outside weight/balance limitations"
+      ],
+      [
+        "CEN20TA031",
+        "maximum weight capability exceeded"
+      ],
+      [
+        "GAA16CA395",
+        "aircraft control"
+      ],
+      [
+        "ERA17LA286",
+        "high density altitude awareness of condition"
+      ],
+      [
+        "ERA17LA286",
+        "decision to attempt takeoff at high gross weight in high density altitude with insufficient runway length"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "CEN18TA374",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN18TA374",
+        "performance calculations"
+      ],
+      [
+        "CEN18TA374",
+        "weight/balance calculations"
+      ],
+      [
+        "CEN18TA374",
+        "decision to depart with cg exceeding aft limit"
+      ],
+      [
+        "CEN18TA374",
+        "delayed decision to abort takeoff"
+      ],
+      [
+        "CEN18TA374",
+        "inadequate preflight weight/balance and runway length planning"
+      ]
+    ]
+  },
+  {
+    "id": "ERA18LA165",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA22LA317",
+        "maintenance personnel - improper torque of engine through-bolts"
+      ],
+      [
+        "ERA18FA137",
+        "recip engine power section - incorrect service/maintenance"
+      ],
+      [
+        "CEN18LA084",
+        "maintenance personnel - improper maintenance of the engine"
+      ],
+      [
+        "ERA18FA137",
+        "maintenance personnel - inadequate thru-bolt and stud preload tension"
+      ],
+      [
+        "CEN18LA084",
+        "repair - maintenance personnel"
+      ],
+      [
+        "ERA22LA317",
+        "recip engine power section - incorrect service/maintenance"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA17LA307",
+        "reciprocating engine cylinder section - incorrect service/maintenance"
+      ],
+      [
+        "CEN16LA107",
+        "reciprocating engine power section - failure"
+      ],
+      [
+        "ERA17LA307",
+        "cylinder flange nuts and through bolts - improper torque"
+      ],
+      [
+        "ERA17LA307",
+        "maintenance personnel - replacement"
+      ],
+      [
+        "CEN16LA107",
+        "crankcase through bolts - improper torque"
+      ],
+      [
+        "ERA17LA307",
+        "reciprocating engine power section - damaged/degraded"
+      ],
+      [
+        "CEN16LA107",
+        "maintenance personnel - general"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA22LA317",
+        "reciprocating engine power section - incorrect service/maintenance"
+      ],
+      [
+        "ERA18FA137",
+        "reciprocating engine power section - failure"
+      ],
+      [
+        "ERA18FA137",
+        "maintenance personnel - general"
+      ],
+      [
+        "ERA18FA137",
+        "through-bolt and stud preload tension - inadequate"
+      ],
+      [
+        "ERA18FA137",
+        "reciprocating engine power section - incorrect service/maintenance"
+      ],
+      [
+        "ERA22LA317",
+        "maintenance personnel - repair"
+      ],
+      [
+        "ERA22LA317",
+        "engine through-bolts - improper torque"
+      ],
+      [
+        "ERA18FA137",
+        "reciprocating engine power section - fatigue/wear/corrosion"
+      ]
+    ]
+  },
+  {
+    "id": "ERA18TA144",
+    "tp": [
+      [
+        "GAA18CA086",
+        "main rotor control - incorrect use/operation"
+      ],
+      [
+        "GAA18CA086",
+        "pilot - failure to stop main rotor rotation before taxiing"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA18CA086",
+        "aircraft control - pilot"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA22LA419",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA22LA419",
+        "lateral/bank control - not attained/maintained"
+      ],
+      [
+        "GAA19CA404",
+        "sign/marker - effect on operation"
+      ],
+      [
+        "GAA19CA404",
+        "runway/taxi/approach light - effect on operation"
+      ],
+      [
+        "GAA19CA404",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA404",
+        "directional control - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "WPR19LA221",
+        "configuration - incorrect use/operation"
+      ],
+      [
+        "GAA18CA086",
+        "gusts - effect on equipment"
+      ],
+      [
+        "WPR19LA221",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR19LA221",
+        "pilot - inadequate rotor speed at takeoff roll"
+      ],
+      [
+        "WPR19LA221",
+        "pilot - failure to follow published takeoff procedures"
+      ],
+      [
+        "GAA18CA086",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR19LA221",
+        "main rotor blade system - incorrect use/operation"
+      ]
+    ]
+  },
+  {
+    "id": "ERA22LA430",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "ERA17FA153",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA17FA153",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "ERA17FA153",
+        "failure to maintain control during go-around in crosswind"
+      ],
+      [
+        "ERA17FA153",
+        "gusts - not specified"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA22FA161",
+        "aircraft control"
+      ],
+      [
+        "GAA16CA514",
+        "exceedance of critical angle of attack during initial climb after attempted go-around"
+      ],
+      [
+        "ERA17FA115",
+        "exceedance of critical angle of attack during go-around"
+      ],
+      [
+        "GAA16CA514",
+        "angle of attack capability exceeded"
+      ],
+      [
+        "ANC19LA031",
+        "late decision to perform a go-around"
+      ],
+      [
+        "ERA17FA115",
+        "total experience with equipment"
+      ],
+      [
+        "ANC19LA031",
+        "aircraft control"
+      ],
+      [
+        "ERA22FA161",
+        "failure to maintain airplane control during initial climb"
+      ],
+      [
+        "ERA17FA115",
+        "aircraft control"
+      ],
+      [
+        "ERA17FA115",
+        "failure to familiarize with flight characteristics of unfamiliar airplane"
+      ],
+      [
+        "ERA22FA161",
+        "delayed action"
+      ],
+      [
+        "ERA22FA161",
+        "angle of attack capability exceeded"
+      ],
+      [
+        "GAA16CA514",
+        "aircraft control"
+      ],
+      [
+        "ERA22FA161",
+        "delay in initiating a go-around"
+      ],
+      [
+        "ANC19LA031",
+        "failure to maintain adequate airspeed while maneuvering during attempted go-around"
+      ],
+      [
+        "ERA17FA115",
+        "angle of attack not attained/maintained"
+      ],
+      [
+        "ANC19LA031",
+        "decision to approach a short runway at excessive airspeed"
+      ],
+      [
+        "ANC19LA031",
+        "angle of attack capability exceeded"
+      ],
+      [
+        "ANC19LA031",
+        "decision making/judgment"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA23LA043",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA19CA050",
+        "pole - contributed to outcome"
+      ],
+      [
+        "GAA19CA050",
+        "pilot - use of policy/procedure"
+      ],
+      [
+        "CEN18LA062",
+        "surface speed/braking - not attained/maintained"
+      ],
+      [
+        "GAA19CA050",
+        "delayed initiation of go-around and improper go-around procedure"
+      ],
+      [
+        "CEN18LA062",
+        "improper decision to land on contaminated runway with insufficient distance"
+      ],
+      [
+        "CEN18LA062",
+        "landing distance - capability exceeded"
+      ],
+      [
+        "GAA19CA050",
+        "pilot - delayed action"
+      ],
+      [
+        "CEN18LA062",
+        "flight crew - decision making/judgment"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA17CA325",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA16CA242",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA276",
+        "fence/fence post - contributed to outcome"
+      ],
+      [
+        "ERA22FA386",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA16CA276",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA22FA386",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA16CA242",
+        "tailwind - awareness of condition"
+      ],
+      [
+        "GAA16CA276",
+        "surface speed/braking - not attained/maintained"
+      ],
+      [
+        "GAA16CA242",
+        "aircraft - contributed to outcome"
+      ],
+      [
+        "GAA17CA325",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA17CA325",
+        "pilot - motivation/respond to pressure"
+      ],
+      [
+        "GAA16CA242",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA325",
+        "rain - effect on equipment"
+      ],
+      [
+        "GAA17CA325",
+        "landing distance - capability exceeded"
+      ],
+      [
+        "GAA16CA276",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA17CA325",
+        "pilot - failure to go around"
+      ],
+      [
+        "GAA17CA325",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA276",
+        "wet surface - effect on equipment"
+      ],
+      [
+        "ERA22FA386",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA242",
+        "sign/marker - contributed to outcome"
+      ],
+      [
+        "GAA17CA325",
+        "gusts - effect on operation"
+      ],
+      [
+        "ERA22FA386",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA16CA242",
+        "airspeed - incorrect use/operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA23LA053",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN22LA189",
+        "aircraft fuel - fluid level"
+      ],
+      [
+        "WPR22LA349",
+        "aircraft fuel - inadequate inspection"
+      ],
+      [
+        "WPR22LA349",
+        "failure to verify fuel quantity and improper fuel management"
+      ],
+      [
+        "CEN22LA189",
+        "aircraft fuel - fluid management"
+      ],
+      [
+        "CEN22LA189",
+        "failure to properly manage fuel while enroute"
+      ],
+      [
+        "CEN22LA189",
+        "pilot - fuel planning"
+      ],
+      [
+        "WPR22LA349",
+        "aircraft fuel - fluid management"
+      ],
+      [
+        "WPR22LA349",
+        "instructor/check pilot - fuel planning"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "WPR22LA243",
+        "other - modification/alteration"
+      ],
+      [
+        "GAA17CA032",
+        "descent rate - not attained/maintained"
+      ],
+      [
+        "GAA17CA032",
+        "pilot - failure to verify usable fuel"
+      ],
+      [
+        "ERA22LA200",
+        "fuel - fluid level"
+      ],
+      [
+        "ERA17LA040",
+        "pilot - fuel planning"
+      ],
+      [
+        "WPR22LA243",
+        "fuel - fluid management"
+      ],
+      [
+        "ERA17LA040",
+        "pilot - failure to accurately determine fuel quantity before flight"
+      ],
+      [
+        "WPR22LA243",
+        "fuel selector/shutoff valve - fatigue/wear/corrosion"
+      ],
+      [
+        "GAA17CA032",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA22LA200",
+        "pilot - preflight inspection"
+      ],
+      [
+        "ERA17LA040",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "ERA17LA040",
+        "fuel - fluid management"
+      ],
+      [
+        "ERA17LA040",
+        "pilot - preflight inspection"
+      ],
+      [
+        "GAA17CA032",
+        "pilot - fuel planning"
+      ],
+      [
+        "GAA17CA032",
+        "fuel - inadequate inspection"
+      ],
+      [
+        "GAA17CA032",
+        "fuel indication system - incorrect use/operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "ERA24LA020",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "CEN17LA023",
+        "gusts - contributed to outcome"
+      ],
+      [
+        "CEN17LA023",
+        "pilot - failure to maintain directional control"
+      ],
+      [
+        "GAA16CA529",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA16CA529",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA16CA529",
+        "student/instructed pilot - inadequate compensation for quartering tailwind"
+      ],
+      [
+        "CEN17LA023",
+        "pilot - aircraft control"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA16CA257",
+        "aircraft control"
+      ],
+      [
+        "CEN22LA095",
+        "failure to maintain directional control while landing in gusty crosswind conditions"
+      ],
+      [
+        "ERA24LA004",
+        "crosswind response/compensation"
+      ],
+      [
+        "GAA19CA192",
+        "crosswind effect on operation"
+      ],
+      [
+        "GAA16CA257",
+        "failure to maintain directional control during landing roll in gusty crosswind conditions"
+      ],
+      [
+        "CEN22LA095",
+        "directional control not attained/maintained"
+      ],
+      [
+        "CEN22LA095",
+        "gusts effect on operation"
+      ],
+      [
+        "GAA19CA192",
+        "maximum crosswind component capability exceeded"
+      ],
+      [
+        "GAA16CA257",
+        "gusts ability to respond/compensate"
+      ],
+      [
+        "CEN22LA095",
+        "aircraft control"
+      ],
+      [
+        "GAA19CA192",
+        "aircraft control (student)"
+      ],
+      [
+        "GAA16CA257",
+        "crosswind ability to respond/compensate"
+      ],
+      [
+        "CEN22LA095",
+        "crosswind effect on operation"
+      ],
+      [
+        "ERA24LA004",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA24LA004",
+        "failure to maintain directional control during landing roll in gusting crosswind"
+      ],
+      [
+        "ERA24LA004",
+        "gusts response/compensation"
+      ],
+      [
+        "GAA19CA192",
+        "gusts effect on operation"
+      ],
+      [
+        "GAA19CA192",
+        "failure to maintain directional control in gusting crosswind conditions exceeding demonstrated crosswind"
+      ],
+      [
+        "GAA16CA257",
+        "directional control not attained/maintained"
+      ],
+      [
+        "GAA19CA192",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA24LA004",
+        "aircraft control"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA16CA397",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA16CA335",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "GAA16CA335",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA335",
+        "pilot's exceedance of critical angle of attack during aborted landing climb"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA20CA111",
+        "instructor/check pilot - decision making/judgment"
+      ],
+      [
+        "GAA19CA363",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "ANC23LA028",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "ANC23LA028",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA20CA111",
+        "instructor/check pilot - delayed remedial action"
+      ],
+      [
+        "ERA20CA111",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA19CA363",
+        "pilot - delayed action"
+      ],
+      [
+        "ANC23LA028",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA19CA363",
+        "tree(s) - effect on operation"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA17CA081",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA19CA162",
+        "heading/course - not attained/maintained"
+      ],
+      [
+        "GAA18CA232",
+        "student pilot's failure to maintain runway heading and instructor's delayed remedial action"
+      ],
+      [
+        "GAA19CA162",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA18CA232",
+        "sign/marker - contributed to outcome"
+      ],
+      [
+        "GAA19CA162",
+        "student pilot's failure to maintain runway heading during go-around with crosswind"
+      ],
+      [
+        "GAA18CA232",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA18CA232",
+        "heading/course - not attained/maintained"
+      ],
+      [
+        "GAA18CA232",
+        "student/instructed pilot - aircraft control"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA17CA209",
+        "student/instructed pilot - use of equipment/system"
+      ],
+      [
+        "GAA19CA326",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "CEN23LA216",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA19CA326",
+        "student/instructed pilot - use of equipment/system"
+      ],
+      [
+        "GAA19CA151",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "CEN23LA216",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA209",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA19CA151",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA19CA151",
+        "student/instructed pilot - use of equipment/system"
+      ],
+      [
+        "GAA17CA209",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA209",
+        "rudder control system - incorrect use/operation"
+      ],
+      [
+        "GAA19CA326",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA19CA326",
+        "rudder control system - incorrect use/operation"
+      ],
+      [
+        "CEN23LA216",
+        "student/instructed pilot - incorrect action performance"
+      ],
+      [
+        "GAA17CA209",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA19CA151",
+        "instructor/check pilot - use of equipment/system"
+      ],
+      [
+        "CEN23LA216",
+        "flight crew - aircraft control"
+      ],
+      [
+        "GAA19CA326",
+        "directional control - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA17CA292",
+    "tp": [
+      [
+        "GAA17CA250",
+        "instructor/check pilot - monitoring other person"
+      ],
+      [
+        "GAA17CA250",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "GAA17CA250",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA17CA250",
+        "instructor/check pilot - aircraft control"
+      ],
+      [
+        "GAA18CA499",
+        "lateral/bank control - not attained/maintained"
+      ],
+      [
+        "GAA17CA250",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA17CA250",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "GAA17CA250",
+        "dust devil/whirlwind - effect on operation"
+      ],
+      [
+        "GAA18CA499",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA18CA499",
+        "instructor/check pilot - aircraft control"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA17CA250",
+        "student pilot's exceedance of critical angle of attack and instructor's delayed remedial action"
+      ],
+      [
+        "GAA18CA499",
+        "failure to maintain lateral control during landing flare"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "WPR18LA255",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR18LA255",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA19CA088",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA19CA088",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "GAA19CA088",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA19CA088",
+        "instructor/check pilot - aircraft control"
+      ],
+      [
+        "WPR18LA255",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA19CA088",
+        "directional control - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA17CA561",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA17CA224",
+        "student/instructed pilot - incorrect brake usage"
+      ],
+      [
+        "CEN23LA070",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "CEN23LA070",
+        "student pilot - failure to maintain directional control during landing"
+      ],
+      [
+        "GAA17CA224",
+        "brake - incorrect use/operation"
+      ],
+      [
+        "GAA17CA199",
+        "student pilot - inadvertent brake application"
+      ],
+      [
+        "GAA17CA224",
+        "student/instructed pilot - failure to maintain directional control"
+      ],
+      [
+        "GAA17CA224",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA199",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA17CA224",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA17CA199",
+        "student pilot - loss of directional control during landing roll"
+      ],
+      [
+        "GAA17CA199",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA17CA199",
+        "brake - unintentional use/operation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA22LA212",
+        "student pilot's application of excessive left brake during landing roll"
+      ],
+      [
+        "ERA22LA212",
+        "directional control not attained/maintained"
+      ],
+      [
+        "GAA17CA084",
+        "use of equipment/system by student pilot"
+      ],
+      [
+        "GAA18CA192",
+        "failure to maintain directional control during landing after touching down with left brake engaged"
+      ],
+      [
+        "ERA22LA212",
+        "flight instructor's inadequate remedial action"
+      ],
+      [
+        "GAA17CA084",
+        "directional control not attained/maintained"
+      ],
+      [
+        "ERA22LA212",
+        "aircraft control"
+      ],
+      [
+        "GAA16CA316",
+        "unnecessary action by student"
+      ],
+      [
+        "GAA17CA084",
+        "brake incorrect use/operation"
+      ],
+      [
+        "GAA18CA192",
+        "delayed action by instructor"
+      ],
+      [
+        "GAA17CA084",
+        "student pilot's incorrect brake application during landing roll"
+      ],
+      [
+        "GAA17CA084",
+        "aircraft control"
+      ],
+      [
+        "GAA16CA316",
+        "delayed action by instructor"
+      ],
+      [
+        "GAA18CA192",
+        "directional control not attained/maintained"
+      ],
+      [
+        "GAA16CA316",
+        "directional control not attained/maintained"
+      ],
+      [
+        "GAA18CA192",
+        "brake incorrect use/operation"
+      ],
+      [
+        "GAA16CA316",
+        "student pilot's unnecessary pedal application"
+      ],
+      [
+        "GAA18CA192",
+        "aircraft control"
+      ],
+      [
+        "GAA16CA316",
+        "aircraft control"
+      ],
+      [
+        "GAA18CA192",
+        "flight instructor's delayed remedial action"
+      ],
+      [
+        "ERA22LA212",
+        "delayed action by instructor"
+      ],
+      [
+        "GAA16CA316",
+        "flight instructor's delayed remedial action"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA18CA034",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR18FA074",
+        "gunner - failure to ensure net clearance from tail rotor"
+      ],
+      [
+        "GAA19CA252",
+        "gunner - improper net gun firing"
+      ],
+      [
+        "GAA19CA252",
+        "personnel - incorrect action performance"
+      ],
+      [
+        "WPR18FA074",
+        "passenger - incorrect action performance"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA19CA531",
+        "decision making/judgment"
+      ],
+      [
+        "ERA22LA290",
+        "debris/dirt/foreign object effect on equipment"
+      ],
+      [
+        "GAA19CA531",
+        "improper decision to land downwind from unsecured debris"
+      ],
+      [
+        "GAA19CA531",
+        "debris/dirt/foreign object effect on operation"
+      ],
+      [
+        "ERA22LA290",
+        "helicopter impact with a non-biological object damaging a main rotor blade"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "WPR18FA074",
+        "gusts effect on equipment"
+      ],
+      [
+        "WPR18FA074",
+        "gusts effect on operation"
+      ],
+      [
+        "WPR18FA074",
+        "incorrect action performance by passenger (gunner)"
+      ],
+      [
+        "WPR18FA074",
+        "gunner's failure to ensure net clearance from tail rotor"
+      ]
+    ]
+  },
+  {
+    "id": "GAA18CA047",
+    "tp": [
+      [
+        "GAA18CA025",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA18CA025",
+        "pilot - aircraft control"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA18CA025",
+        "pilot - incorrect pitch control"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN19LA263",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "CEN19LA263",
+        "pitch control - incorrect use/operation"
+      ],
+      [
+        "GAA17CA330",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA330",
+        "pilot - incorrect action sequence"
+      ],
+      [
+        "GAA17CA330",
+        "pilot - use of equipment/system"
+      ],
+      [
+        "GAA17CA330",
+        "pitch control - not attained/maintained"
+      ],
+      [
+        "GAA16CA268",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "CEN19LA263",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA16CA268",
+        "pitch control - incorrect use/operation"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "GAA18CA025",
+        "sudden wind shift - effect on operation"
+      ],
+      [
+        "GAA18CA025",
+        "tailwind - effect on operation"
+      ],
+      [
+        "GAA18CA025",
+        "pitch control - incorrect use/operation"
+      ]
+    ]
+  },
+  {
+    "id": "GAA18CA186",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA18CA441",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA18CA441",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA19CA301",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "GAA18CA527",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA18CA441",
+        "pilot - improper landing flare and failure to maintain directional control"
+      ],
+      [
+        "GAA18CA527",
+        "pilot - failure to maintain directional control during landing in gusting crosswind"
+      ],
+      [
+        "GAA19CA301",
+        "pilot - exceedance of critical angle of attack during aborted landing"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA18LA102",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "GAA19CA192",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "ERA18LA102",
+        "tailwind - effect on equipment"
+      ],
+      [
+        "GAA17CA203",
+        "tailwind - effect on operation"
+      ],
+      [
+        "WPR17LA032",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA192",
+        "soft surface - effect on operation"
+      ],
+      [
+        "ERA18LA102",
+        "aircraft (general) - unknown/not determined"
+      ],
+      [
+        "WPR17LA032",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "GAA19CA192",
+        "maximum crosswind component - capability exceeded"
+      ],
+      [
+        "GAA19CA192",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA17CA203",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA203",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR17LA032",
+        "pilot - attention"
+      ],
+      [
+        "GAA19CA192",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "ERA18LA102",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR17LA032",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "WPR17LA032",
+        "pilot - use of equipment/system"
+      ],
+      [
+        "ERA18LA102",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "GAA19CA192",
+        "gusts - effect on operation"
+      ],
+      [
+        "ERA18LA102",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA17CA203",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA19CA192",
+        "landing flare - incorrect use/operation"
+      ],
+      [
+        "GAA17CA203",
+        "directional control - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA18CA265",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA17CA385",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA452",
+        "failure to maintain clearance from a telephone pole"
+      ],
+      [
+        "GAA17CA385",
+        "failure to see and avoid a tower"
+      ],
+      [
+        "GAA19CA452",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA452",
+        "pole - effect on operation"
+      ],
+      [
+        "GAA17CA385",
+        "tower/antenna (incl guy wires) - effect on operation"
+      ],
+      [
+        "GAA17CA385",
+        "altitude - not attained/maintained"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA19LA263",
+        "failure to see and avoid powerlines during low-altitude agricultural spraying"
+      ],
+      [
+        "WPR16FA120",
+        "reduced ability to see guy wires due to sun glare"
+      ],
+      [
+        "GAA19CA078",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR16FA120",
+        "altitude not attained/maintained"
+      ],
+      [
+        "ERA19LA263",
+        "wire contributed to outcome"
+      ],
+      [
+        "WPR16FA120",
+        "inadequate visual lookout resulting in failure to maintain clearance from guy wires"
+      ],
+      [
+        "GAA19CA078",
+        "monitoring environment"
+      ],
+      [
+        "WPR16FA120",
+        "monitoring environment"
+      ],
+      [
+        "GAA19CA078",
+        "failure to see and avoid a power line during an agricultural application flight"
+      ],
+      [
+        "WPR16FA120",
+        "tower/antenna response/compensation"
+      ],
+      [
+        "CEN16LA326",
+        "failure to see and avoid the tower guy-wire during agricultural spraying"
+      ],
+      [
+        "CEN16LA326",
+        "incorrect action selection"
+      ],
+      [
+        "ERA19LA263",
+        "altitude not attained/maintained"
+      ],
+      [
+        "GAA19CA078",
+        "wire effect on operation"
+      ],
+      [
+        "CEN16LA326",
+        "tower/antenna response/compensation"
+      ],
+      [
+        "ERA19LA263",
+        "monitoring environment"
+      ],
+      [
+        "CEN16LA326",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR16FA120",
+        "glare effect on personnel"
+      ],
+      [
+        "CEN16LA326",
+        "monitoring environment"
+      ],
+      [
+        "GAA19CA078",
+        "trees contributed to outcome"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA18CA471",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA18CA282",
+        "student pilot - failure to maintain lateral control"
+      ],
+      [
+        "GAA18CA282",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA20CA110",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA18CA282",
+        "lateral/bank control - not attained/maintained"
+      ],
+      [
+        "GAA18CA282",
+        "crosswind - effect on operation"
+      ],
+      [
+        "ERA20CA110",
+        "aircraft heading/course - not attained/maintained"
+      ],
+      [
+        "ERA20CA110",
+        "student pilot - failure to maintain runway heading"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA17CA319",
+        "aircraft control"
+      ],
+      [
+        "GAA17CA319",
+        "failure to maintain lateral/bank control during takeoff climb in gusting crosswind conditions"
+      ],
+      [
+        "GAA19CA511",
+        "pitch control incorrect use/operation"
+      ],
+      [
+        "GAA17CA342",
+        "failure to maintain lateral/bank control during initial climb in turbulent conditions"
+      ],
+      [
+        "GAA17CA319",
+        "crosswind effect on operation"
+      ],
+      [
+        "GAA17CA342",
+        "lateral/bank control not attained/maintained"
+      ],
+      [
+        "GAA17CA342",
+        "turbulence effect on operation"
+      ],
+      [
+        "GAA17CA319",
+        "lateral/bank control not attained/maintained"
+      ],
+      [
+        "GAA19CA511",
+        "soft surface effect on operation"
+      ],
+      [
+        "GAA19CA511",
+        "improper pitch and lateral control during soft-field takeoff"
+      ],
+      [
+        "GAA19CA511",
+        "aircraft control (student)"
+      ],
+      [
+        "GAA19CA511",
+        "lateral/bank control not attained/maintained"
+      ],
+      [
+        "GAA17CA342",
+        "aircraft control"
+      ],
+      [
+        "GAA17CA342",
+        "climb rate not attained/maintained"
+      ],
+      [
+        "GAA17CA319",
+        "gusts effect on operation"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "GAA18CA282",
+        "failure to maintain lateral control during soft-field takeoff"
+      ],
+      [
+        "GAA18CA282",
+        "aircraft control (student)"
+      ],
+      [
+        "GAA18CA282",
+        "lateral/bank control not attained/maintained"
+      ],
+      [
+        "GAA18CA282",
+        "crosswind effect on operation"
+      ]
+    ]
+  },
+  {
+    "id": "GAA19CA454",
+    "tp": [
+      [
+        "GAA19CA270",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA270",
+        "wire - effect on operation"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA19CA303",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA20CA033",
+        "wire - effect on operation"
+      ],
+      [
+        "GAA19CA270",
+        "aircraft altitude - not attained/maintained"
+      ],
+      [
+        "GAA20CA033",
+        "pilot - failure to maintain clearance from power wires while maneuvering at a low altitude"
+      ],
+      [
+        "GAA19CA303",
+        "pilot - failure to maintain clearance from power lines during an agricultural application flight"
+      ],
+      [
+        "GAA19CA270",
+        "pilot - failure to maintain clearance from power lines during low-altitude maneuvering"
+      ],
+      [
+        "GAA19CA303",
+        "wire - effect on operation"
+      ],
+      [
+        "GAA20CA033",
+        "pilot - monitoring environment"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA17CA030",
+        "pilot - attention"
+      ],
+      [
+        "GAA19CA502",
+        "altitude - not attained/maintained"
+      ],
+      [
+        "GAA17CA030",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA502",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA502",
+        "wire - effect on operation"
+      ],
+      [
+        "GAA17CA030",
+        "altitude - not attained/maintained"
+      ],
+      [
+        "GAA17CA030",
+        "pilot - stress"
+      ],
+      [
+        "GAA17CA030",
+        "wire - effect on operation"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "GAA19CA270",
+        "altitude - not attained/maintained"
+      ],
+      [
+        "GAA19CA480",
+        "pilot - monitoring environment"
+      ],
+      [
+        "GAA19CA480",
+        "wire - effect on operation"
+      ]
+    ]
+  },
+  {
+    "id": "GAA19CA525",
+    "tp": [
+      [
+        "GAA19CA052",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA052",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA19CA052",
+        "runway/taxi/approach light - effect on operation"
+      ],
+      [
+        "GAA19CA052",
+        "dark - effect on personnel"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "GAA17CA452",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA17CA452",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA147",
+        "pilot's failure to maintain appropriate glidepath"
+      ],
+      [
+        "GAA17CA147",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA452",
+        "dark - effect on personnel"
+      ],
+      [
+        "GAA19CA052",
+        "pilot's improper glidepath"
+      ],
+      [
+        "GAA17CA452",
+        "runway/taxi/approach light - effect on personnel"
+      ],
+      [
+        "GAA17CA452",
+        "pilot's improper landing flare"
+      ],
+      [
+        "GAA17CA147",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA17CA452",
+        "pilot - perception"
+      ],
+      [
+        "GAA17CA147",
+        "pilot - use of available resources"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA18CA007",
+        "dark - effect on personnel"
+      ],
+      [
+        "GAA18CA007",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR18FA245",
+        "altitude - not attained/maintained"
+      ],
+      [
+        "CEN16LA206",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA18CA007",
+        "tree(s) - effect on operation"
+      ],
+      [
+        "CEN16LA206",
+        "pilot - general"
+      ],
+      [
+        "CEN16LA206",
+        "pilot - fatigue"
+      ],
+      [
+        "WPR18FA245",
+        "pilot - failure to maintain an approach path providing terrain clearance"
+      ],
+      [
+        "WPR18FA245",
+        "pilot - identification/recognition"
+      ],
+      [
+        "GAA18CA007",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "CEN16LA206",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "WPR18FA245",
+        "pilot - visual illusion/disorientation"
+      ],
+      [
+        "WPR18FA245",
+        "dark - effect on personnel"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "GAA19CA535",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA19CA437",
+        "pilot - exceedance of critical angle of attack during low-altitude turn"
+      ],
+      [
+        "GAA19CA437",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "GAA19CA437",
+        "pilot - aircraft control"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA19CA407",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "ERA16CA314",
+        "angle of attack - not attained/maintained"
+      ],
+      [
+        "GAA17CA453",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "ERA23FA260",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA16CA314",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "GAA17CA453",
+        "tailwind - effect on operation"
+      ],
+      [
+        "GAA19CA407",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "ERA16CA314",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "ERA16CA314",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA23FA260",
+        "angle of attack - capability exceeded"
+      ],
+      [
+        "GAA19CA407",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "GAA17CA453",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "GAA19CA407",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA453",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA23FA260",
+        "airspeed - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR17FA105",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR17FA065",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "ERA19FA003",
+        "below vfr minima - effect on operation"
+      ],
+      [
+        "WPR17FA065",
+        "below vfr minima - decision related to condition"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - inadequate preflight weather planning"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - weather planning"
+      ],
+      [
+        "WPR18FA001",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR17FA065",
+        "below vfr minima - effect on operation"
+      ],
+      [
+        "WPR18FA001",
+        "below vfr minima - decision related to condition"
+      ],
+      [
+        "ERA19FA003",
+        "pilot - improper decision to undertake flight into forecast imc"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - incorrect action selection"
+      ],
+      [
+        "WPR18FA001",
+        "below vfr minima - effect on operation"
+      ],
+      [
+        "ERA19FA003",
+        "pilot - use of medication/drugs"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - continued vfr flight into imc"
+      ],
+      [
+        "ERA19FA003",
+        "mountainous/hilly terrain - contributed to outcome"
+      ],
+      [
+        "WPR17FA065",
+        "mountainous/hilly terrain - contributed to outcome"
+      ],
+      [
+        "WPR18FA001",
+        "pilot - decision to depart with forecast imc"
+      ],
+      [
+        "WPR18FA001",
+        "mountainous/hilly terrain - contributed to outcome"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - identification/recognition"
+      ],
+      [
+        "WPR17FA065",
+        "pilot - poor decision-making"
+      ],
+      [
+        "ERA19FA003",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR17FA065",
+        "dark - effect on operation"
+      ],
+      [
+        "ERA19FA003",
+        "pilot - depression and use of impairing/sedating medications"
+      ],
+      [
+        "ERA19FA003",
+        "below vfr minima - decision related to condition"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA23FA131",
+        "pilot continued vfr flight into imc"
+      ],
+      [
+        "ANC23LA002",
+        "low visibility"
+      ],
+      [
+        "ERA23FA048",
+        "decision making/judgment"
+      ],
+      [
+        "ERA23FA048",
+        "hazardous anti-authority attitude"
+      ],
+      [
+        "ERA23FA048",
+        "low ceiling and low visibility"
+      ],
+      [
+        "ERA23FA131",
+        "weather planning"
+      ],
+      [
+        "ANC23LA002",
+        "improper decision to continue vfr flight into imc"
+      ],
+      [
+        "ANC23LA002",
+        "decision making/judgment"
+      ],
+      [
+        "ERA23FA131",
+        "below vfr minima"
+      ],
+      [
+        "ERA23FA048",
+        "vfr flight into imc during approach in mountainous terrain"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR17FA215",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR19FA083",
+        "student pilot - failure to maintain clearance from mountainous terrain"
+      ],
+      [
+        "ANC18FA024",
+        "pilot - failure to maintain clearance from terrain during visual approach in dark night vmc"
+      ],
+      [
+        "WPR19FA083",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "ANC18FA024",
+        "dark - decision related to condition"
+      ],
+      [
+        "ANC18FA024",
+        "pilot - identification/recognition"
+      ],
+      [
+        "WPR19FA083",
+        "student/instructed pilot - monitoring environment"
+      ],
+      [
+        "WPR19FA083",
+        "student pilot - decision to depart on vfr flight into reduced visibility night conditions"
+      ],
+      [
+        "ANC18FA024",
+        "pilot - flight planning/navigation"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA18CA145",
+        "altitude not attained/maintained"
+      ],
+      [
+        "WPR17FA025",
+        "mountainous/hilly terrain"
+      ],
+      [
+        "CEN18FA009",
+        "controlled flight into terrain in dark night conditions"
+      ],
+      [
+        "GAA18CA145",
+        "improper decision to enter a canyon surrounded by steep rising terrain and failure to maintain clearance"
+      ],
+      [
+        "WPR17FA025",
+        "altitude not attained/maintained"
+      ],
+      [
+        "GAA18CA145",
+        "decision making/judgment (student)"
+      ],
+      [
+        "WPR17FA025",
+        "monitoring environment"
+      ],
+      [
+        "GAA18CA145",
+        "decision making/judgment (instructor)"
+      ],
+      [
+        "CEN18FA078",
+        "aircraft control"
+      ],
+      [
+        "GAA18CA145",
+        "aircraft control (instructor)"
+      ],
+      [
+        "CEN18FA078",
+        "flight planning/navigation"
+      ],
+      [
+        "CEN18FA009",
+        "situational awareness (student)"
+      ],
+      [
+        "CEN18FA009",
+        "situational awareness (instructor)"
+      ],
+      [
+        "WPR17FA025",
+        "failure to maintain clearance from rising terrain in dark night conditions"
+      ],
+      [
+        "CEN18FA009",
+        "dark"
+      ],
+      [
+        "WPR17FA025",
+        "dark"
+      ],
+      [
+        "CEN18FA078",
+        "dark contributed to outcome"
+      ],
+      [
+        "CEN18FA078",
+        "failure to maintain adequate altitude above mountainous terrain in dark night conditions"
+      ],
+      [
+        "CEN18FA078",
+        "altitude incorrect use/operation"
+      ],
+      [
+        "CEN18FA009",
+        "terrain awareness of condition"
+      ],
+      [
+        "GAA18CA145",
+        "mountainous/hilly terrain"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR18LA065",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "GAA18CA474",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "GAA19CA167",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA18CA474",
+        "crosswind - effect on operation"
+      ],
+      [
+        "CEN17LA301",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "CEN17LA301",
+        "failure to maintain directional control during the landing roll with a quartering tailwind"
+      ],
+      [
+        "CEN17LA301",
+        "tailwind - response/compensation"
+      ],
+      [
+        "CEN17LA301",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA167",
+        "failure to maintain directional control during landing"
+      ],
+      [
+        "GAA19CA167",
+        "student/instructed pilot - use of equip/system"
+      ],
+      [
+        "GAA19CA167",
+        "instructor/check pilot - delayed action"
+      ],
+      [
+        "GAA18CA474",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "CEN17LA301",
+        "crosswind correction - not attained/maintained"
+      ],
+      [
+        "GAA19CA167",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "GAA18CA474",
+        "failure to maintain directional control during landing in a left quartering headwind"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ANC16LA024",
+        "main gear strut/axle/truck failure"
+      ],
+      [
+        "CEN19LA322",
+        "directional control attain/maintain not possible"
+      ],
+      [
+        "ANC16LA024",
+        "directional control attain/maintain not possible"
+      ],
+      [
+        "ANC16LA046",
+        "overstress fracture of left main landing gear axle attachment bolts and separation of the wheel"
+      ],
+      [
+        "ANC16LA024",
+        "overstress fracture and separation of left main landing gear axle due to hard landing"
+      ],
+      [
+        "ANC16LA046",
+        "main gear strut/axle/truck failure"
+      ],
+      [
+        "ANC16LA046",
+        "directional control attain/maintain not possible"
+      ],
+      [
+        "CEN19LA322",
+        "aircraft control"
+      ],
+      [
+        "CEN19LA322",
+        "main gear strut/axle/truck capability exceeded"
+      ],
+      [
+        "ANC16LA024",
+        "main gear strut/axle/truck capability exceeded"
+      ],
+      [
+        "CEN19LA322",
+        "overload failure of the left main landing gear during landing"
+      ],
+      [
+        "WPR17LA051",
+        "main landing gear failure"
+      ],
+      [
+        "ANC16LA046",
+        "main gear strut/axle/truck capability exceeded"
+      ],
+      [
+        "WPR17LA051",
+        "main landing gear capability exceeded"
+      ],
+      [
+        "WPR17LA051",
+        "right main landing gear torque link bolt failure in overstress"
+      ],
+      [
+        "CEN19LA322",
+        "main gear strut/axle/truck fatigue/wear/corrosion"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR19LA006",
+    "tp": [
+      [
+        "ERA17LA026",
+        "pilot - aircraft control"
+      ],
+      [
+        "ERA17LA026",
+        "crosswind - response/compensation"
+      ]
+    ],
+    "fp_lexical": [
+      [
+        "ERA17LA026",
+        "pilot - improper landing flare in gusting crosswind conditions"
+      ],
+      [
+        "GAA17CA315",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA17CA257",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA17CA315",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA17CA257",
+        "pilot - improper landing flare and inadvertent control selection"
+      ],
+      [
+        "GAA17CA315",
+        "landing flare - incorrect use/operation"
+      ],
+      [
+        "GAA17CA257",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA17CA257",
+        "landing flare - incorrect use/operation"
+      ],
+      [
+        "GAA17CA315",
+        "pilot - incorrect landing flare resulting in hard, bounced landing"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "GAA19CA381",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "GAA16CA300",
+        "crosswind - ability to respond/compensate"
+      ],
+      [
+        "GAA16CA300",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "CEN17LA367",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA19CA381",
+        "crosswind - effect on operation"
+      ],
+      [
+        "GAA16CA300",
+        "gusts - ability to respond/compensate"
+      ],
+      [
+        "GAA19CA381",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN17LA367",
+        "gusts - effect on operation"
+      ],
+      [
+        "GAA16CA300",
+        "tree(s) - contributed to outcome"
+      ],
+      [
+        "GAA19CA381",
+        "gusts - effect on operation"
+      ],
+      [
+        "CEN17LA367",
+        "high wind - effect on operation"
+      ],
+      [
+        "GAA16CA300",
+        "pilot - aircraft control"
+      ],
+      [
+        "CEN17LA367",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "CEN17LA367",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "CEN17LA367",
+        "environmental issues (general) - effect on operation"
+      ],
+      [
+        "GAA19CA381",
+        "directional control - not attained/maintained"
+      ]
+    ],
+    "fn_extraction_miss": [
+      [
+        "ERA17LA026",
+        "landing flare - improper"
+      ],
+      [
+        "ERA17LA026",
+        "reciprocating engine oil system - failure"
+      ],
+      [
+        "ERA17LA026",
+        "gusts - effect on operation"
+      ]
+    ]
+  },
+  {
+    "id": "WPR19LA171",
+    "tp": [],
+    "fp_lexical": [],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "CEN18LA099",
+        "turbulence - encounter"
+      ],
+      [
+        "CEN23LA319",
+        "not determined (general) - unknown/not determined"
+      ],
+      [
+        "CEN18LA099",
+        "fuselage main structure - damaged/degraded"
+      ],
+      [
+        "CEN17FA248",
+        "not determined (general) - unknown/not determined"
+      ],
+      [
+        "CEN23LA319",
+        "fuselage main structure - failure"
+      ],
+      [
+        "CEN18LA099",
+        "not determined (general) - unknown/not determined"
+      ],
+      [
+        "CEN18LA099",
+        "control system - in-flight flutter encounter"
+      ],
+      [
+        "CEN17FA248",
+        "aircraft (general) - capability exceeded"
+      ],
+      [
+        "WPR16LA139",
+        "airplane - non-original structural configuration"
+      ],
+      [
+        "WPR16LA139",
+        "bulkheads (main fuselage) - failure"
+      ],
+      [
+        "CEN23LA319",
+        "empennage - flutter"
+      ],
+      [
+        "WPR16LA139",
+        "bulkhead-skin joint - fatigue failure"
+      ],
+      [
+        "WPR16LA139",
+        "structure - relative inaccessibility for inspection or cleaning"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR22FA229",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR17LA136",
+        "airspeed - not attained/maintained"
+      ],
+      [
+        "WPR17LA136",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR17LA136",
+        "pilot - decision making/judgment"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ERA16FA325",
+        "decision making/judgment"
+      ],
+      [
+        "ERA16FA325",
+        "angle of attack not attained/maintained"
+      ],
+      [
+        "WPR22FA160",
+        "aircraft control"
+      ],
+      [
+        "WPR22FA160",
+        "airspeed not attained/maintained"
+      ],
+      [
+        "WPR22FA160",
+        "attention"
+      ],
+      [
+        "ERA16FA325",
+        "improper landing touchdown attitude causing propeller strike"
+      ],
+      [
+        "ERA16FA325",
+        "lack of recent experience in accident make/model"
+      ],
+      [
+        "ERA16FA325",
+        "recent experience with equipment"
+      ],
+      [
+        "ERA16FA325",
+        "aircraft control"
+      ],
+      [
+        "WPR22FA160",
+        "loss of airplane control while troubleshooting a landing gear issue"
+      ],
+      [
+        "WPR22FA160",
+        "angle of attack not attained/maintained"
+      ],
+      [
+        "ERA16FA325",
+        "inappropriate decision to abort landing after propeller contact"
+      ],
+      [
+        "WPR22FA160",
+        "pilot impairment from alcohol consumption"
+      ]
+    ],
+    "fn_extraction_miss": []
+  },
+  {
+    "id": "WPR23LA277",
+    "tp": [],
+    "fp_lexical": [
+      [
+        "WPR23LA093",
+        "landing flare - not attained/maintained"
+      ],
+      [
+        "WPR23LA093",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR23LA146",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "WPR23LA093",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "WPR23LA093",
+        "improper flare resulting in hard landing"
+      ],
+      [
+        "WPR23LA146",
+        "wake turbulence - ability to respond/compensate"
+      ],
+      [
+        "WPR23LA146",
+        "student/instructed pilot - aircraft control"
+      ],
+      [
+        "WPR23LA146",
+        "failure to maintain clearance from preceding aircraft resulting in wake turbulence encounter and loss of control"
+      ]
+    ],
+    "fp_hallucinated": [],
+    "fn_retrieval_miss": [
+      [
+        "ANC18LA072",
+        "pilot - decision making/judgment"
+      ],
+      [
+        "GAA16CA370",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR22LA072",
+        "pilot - aircraft control"
+      ],
+      [
+        "GAA17CA333",
+        "descent/approach/glide path - not attained/maintained"
+      ],
+      [
+        "GAA16CA370",
+        "choppy surface - effect on operation"
+      ],
+      [
+        "GAA16CA370",
+        "directional control - not attained/maintained"
+      ],
+      [
+        "ANC18LA072",
+        "wake turbulence - effect on operation"
+      ],
+      [
+        "GAA17CA333",
+        "wake turbulence - effect on operation"
+      ],
+      [
+        "WPR22LA072",
+        "wake turbulence - effect on equipment"
+      ],
+      [
+        "ANC18LA072",
+        "pilot - incorrect action selection"
+      ],
+      [
+        "GAA17CA333",
+        "pilot - aircraft control"
+      ],
+      [
+        "WPR22LA072",
+        "aircraft (general) - attain/maintain not possible"
+      ]
+    ],
+    "fn_extraction_miss": []
+  }
+]

@@ -4,7 +4,7 @@ import time
 from dataclasses import asdict
 
 from aviation_b1.llm import LLMClient
-from aviation_v1.index import build_index
+from aviation_v2.index import build_index
 from aviation_v1.models import Response
 from aviation_v1.prompts import build_prompt, build_repair_prompt
 from aviation_v1.citations import verify
@@ -47,7 +47,7 @@ def run(config, limit=None, preliminary=False, leakage_only=False):
     out.mkdir(parents=True, exist_ok=True)
 
     # 1. Build base index (BM25 + parsing)
-    index, chunks, reports, parsing_stats = build_index(config)
+    index, chunks, reports, report_metadata, parsing_stats = build_index(config)
 
     (out / "v2_parsing_report.json").write_text(
         json.dumps(parsing_stats, indent=2, ensure_ascii=False),
@@ -55,7 +55,7 @@ def run(config, limit=None, preliminary=False, leakage_only=False):
     )
 
     # 2. Initialize Hybrid Tools (BM25 + Dense + Reranker)
-    tools = HybridReportTools(index, chunks, reports, config)
+    tools = HybridReportTools(index, chunks, reports, report_metadata, config)
 
     llm = LLMClient(
         config.llm_base_url,
@@ -82,7 +82,7 @@ def run(config, limit=None, preliminary=False, leakage_only=False):
 
         # Tool 1: HYBRID historical report retrieval
         retrieval_start = time.perf_counter()
-        hits = tools.search_reports(narrative, rid, config.top_k)
+        hits = tools.search_reports(narrative, inp.get("metadata", {}), rid, config.top_k)
         ids = [hit["report_id"] for hit in hits]
 
         if rid in ids:

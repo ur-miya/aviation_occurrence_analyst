@@ -25,9 +25,17 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
+# Large artifacts (FAISS indices, embeddings)
+*.index
+*.npy
+outputs/**/faiss*
+
 # Some extra tests
 data/corpus_manifest.json
 scripts/evaluate_b1_only.py
 scripts/inspect_b1_predictions.py
 scripts/test_extractions.py 
+scripts/run_judge.py
+outputs/v2_test/
+
 
