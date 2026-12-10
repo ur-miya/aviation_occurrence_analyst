@@ -1,0 +1,90 @@
+{
+  "count": 20,
+  "valid_predictions": 20,
+  "failed_predictions": 0,
+  "schema_validity": 1.0,
+  "accuracy": 0.8,
+  "macro_f1": 0.2962962962962963,
+  "weighted_f1": 0.711111111111111,
+  "cohen_kappa": 0.0,
+  "classification_report": {
+    "none": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 16.0
+    },
+    "partial": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "full": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "accuracy": 0.8,
+    "macro avg": {
+      "precision": 0.26666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2962962962962963,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.64,
+      "recall": 0.8,
+      "f1-score": 0.711111111111111,
+      "support": 20.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "none",
+    "partial",
+    "full",
+    "INVALID"
+  ],
+  "confusion_matrix": [
+    [
+      16,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "majority_baseline": {
+    "label": "none",
+    "accuracy": 0.8,
+    "macro_f1": 0.2962962962962963
+  },
+  "mode": "narrative_only",
+  "judge_model": "llama3.1:8b",
+  "llm_usage": {
+    "calls": 20,
+    "prompt_tokens": 20065,
+    "completion_tokens": 1469,
+    "mean_wall_latency_ms": 5513.098565000473,
+    "cost_usd": null,
+    "total_tokens": 21534
+  }
+}

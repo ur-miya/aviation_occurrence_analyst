@@ -35,7 +35,52 @@ data/corpus_manifest.json
 scripts/evaluate_b1_only.py
 scripts/inspect_b1_predictions.py
 scripts/test_extractions.py 
-scripts/run_judge.py
 outputs/v2_test/
+# Intermediate evaluation experiments
+outputs/common_deterministic_original_parser/
+outputs/common_deterministic_smoke/
+outputs/common_estimate/
+outputs/common_judge_smoke/
+outputs/common_original_parser/
+outputs/error_analysis_original_parser/
 
+# Intermediate judge experiments
+outputs/judge_smoke/
+outputs/judge_llama_smoke/
+outputs/judge_llama_smoke_v2/
+outputs/judge_llama_calibration_v1/
+outputs/judge_development_v1_expanded/
+outputs/judge_development_v2/
+outputs/evidence_judge_diagnostic/
+outputs/evidence_judge_diagnostic_v2/
+
+# Intermediate V1 experiments
+outputs/v1_1_smoke/
+outputs/v1_initial_full/
+outputs/v1_old_local/
+outputs/v1_original_parser/
+outputs/v1_full_subset_original_parser/
+outputs/v1_preliminary_original_parser/
+outputs/v1_smoke*/
+outputs/v1_parsing_assessment/
+outputs/v1_parsing_assessment_improved/
+
+# Intermediate V2 experiments
+outputs/v2_original_parser/
+
+# Superseded deterministic evaluation
+outputs/common_deterministic/
+
+# Parsing development artifacts
+outputs/parsing_quality_smoke/
+src/aviation_v1/parser_original.py
+scripts/assess_v1_parsing.py
+scripts/compare_parsers.py
+
+
+# Intermediate judge calibration scripts
+scripts/test_evidence_judge.py
+src/aviation_eval/prompts_calibration_v2.py
+src/aviation_eval/prompts_evidence_v1.py
+src/aviation_eval/prompts_evidence_v2.py
 

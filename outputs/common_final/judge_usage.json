@@ -1,0 +1,19 @@
+{
+  "current_run_cache_statistics": {
+    "new_judge_calls": 377,
+    "cache_hits": 1142,
+    "failed_calls": 0,
+    "cached_verdicts": 1730
+  },
+  "cumulative_trace_usage": {
+    "total_traced_calls": 1730,
+    "schema_valid_calls": 1730,
+    "usage_available_calls": 1730,
+    "recorded_prompt_tokens": 562481,
+    "recorded_completion_tokens": 95600,
+    "recorded_total_tokens": 658081,
+    "mean_latency_ms": 3830.5728867052017,
+    "total_latency_seconds": 6626.891093999999,
+    "estimated_cost_usd": null
+  }
+}

@@ -1,0 +1,1 @@
+"""Shared LLM-based evaluation for aviation occurrence analysis."""

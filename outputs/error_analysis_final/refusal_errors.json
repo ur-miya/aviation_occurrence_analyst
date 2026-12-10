@@ -1,0 +1,210 @@
+[
+  {
+    "system": "V1",
+    "query_id": "CEN17LA329",
+    "narrative": "The private pilot stated that he flew the airplane earlier in the day with no engine anomalies noted. During the return flight at 2,000 ft above ground level, the cylinder head temperature (CHT) on one of the engine's cylinders was higher than normal. He reduced engine power and the CHT decreased, then later increased again. He subsequently heard a loud 'bang' from the engine, and the airplane and engine both shuddered. He reduced the throttle to idle and made a forced landing in a bean field. During the landing roll, the nose wheel collapsed in the mud and the airplane nosed over.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "JAMES M RAULERSON CH 750",
+      "event_date": "2017-08-24",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN16LA234",
+      "ERA18FA206",
+      "WPR17LA148",
+      "CEN23LA061",
+      "ERA18LA074"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "The NTSB probable cause states the loss of engine power could not be determined because the airplane was not available for examination; no documented contributing factor exists in the source.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V1",
+    "query_id": "CEN19LA130",
+    "narrative": "While in cruise flight at 1,200 ft above ground level, the airplane's engine began to run rough. The pilot changed fuel tanks using the fuel selector and turned on the fuel pump. The engine lost power shortly thereafter, and the pilot performed a forced landing during which the airplane impacted trees, resulting in substantial damage to the wing spar.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Maneuvering",
+      "weather": "VMC",
+      "aircraft_make_model": "Cessna L19",
+      "event_date": "2019-03-21",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA18LA113",
+      "ERA17LA234",
+      "ERA23LA063",
+      "ERA19LA159",
+      "CEN23LA224"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "ProbableCause and Findings both state the loss of engine power could not be determined, so no contributing factor can be supported by the report.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR17LA138",
+    "narrative": "The private pilot reported that he conducted a preflight inspection to prepare for the local personal flight and that a minimum of 20 gallons of fuel was on board. He started the engine and taxied the airplane to an open area for a run-up. Shortly after takeoff, about 300 ft above ground level, the engine lost power. He initiated an emergency landing to a riverbed. The airplane subsequently came to rest under a highway overpass and caught fire.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-06-30",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "WPR18LA233",
+      "ERA16LA230",
+      "CEN18LA113",
+      "WPR22LA337",
+      "CEN20LA015"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "The probable cause is explicitly undetermined because impact and fire damage precluded identification of the cause of the engine power loss; no contributing factor can be supported from the available evidence.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V2",
+    "query_id": "CEN17LA329",
+    "narrative": "The private pilot stated that he flew the airplane earlier in the day with no engine anomalies noted. During the return flight at 2,000 ft above ground level, the cylinder head temperature (CHT) on one of the engine's cylinders was higher than normal. He reduced engine power and the CHT decreased, then later increased again. He subsequently heard a loud 'bang' from the engine, and the airplane and engine both shuddered. He reduced the throttle to idle and made a forced landing in a bean field. During the landing roll, the nose wheel collapsed in the mud and the airplane nosed over.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "JAMES M RAULERSON CH 750",
+      "event_date": "2017-08-24",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN23LA061",
+      "ERA16LA251",
+      "CEN17LA014",
+      "CEN18LA015",
+      "CEN16LA078"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "The NTSB probable cause states the loss of engine power could not be determined because the airplane was not available for examination; no documented contributing factor exists in the source.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V2",
+    "query_id": "CEN19LA130",
+    "narrative": "While in cruise flight at 1,200 ft above ground level, the airplane's engine began to run rough. The pilot changed fuel tanks using the fuel selector and turned on the fuel pump. The engine lost power shortly thereafter, and the pilot performed a forced landing during which the airplane impacted trees, resulting in substantial damage to the wing spar.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Maneuvering",
+      "weather": "VMC",
+      "aircraft_make_model": "Cessna L19",
+      "event_date": "2019-03-21",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA19LA159",
+      "ERA17LA234",
+      "WPR20LA014",
+      "CEN18LA229",
+      "ERA23LA063"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "ProbableCause and Findings both state the loss of engine power could not be determined, so no contributing factor can be supported by the report.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V2",
+    "query_id": "DCA23LA290",
+    "narrative": "A General Atomics MQ9 Predator unmanned aerial system (UAS), operated by U.S. Customs and Border and Protection (CBP), registered as N31EJ, impacted terrain while returning to Sierra Vista Municipal Airport (FHU), Sierra Vista, Arizona. The flight was conducted as a non-military public aircraft operation under the provisions of Title 49 of the United States Code (U.S.C.) Sections 40102 and 40125, and a Federal Aviation Administration (FAA) Certificate of Authorization (COA). There were no injuries. N31EJ departed from FHU to conduct a mission along the U.S - Mexico border. N31EJ was being operated by a Pilot-in-Command (PIC) and a Sensor Operator (SO). N31EJ flew an uneventful mission with no aircraft or operational anomalies. N31EJ began its transit back to Sierra Vista Municipal Airport (KFHU) and was handed off from approach control to the FHU tower, and N31EJ's instrument flight rules (IFR) clearance and radar services were terminated and was now proceeding on a visual flight rules (VFR) clearance. FHU tower cleared N31EJ to descend to 8000 feet mean sea level(ft-msl) altitude inside the Echo/Alpha sub-section on the west range of R-2303 special use airspace surrounding FHU. FHU Tower also cleared the flight to continue descent to pattern altitude of 5700 ft-msl. altitude at pilot discretion once they were ready to commence the approach from inside the Alpha/Echo airspace. The PIC continued the descent while performing a series of left- and right-hand orbits. The PIC did this in order to maintain VFR conditions due to a scattered cloud layer at 9000 ft-msl. The spiraling descent was also performed to stay within the boundaries of the assigned airspace sub-section Alpha/Echo due to the size of the eastern and western boundaries and to ensure traffic deconfliction. The final left orbit ended at 7000 ft-msl altitude at the northern most point of the orbit. The PIC then initiated a right-hand turn, completing one last 360 deg right hand orbit, descending through 7000 ft-msl. This series of manually flown orbits and turns while descending resulted in N31EJ's relative position moving to the northern portion of sub-section Echo airspace as the aircraft descended to FHU's pattern altitude of 5,700 ft-msl. N31EJ continued a descending right-hand turn through heading 040 towards the airport, with the intention of flying direct to the entry point for an Automated Takeoff and Landing Capability (ATLC) system landing at FHU. During the right-hand turn towards the entry point for the ATLC system, the sensor operator stated that he observed and called out rising terrain that he observed on the right side of the video screen on the heads-up display (HUD) at his station. The PIC stated that he confirmed the proximity of the terrain, and initiated a left hand turn away from the terrain. The video feed then went black, and the last recorded data before the downlink was lost, indicated N31EJ at 5630 ft-msl altitude, a heading of 354 degrees, -415 feet per minute (fpm) rate of decent, 24.4 degrees angle of bank to the left, 103 knots indicated airspeed (kias)and a 122-knot ground speed. N31EJ impacted the ground about 9 miles northwest of the airport. Examination of the impact site showed the landing gear initially contacted the terrain, and N31EJ continued moving forward, impacting a second hill where it was destroyed by impact forces. FHU tower was contacted to see if they had a visual on N31EJ and it was reported that they could see smoke on the north side of the mountains. N31EJ was completely destroyed by impact forces. A review of flight data showed the PIC had entered an altitude command of 5700 ft-msl altitude into the autopilot, and during the orbits and maneuvering, N31EJ maintained a negative descent rate the entire final portion of the flight, despite entering an area of rising terrain in the Mustang mountains northwest of the airport. The descent rate varied between -500 and -1500 fpm during the final 30 seconds of the flight, as the flight entered a mountainous area of rising terrain. The rising terrain was noticed by the SO on their display, and once informed of the UAS's proximity to the terrain, the PIC was unable to maneuver N31EJ in time to avoid impact.",
+    "metadata": {
+      "aircraft_category": "UNMANNED",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "GENERAL ATOMICS MQ-9 BLOCK 1",
+      "event_date": "2023-05-15",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN17FA084",
+      "WPR22FA240",
+      "CEN17FA354",
+      "WPR17FA085",
+      "CEN16FA282"
+    ],
+    "error_type": "false_positive",
+    "human_refusal": false,
+    "predicted_refusal": true,
+    "human_refusal_reason": null,
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "full"
+  },
+  {
+    "system": "V2",
+    "query_id": "WPR17LA138",
+    "narrative": "The private pilot reported that he conducted a preflight inspection to prepare for the local personal flight and that a minimum of 20 gallons of fuel was on board. He started the engine and taxied the airplane to an open area for a run-up. Shortly after takeoff, about 300 ft above ground level, the engine lost power. He initiated an emergency landing to a riverbed. The airplane subsequently came to rest under a highway overpass and caught fire.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-06-30",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17LA227",
+      "CEN20LA015",
+      "WPR18LA233",
+      "GAA19CA053",
+      "WPR18TA236"
+    ],
+    "error_type": "false_negative",
+    "human_refusal": true,
+    "predicted_refusal": false,
+    "human_refusal_reason": "The probable cause is explicitly undetermined because impact and fire damage precluded identification of the cause of the engine power loss; no contributing factor can be supported from the available evidence.",
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none"
+  },
+  {
+    "system": "V2",
+    "query_id": "WPR19LA171",
+    "narrative": "The pilot reported that he was practicing touch-and-go takeoffs and landings when, shortly after departure while climbing through about 400 ft above ground level in a right turn, he heard a loud bang and felt a vibration. The vibration ceased, and the pilot continued to his intended destination with no other anomalies noted. Substantial damage to the aft right fuselage was discovered during postflight inspection. Examination of the aft fuselage revealed that the fuselage skin exhibited diagonal buckling, several stringers were bent or deformed, and several bulkheads were damaged. Opposing diagonal buckles or skin fractures in an “X” pattern were noted at several locations on the fuselage skin, coincident with a stringer or bulkhead location. No obvious damage was noted to the left side of the fuselage. The damage to the airplane was consistent with an empennage flutter event; however, in the absence of additional information, the cause of the flutter event could not be determined.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "Beech 35",
+      "event_date": "2019-05-03",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA19LA021",
+      "CEN23LA407",
+      "WPR16LA174",
+      "DCA17LA145",
+      "CEN22LA236"
+    ],
+    "error_type": "false_positive",
+    "human_refusal": false,
+    "predicted_refusal": true,
+    "human_refusal_reason": null,
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "full"
+  }
+]

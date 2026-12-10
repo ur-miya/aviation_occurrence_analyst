@@ -1,4 +1,0 @@
-System,tp,fp_lexical,fp_hallucinated,fn_retrieval_miss,fn_extraction_miss,Total Errors
-B1,1,165,25,632,113,935
-V1,29,311,0,638,79,1028
-V2,29,314,0,649,68,1031

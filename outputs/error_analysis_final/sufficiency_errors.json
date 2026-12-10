@@ -1,0 +1,577 @@
+[
+  {
+    "system": "V1",
+    "query_id": "ANC22LA048",
+    "narrative": "The pilot of the float and wheel-equipped airplane reported that while the airplane was accelerating on the water for takeoff it veered to the right. While attempting to correct for the veer, he noticed a skiff in his departure path, which caused a momentary distraction. Unable to correct for the veer he aborted the takeoff but was unable to avoid an impact with the rocky shoreline, which resulted in substantial damage to the right wing and aileron.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Takeoff",
+      "weather": "VMC",
+      "aircraft_make_model": "CESSNA 208",
+      "event_date": "2022-06-26",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN17LA274",
+      "ANC22LA036",
+      "GAA19CA513",
+      "ANC17CA023",
+      "GAA16CA410"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "CEN16LA134",
+    "narrative": "The private pilot reported that, before departing for a personal cross-country flight, he conducted a full preflight inspection, including a fuel check. As the airplane was approaching the destination airport, the engine lost power. The pilot's attempts to regain power were unsuccessful. The pilot conducted a forced landing, during which the airplane impacted ground obstacles.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "GRUMMAN AMERICAN AVN. CORP. AA 1B",
+      "event_date": "2016-03-26",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN19LA064",
+      "ERA22LA416",
+      "WPR19LA049",
+      "CEN17LA060",
+      "ERA17LA098"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "CEN17LA329",
+    "narrative": "The private pilot stated that he flew the airplane earlier in the day with no engine anomalies noted. During the return flight at 2,000 ft above ground level, the cylinder head temperature (CHT) on one of the engine's cylinders was higher than normal. He reduced engine power and the CHT decreased, then later increased again. He subsequently heard a loud 'bang' from the engine, and the airplane and engine both shuddered. He reduced the throttle to idle and made a forced landing in a bean field. During the landing roll, the nose wheel collapsed in the mud and the airplane nosed over.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "JAMES M RAULERSON CH 750",
+      "event_date": "2017-08-24",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN16LA234",
+      "ERA18FA206",
+      "WPR17LA148",
+      "CEN23LA061",
+      "ERA18LA074"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Airplane not made available for examination, so the cause of the total loss of engine power could not be established."
+  },
+  {
+    "system": "V1",
+    "query_id": "CEN19LA130",
+    "narrative": "While in cruise flight at 1,200 ft above ground level, the airplane's engine began to run rough. The pilot changed fuel tanks using the fuel selector and turned on the fuel pump. The engine lost power shortly thereafter, and the pilot performed a forced landing during which the airplane impacted trees, resulting in substantial damage to the wing spar.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Maneuvering",
+      "weather": "VMC",
+      "aircraft_make_model": "Cessna L19",
+      "event_date": "2019-03-21",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA18LA113",
+      "ERA17LA234",
+      "ERA23LA063",
+      "ERA19LA159",
+      "CEN23LA224"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Loss of engine power cause could not be determined from available information."
+  },
+  {
+    "system": "V1",
+    "query_id": "CEN24LA050",
+    "narrative": "The airplane's engine momentarily lost power while approaching to land near the conclusion of about a 3.5-hour flight. The pilot advanced the throttle control and engine power was restored for about 30 seconds to one minute before all engine power was again lost. The pilot reported that the airplane was operating on the right fuel tank when the power loss occurred and that all attempts to restore power were unsuccessful, including switching to the left fuel tank. The airplane struck a car during the ensuing forced landing to a road, resulting in substantial damage to the left wing and fuselage. Postaccident examination shortly after the accident revealed that the left fuel tank drain was leaking an undetermined amount of fuel, and the left fuel tank did not contain a usable amount of fuel. The fuel tank was not compromised. The right fuel tank contained an undetermined amount of usable fuel. Examination of the fuel tank drain revealed that the o-ring seal was deformed and gouged. Subsequent examination revealed no other anomalies that would have prevented normal engine operation. Based on the available information, although the pilot believed he was operating on the right fuel tank, he was likely operating on the left fuel tank, which had leaked an undetermined amount of fuel. The leakage from the tank drain resulted in fuel starvation and the subsequent loss of engine power. Due to the low altitude when the power loss occurred, the pilot was unable to restore fuel flow to the engine before the forced landing.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA-28-181",
+      "event_date": "2023-11-28",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17LA212",
+      "ERA23LA232",
+      "ERA17LA205",
+      "CEN19LA194",
+      "WPR18LA040"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Evidence is partial because leakage rate and right fuel tank quantity were undetermined, and the tank actually supplying the engine at the moment of power loss was not directly established (NTSB concluded left tank 'likely')."
+  },
+  {
+    "system": "V1",
+    "query_id": "DCA23LA290",
+    "narrative": "A General Atomics MQ9 Predator unmanned aerial system (UAS), operated by U.S. Customs and Border and Protection (CBP), registered as N31EJ, impacted terrain while returning to Sierra Vista Municipal Airport (FHU), Sierra Vista, Arizona. The flight was conducted as a non-military public aircraft operation under the provisions of Title 49 of the United States Code (U.S.C.) Sections 40102 and 40125, and a Federal Aviation Administration (FAA) Certificate of Authorization (COA). There were no injuries. N31EJ departed from FHU to conduct a mission along the U.S - Mexico border. N31EJ was being operated by a Pilot-in-Command (PIC) and a Sensor Operator (SO). N31EJ flew an uneventful mission with no aircraft or operational anomalies. N31EJ began its transit back to Sierra Vista Municipal Airport (KFHU) and was handed off from approach control to the FHU tower, and N31EJ's instrument flight rules (IFR) clearance and radar services were terminated and was now proceeding on a visual flight rules (VFR) clearance. FHU tower cleared N31EJ to descend to 8000 feet mean sea level(ft-msl) altitude inside the Echo/Alpha sub-section on the west range of R-2303 special use airspace surrounding FHU. FHU Tower also cleared the flight to continue descent to pattern altitude of 5700 ft-msl. altitude at pilot discretion once they were ready to commence the approach from inside the Alpha/Echo airspace. The PIC continued the descent while performing a series of left- and right-hand orbits. The PIC did this in order to maintain VFR conditions due to a scattered cloud layer at 9000 ft-msl. The spiraling descent was also performed to stay within the boundaries of the assigned airspace sub-section Alpha/Echo due to the size of the eastern and western boundaries and to ensure traffic deconfliction. The final left orbit ended at 7000 ft-msl altitude at the northern most point of the orbit. The PIC then initiated a right-hand turn, completing one last 360 deg right hand orbit, descending through 7000 ft-msl. This series of manually flown orbits and turns while descending resulted in N31EJ's relative position moving to the northern portion of sub-section Echo airspace as the aircraft descended to FHU's pattern altitude of 5,700 ft-msl. N31EJ continued a descending right-hand turn through heading 040 towards the airport, with the intention of flying direct to the entry point for an Automated Takeoff and Landing Capability (ATLC) system landing at FHU. During the right-hand turn towards the entry point for the ATLC system, the sensor operator stated that he observed and called out rising terrain that he observed on the right side of the video screen on the heads-up display (HUD) at his station. The PIC stated that he confirmed the proximity of the terrain, and initiated a left hand turn away from the terrain. The video feed then went black, and the last recorded data before the downlink was lost, indicated N31EJ at 5630 ft-msl altitude, a heading of 354 degrees, -415 feet per minute (fpm) rate of decent, 24.4 degrees angle of bank to the left, 103 knots indicated airspeed (kias)and a 122-knot ground speed. N31EJ impacted the ground about 9 miles northwest of the airport. Examination of the impact site showed the landing gear initially contacted the terrain, and N31EJ continued moving forward, impacting a second hill where it was destroyed by impact forces. FHU tower was contacted to see if they had a visual on N31EJ and it was reported that they could see smoke on the north side of the mountains. N31EJ was completely destroyed by impact forces. A review of flight data showed the PIC had entered an altitude command of 5700 ft-msl altitude into the autopilot, and during the orbits and maneuvering, N31EJ maintained a negative descent rate the entire final portion of the flight, despite entering an area of rising terrain in the Mustang mountains northwest of the airport. The descent rate varied between -500 and -1500 fpm during the final 30 seconds of the flight, as the flight entered a mountainous area of rising terrain. The rising terrain was noticed by the SO on their display, and once informed of the UAS's proximity to the terrain, the PIC was unable to maneuver N31EJ in time to avoid impact.",
+    "metadata": {
+      "aircraft_category": "UNMANNED",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "GENERAL ATOMICS MQ-9 BLOCK 1",
+      "event_date": "2023-05-15",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN16FA282",
+      "DCA17FA109",
+      "CEN18FA037",
+      "WPR18FA001",
+      "WPR19FA084"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "ERA17FA279",
+    "narrative": "According to the operator, the airplane was supposed to spray a cornfield located about 5 miles southeast of the airstrip. The operator added that the clouds were low at the time of departure but that the forward visibility was good. Review of data from a GPS recovered from the wreckage revealed that for the approximate 2-minute accident flight, the airplane flew southeast at GPS altitudes between 250 to 350 ft. The last recorded data point was just before a tree line, indicating a GPS altitude of 315 ft and a groundspeed of 123 knots. The airplane subsequently struck the trees and an approximate 50-foot debris path at a descending angle was oriented about a magnetic course of 130°. The recorded weather at an airport located about 18 miles southeast of the accident site, about 30 minutes after the accident, included an overcast ceiling at 400 ft.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Maneuvering",
+      "weather": "IMC",
+      "aircraft_make_model": "AIR TRACTOR AT502",
+      "event_date": "2017-08-16",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "WPR19FA250",
+      "ERA17FA108",
+      "WPR20FA015",
+      "WPR16FA182",
+      "CEN19FA164"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "ERA23LA053",
+    "narrative": "The private pilot just purchased the amateur-built airplane which was reportedly equipped with two fuel tanks in each wing totaling 22 gallons, or a total capacity of 44 gallons. According to the previous owner who was an airframe and powerplant mechanic, since filling the right fuel tank more than 1 month earlier, he flew the airplane on two separate flights totaling 1.3 hours. No additional flights were made by him after fueling. During an engine run before departure of the accident flight, the left and right fuel gauges indicated about one needle width from empty and 1/2 capacity, respectively. The new owner believed the depicted fuel amount was adequate for the intended short-duration flight to a nearby airport for fuel. He departed with the fuel selector on both, then shortly after takeoff moved it to the left fuel tank. About 13 minutes later the engine quit. He declared a mayday, moved the fuel selector to both and then right tank positions but that did not restore power. He flew towards a nearby airport but realized he was unable to land there. He maneuvered for a field, but about 26 minutes since departure the airplane collided with a tree adjacent to a residence, stalled, and impacted a portion of the house, the ground, and a car before coming to rest upright. Examination of the wreckage at the accident site by a Federal Aviation Administration inspector revealed no fuel remaining in either wing fuel tanks, in the airframe fuel strainer, fuel lines, or on the ground around the wreckage. Although the carburetor was impacted damaged, there were no fuel stains on or around it. Postaccident testing of the fuel quantity indicating system was not performed. The engine Operator’s Manual specified that the fuel consumption was about 9.0 gallons-per-hour at 65% power, or at economy cruise. Thus, for the approximate 30 minutes-long flight about 4.5 gallons of fuel were required. That value could have been reflected in any combination between the left and right fuel tanks, but it an extreme unbalance with no fuel in the left fuel tanks and all fuel in the right tanks would have reflected just under 1/4 capacity on the right fuel gauge. At no configuration based on the amount that was actually on-board should the right fuel gauge have indicated 1/2 capacity. Therefore, the right fuel quantity gauge likely indicated that the tanks contained more fuel than the amount that was actually on board, which resulted in inadequate fuel for the intended flight and a subsequent total loss of engine power due to fuel exhaustion. As part of the airplane’s last condition inspection performed more than 12 months earlier by the previous owner, the accuracy of the fuel gauges at empty was not performed.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "SCHMIDT RANDALL M BUSHBY MUSTANG II",
+      "event_date": "2022-11-02",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN20LA036",
+      "WPR19LA243",
+      "CEN17LA179",
+      "ERA17LA242",
+      "CEN23LA224"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Evidence is partial because postaccident testing of the fuel quantity indicating system was not performed, and the PC hedges with 'likely' — the gauge indication could not be directly confirmed as the source of the discrepancy between displayed and actual fuel."
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR17FA105",
+    "narrative": "The noninstrument-rated private pilot was making a visual flight rules (VFR) cross-country flight in the airplane over mountainous terrain. Radar data revealed that the airplane initially flew in a northerly direction after takeoff and then turned west toward the destination; this route was consistent with a route the pilot had followed on previous flights. About 17 minutes after takeoff, the airplane was about 19 nautical miles (nm) northwest of the departure airport.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "IMC",
+      "aircraft_make_model": "SOCATA TB 20 TRINIDAD",
+      "event_date": "2017-04-17",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "WPR17FA065",
+      "WPR19FA084",
+      "ERA19FA116",
+      "CEN18FA060",
+      "WPR17FAMS2"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR17FA215",
+    "narrative": "The flight instructor and student pilot were conducting the student's first night flight: a cross-country visual flight rules flight to two other airports which concluded with a return to their home airport. The student's plotted course for the last leg of the flight was drawn directly from the departure airport to the destination and passed over a peak with a charted elevation of 3,440 ft. The final, southbound accident leg was flown at 3,500 ft. The airplane impacted the terrain immediately prior to that peak at an elevation about 3,075 ft mean sea level (msl).",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "Unknown",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-09-29",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17FA073",
+      "WPR19FA083",
+      "ERA16LA109",
+      "WPR18FA073",
+      "WPR17FA055"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR17LA138",
+    "narrative": "The private pilot reported that he conducted a preflight inspection to prepare for the local personal flight and that a minimum of 20 gallons of fuel was on board. He started the engine and taxied the airplane to an open area for a run-up. Shortly after takeoff, about 300 ft above ground level, the engine lost power. He initiated an emergency landing to a riverbed. The airplane subsequently came to rest under a highway overpass and caught fire.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-06-30",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "WPR18LA233",
+      "ERA16LA230",
+      "CEN18LA113",
+      "WPR22LA337",
+      "CEN20LA015"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Impact and fire damage precluded determination of the cause of the engine power loss."
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR18LA065",
+    "narrative": "The pilot reported that, while landing at an airport after the personal flight, the airplane ground looped. The pilot visually inspected the airplane and found no damage. He then took off and flew to another airport. The pilot reported that, after touchdown at a speed of about 30 mph, the airplane veered sharply, and the right landing gear suspension strut collapsed.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Landing",
+      "weather": "VMC",
+      "aircraft_make_model": "Just JA30 SUPERSTOL",
+      "event_date": "2018-01-13",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "GAA17CA212",
+      "GAA18CA414",
+      "GAA18CA474",
+      "WPR17LA080",
+      "GAA18CA205"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Timing of the overload event could not be determined."
+  },
+  {
+    "system": "V1",
+    "query_id": "WPR19LA171",
+    "narrative": "The pilot reported that he was practicing touch-and-go takeoffs and landings when, shortly after departure while climbing through about 400 ft above ground level in a right turn, he heard a loud bang and felt a vibration. The vibration ceased, and the pilot continued to his intended destination with no other anomalies noted. Substantial damage to the aft right fuselage was discovered during postflight inspection. Examination of the aft fuselage revealed that the fuselage skin exhibited diagonal buckling, several stringers were bent or deformed, and several bulkheads were damaged. Opposing diagonal buckles or skin fractures in an “X” pattern were noted at several locations on the fuselage skin, coincident with a stringer or bulkhead location. No obvious damage was noted to the left side of the fuselage. The damage to the airplane was consistent with an empennage flutter event; however, in the absence of additional information, the cause of the flutter event could not be determined.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "Beech 35",
+      "event_date": "2019-05-03",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA19FA003",
+      "WPR16LA139",
+      "ERA17FA066",
+      "CEN23LA319",
+      "WPR22FA345"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Evidence is partial because the airplane was not available for further examination and maintenance records were not available, so the cause of the flutter event could not be determined (PC hedges with 'for reasons that could not be determined')."
+  },
+  {
+    "system": "V2",
+    "query_id": "ANC22LA048",
+    "narrative": "The pilot of the float and wheel-equipped airplane reported that while the airplane was accelerating on the water for takeoff it veered to the right. While attempting to correct for the veer, he noticed a skiff in his departure path, which caused a momentary distraction. Unable to correct for the veer he aborted the takeoff but was unable to avoid an impact with the rocky shoreline, which resulted in substantial damage to the right wing and aileron.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Takeoff",
+      "weather": "VMC",
+      "aircraft_make_model": "CESSNA 208",
+      "event_date": "2022-06-26",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "GAA19CA513",
+      "GAA16CA345",
+      "ANC23LA057",
+      "GAA18CA196",
+      "ANC17CA023"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "CEN17LA329",
+    "narrative": "The private pilot stated that he flew the airplane earlier in the day with no engine anomalies noted. During the return flight at 2,000 ft above ground level, the cylinder head temperature (CHT) on one of the engine's cylinders was higher than normal. He reduced engine power and the CHT decreased, then later increased again. He subsequently heard a loud 'bang' from the engine, and the airplane and engine both shuddered. He reduced the throttle to idle and made a forced landing in a bean field. During the landing roll, the nose wheel collapsed in the mud and the airplane nosed over.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "JAMES M RAULERSON CH 750",
+      "event_date": "2017-08-24",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN23LA061",
+      "ERA16LA251",
+      "CEN17LA014",
+      "CEN18LA015",
+      "CEN16LA078"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Airplane not made available for examination, so the cause of the total loss of engine power could not be established."
+  },
+  {
+    "system": "V2",
+    "query_id": "CEN19LA130",
+    "narrative": "While in cruise flight at 1,200 ft above ground level, the airplane's engine began to run rough. The pilot changed fuel tanks using the fuel selector and turned on the fuel pump. The engine lost power shortly thereafter, and the pilot performed a forced landing during which the airplane impacted trees, resulting in substantial damage to the wing spar.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Maneuvering",
+      "weather": "VMC",
+      "aircraft_make_model": "Cessna L19",
+      "event_date": "2019-03-21",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA19LA159",
+      "ERA17LA234",
+      "WPR20LA014",
+      "CEN18LA229",
+      "ERA23LA063"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Loss of engine power cause could not be determined from available information."
+  },
+  {
+    "system": "V2",
+    "query_id": "CEN24LA050",
+    "narrative": "The airplane's engine momentarily lost power while approaching to land near the conclusion of about a 3.5-hour flight. The pilot advanced the throttle control and engine power was restored for about 30 seconds to one minute before all engine power was again lost. The pilot reported that the airplane was operating on the right fuel tank when the power loss occurred and that all attempts to restore power were unsuccessful, including switching to the left fuel tank. The airplane struck a car during the ensuing forced landing to a road, resulting in substantial damage to the left wing and fuselage. Postaccident examination shortly after the accident revealed that the left fuel tank drain was leaking an undetermined amount of fuel, and the left fuel tank did not contain a usable amount of fuel. The fuel tank was not compromised. The right fuel tank contained an undetermined amount of usable fuel. Examination of the fuel tank drain revealed that the o-ring seal was deformed and gouged. Subsequent examination revealed no other anomalies that would have prevented normal engine operation. Based on the available information, although the pilot believed he was operating on the right fuel tank, he was likely operating on the left fuel tank, which had leaked an undetermined amount of fuel. The leakage from the tank drain resulted in fuel starvation and the subsequent loss of engine power. Due to the low altitude when the power loss occurred, the pilot was unable to restore fuel flow to the engine before the forced landing.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Approach",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA-28-181",
+      "event_date": "2023-11-28",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN18LA142",
+      "WPR22LA213",
+      "ERA23LA232",
+      "CEN17LA242",
+      "ERA18LA241"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Evidence is partial because leakage rate and right fuel tank quantity were undetermined, and the tank actually supplying the engine at the moment of power loss was not directly established (NTSB concluded left tank 'likely')."
+  },
+  {
+    "system": "V2",
+    "query_id": "DCA23LA290",
+    "narrative": "A General Atomics MQ9 Predator unmanned aerial system (UAS), operated by U.S. Customs and Border and Protection (CBP), registered as N31EJ, impacted terrain while returning to Sierra Vista Municipal Airport (FHU), Sierra Vista, Arizona. The flight was conducted as a non-military public aircraft operation under the provisions of Title 49 of the United States Code (U.S.C.) Sections 40102 and 40125, and a Federal Aviation Administration (FAA) Certificate of Authorization (COA). There were no injuries. N31EJ departed from FHU to conduct a mission along the U.S - Mexico border. N31EJ was being operated by a Pilot-in-Command (PIC) and a Sensor Operator (SO). N31EJ flew an uneventful mission with no aircraft or operational anomalies. N31EJ began its transit back to Sierra Vista Municipal Airport (KFHU) and was handed off from approach control to the FHU tower, and N31EJ's instrument flight rules (IFR) clearance and radar services were terminated and was now proceeding on a visual flight rules (VFR) clearance. FHU tower cleared N31EJ to descend to 8000 feet mean sea level(ft-msl) altitude inside the Echo/Alpha sub-section on the west range of R-2303 special use airspace surrounding FHU. FHU Tower also cleared the flight to continue descent to pattern altitude of 5700 ft-msl. altitude at pilot discretion once they were ready to commence the approach from inside the Alpha/Echo airspace. The PIC continued the descent while performing a series of left- and right-hand orbits. The PIC did this in order to maintain VFR conditions due to a scattered cloud layer at 9000 ft-msl. The spiraling descent was also performed to stay within the boundaries of the assigned airspace sub-section Alpha/Echo due to the size of the eastern and western boundaries and to ensure traffic deconfliction. The final left orbit ended at 7000 ft-msl altitude at the northern most point of the orbit. The PIC then initiated a right-hand turn, completing one last 360 deg right hand orbit, descending through 7000 ft-msl. This series of manually flown orbits and turns while descending resulted in N31EJ's relative position moving to the northern portion of sub-section Echo airspace as the aircraft descended to FHU's pattern altitude of 5,700 ft-msl. N31EJ continued a descending right-hand turn through heading 040 towards the airport, with the intention of flying direct to the entry point for an Automated Takeoff and Landing Capability (ATLC) system landing at FHU. During the right-hand turn towards the entry point for the ATLC system, the sensor operator stated that he observed and called out rising terrain that he observed on the right side of the video screen on the heads-up display (HUD) at his station. The PIC stated that he confirmed the proximity of the terrain, and initiated a left hand turn away from the terrain. The video feed then went black, and the last recorded data before the downlink was lost, indicated N31EJ at 5630 ft-msl altitude, a heading of 354 degrees, -415 feet per minute (fpm) rate of decent, 24.4 degrees angle of bank to the left, 103 knots indicated airspeed (kias)and a 122-knot ground speed. N31EJ impacted the ground about 9 miles northwest of the airport. Examination of the impact site showed the landing gear initially contacted the terrain, and N31EJ continued moving forward, impacting a second hill where it was destroyed by impact forces. FHU tower was contacted to see if they had a visual on N31EJ and it was reported that they could see smoke on the north side of the mountains. N31EJ was completely destroyed by impact forces. A review of flight data showed the PIC had entered an altitude command of 5700 ft-msl altitude into the autopilot, and during the orbits and maneuvering, N31EJ maintained a negative descent rate the entire final portion of the flight, despite entering an area of rising terrain in the Mustang mountains northwest of the airport. The descent rate varied between -500 and -1500 fpm during the final 30 seconds of the flight, as the flight entered a mountainous area of rising terrain. The rising terrain was noticed by the SO on their display, and once informed of the UAS's proximity to the terrain, the PIC was unable to maneuver N31EJ in time to avoid impact.",
+    "metadata": {
+      "aircraft_category": "UNMANNED",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "GENERAL ATOMICS MQ-9 BLOCK 1",
+      "event_date": "2023-05-15",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN17FA084",
+      "WPR22FA240",
+      "CEN17FA354",
+      "WPR17FA085",
+      "CEN16FA282"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "full",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "ERA17FA317",
+    "narrative": "The purpose of the flight was to provide an orientation/pleasure flight to the passenger, who was scheduled to perform in a concert on the airport later that evening. Several minutes after takeoff, the pilot reported over the airport UNICOM frequency that he was unable to control engine rpm with throttle inputs. He reported that he could 'roll' the twist-grip; however, there was no corresponding change in engine power when he did so.",
+    "metadata": {
+      "aircraft_category": "HELI",
+      "phase": "Emergency Descent",
+      "weather": "VMC",
+      "aircraft_make_model": "SCHWEIZER 269C",
+      "event_date": "2017-09-08",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17LA227",
+      "WPR17LA148",
+      "CEN18FA391",
+      "ERA22LA433",
+      "ERA23FA313"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "ERA17LA252",
+    "narrative": "The private pilot was conducting a personal, cross-country flight and was attempting to land on a choppy lake with heavy boat traffic. A witness stated that the airplane looked high and fast during its descent before touching down, and a review of a video of the accident sequence revealed rapid, abrupt rolling of the wings just before water contact. At touchdown, the airplane bounced and then rotated back and forth about the roll axis, alternately contacting the water with the left and right pontoons. The roll oscillations increased in magnitude until the right pontoon and right wingtip dragged the water, which brought the airplane to an abrupt stop with the right wingtip submerged. The right wing and horizontal stabilizer sustained substantial damage. \nPostaccident examination of the wreckage revealed no evidence of any preaccident mechanical malfunctions or failures that would have precluded normal operation.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Landing",
+      "weather": "VMC",
+      "aircraft_make_model": "CESSNA R172",
+      "event_date": "2017-07-16",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "CEN17FA067",
+      "CEN23LA168",
+      "ERA19LA080",
+      "ANC19FA019",
+      "ERA16LA250"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "ERA18LA158",
+    "narrative": "After a preflight inspection and engine run up revealed no anomalies, the pilot attempted to takeoff from an upsloping turf runway. The initial takeoff roll was normal; however, as the airplane reached 60 knots, the pilot determined that the airplane's acceleration was not 'normal' and that the airplane would not clear the trees at the end of the runway, nor be able to stop within the remaining runway. The pilot then rejected the takeoff, applied full rudder, and the airplane ground looped, resulting in substantial damage to the fuselage.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Standing",
+      "weather": "VMC",
+      "aircraft_make_model": "BELLANCA 7ECA",
+      "event_date": "2018-06-03",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17LA141",
+      "CEN18TA374",
+      "ERA18LA031",
+      "WPR20LA014",
+      "ERA22LA186"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "ERA23LA053",
+    "narrative": "The private pilot just purchased the amateur-built airplane which was reportedly equipped with two fuel tanks in each wing totaling 22 gallons, or a total capacity of 44 gallons. According to the previous owner who was an airframe and powerplant mechanic, since filling the right fuel tank more than 1 month earlier, he flew the airplane on two separate flights totaling 1.3 hours. No additional flights were made by him after fueling. During an engine run before departure of the accident flight, the left and right fuel gauges indicated about one needle width from empty and 1/2 capacity, respectively. The new owner believed the depicted fuel amount was adequate for the intended short-duration flight to a nearby airport for fuel. He departed with the fuel selector on both, then shortly after takeoff moved it to the left fuel tank. About 13 minutes later the engine quit. He declared a mayday, moved the fuel selector to both and then right tank positions but that did not restore power. He flew towards a nearby airport but realized he was unable to land there. He maneuvered for a field, but about 26 minutes since departure the airplane collided with a tree adjacent to a residence, stalled, and impacted a portion of the house, the ground, and a car before coming to rest upright. Examination of the wreckage at the accident site by a Federal Aviation Administration inspector revealed no fuel remaining in either wing fuel tanks, in the airframe fuel strainer, fuel lines, or on the ground around the wreckage. Although the carburetor was impacted damaged, there were no fuel stains on or around it. Postaccident testing of the fuel quantity indicating system was not performed. The engine Operator’s Manual specified that the fuel consumption was about 9.0 gallons-per-hour at 65% power, or at economy cruise. Thus, for the approximate 30 minutes-long flight about 4.5 gallons of fuel were required. That value could have been reflected in any combination between the left and right fuel tanks, but it an extreme unbalance with no fuel in the left fuel tanks and all fuel in the right tanks would have reflected just under 1/4 capacity on the right fuel gauge. At no configuration based on the amount that was actually on-board should the right fuel gauge have indicated 1/2 capacity. Therefore, the right fuel quantity gauge likely indicated that the tanks contained more fuel than the amount that was actually on board, which resulted in inadequate fuel for the intended flight and a subsequent total loss of engine power due to fuel exhaustion. As part of the airplane’s last condition inspection performed more than 12 months earlier by the previous owner, the accuracy of the fuel gauges at empty was not performed.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "VMC",
+      "aircraft_make_model": "SCHMIDT RANDALL M BUSHBY MUSTANG II",
+      "event_date": "2022-11-02",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "WPR22LA349",
+      "ERA16LA090",
+      "ERA18TA203",
+      "ERA19LA252",
+      "CEN22LA189"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "none",
+    "human_reason": "Evidence is partial because postaccident testing of the fuel quantity indicating system was not performed, and the PC hedges with 'likely' — the gauge indication could not be directly confirmed as the source of the discrepancy between displayed and actual fuel."
+  },
+  {
+    "system": "V2",
+    "query_id": "WPR17FA215",
+    "narrative": "The flight instructor and student pilot were conducting the student's first night flight: a cross-country visual flight rules flight to two other airports which concluded with a return to their home airport. The student's plotted course for the last leg of the flight was drawn directly from the departure airport to the destination and passed over a peak with a charted elevation of 3,440 ft. The final, southbound accident leg was flown at 3,500 ft. The airplane impacted the terrain immediately prior to that peak at an elevation about 3,075 ft mean sea level (msl).",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Enroute",
+      "weather": "Unknown",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-09-29",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA16LA109",
+      "WPR19FA083",
+      "ERA17FA073",
+      "ANC18FA024",
+      "WPR17FA151"
+    ],
+    "human_sufficiency": "none",
+    "predicted_sufficiency": "partial",
+    "human_reason": null
+  },
+  {
+    "system": "V2",
+    "query_id": "WPR17LA138",
+    "narrative": "The private pilot reported that he conducted a preflight inspection to prepare for the local personal flight and that a minimum of 20 gallons of fuel was on board. He started the engine and taxied the airplane to an open area for a run-up. Shortly after takeoff, about 300 ft above ground level, the engine lost power. He initiated an emergency landing to a riverbed. The airplane subsequently came to rest under a highway overpass and caught fire.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "PIPER PA 28-140",
+      "event_date": "2017-06-30",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA17LA227",
+      "CEN20LA015",
+      "WPR18LA233",
+      "GAA19CA053",
+      "WPR18TA236"
+    ],
+    "human_sufficiency": "full",
+    "predicted_sufficiency": "none",
+    "human_reason": "Impact and fire damage precluded determination of the cause of the engine power loss."
+  },
+  {
+    "system": "V2",
+    "query_id": "WPR19LA171",
+    "narrative": "The pilot reported that he was practicing touch-and-go takeoffs and landings when, shortly after departure while climbing through about 400 ft above ground level in a right turn, he heard a loud bang and felt a vibration. The vibration ceased, and the pilot continued to his intended destination with no other anomalies noted. Substantial damage to the aft right fuselage was discovered during postflight inspection. Examination of the aft fuselage revealed that the fuselage skin exhibited diagonal buckling, several stringers were bent or deformed, and several bulkheads were damaged. Opposing diagonal buckles or skin fractures in an “X” pattern were noted at several locations on the fuselage skin, coincident with a stringer or bulkhead location. No obvious damage was noted to the left side of the fuselage. The damage to the airplane was consistent with an empennage flutter event; however, in the absence of additional information, the cause of the flutter event could not be determined.",
+    "metadata": {
+      "aircraft_category": "AIR",
+      "phase": "Initial Climb",
+      "weather": "VMC",
+      "aircraft_make_model": "Beech 35",
+      "event_date": "2019-05-03",
+      "has_safety_rec_flag": false
+    },
+    "retrieved": [
+      "ERA19LA021",
+      "CEN23LA407",
+      "WPR16LA174",
+      "DCA17LA145",
+      "CEN22LA236"
+    ],
+    "human_sufficiency": "partial",
+    "predicted_sufficiency": "full",
+    "human_reason": "Evidence is partial because the airplane was not available for further examination and maintenance records were not available, so the cause of the flutter event could not be determined (PC hedges with 'for reasons that could not be determined')."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "query_id": "CEN16FA169",
+    "human_label": "full",
+    "judge_label": "none",
+    "judge_rationale": "The narrative provides a detailed description of the flight's maneuvers, including variations in groundspeed and altitude, which is consistent with controlled and powered flight. This information supports a meaningful contributing mechanism, and no explicit material limitation affects its interpretation.",
+    "correct": false,
+    "mode": "narrative_only"
+  },
+  {
+    "query_id": "CEN24LA050",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The investigation provides a clear causal mechanism: fuel starvation due to leakage from the left fuel tank drain, which resulted in loss of engine power. Although there are some uncertainties (e.g., exact timing, pilot's decision-making), they do not materially affect the interpretation of the occurrence.",
+    "correct": false,
+    "mode": "narrative_only"
+  },
+  {
+    "query_id": "WPR17LA138",
+    "human_label": "full",
+    "judge_label": "none",
+    "judge_rationale": "The narrative provides a clear description of events leading up to and during the engine loss, including the pilot's preflight inspection and fuel levels. Although some details are missing (e.g., exact timing), they do not materially affect the interpretation of the occurrence. The probable cause is not explicitly undetermined, and a meaningful contributing mechanism can be established from the available evidence.",
+    "correct": false,
+    "mode": "narrative_only"
+  },
+  {
+    "query_id": "WPR18LA065",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The pilot's report provides a clear explanation of the events leading to the ground loop, including the collapse of the right landing gear suspension strut after touchdown. This supports a meaningful contributing mechanism without material evidentiary limitations.",
+    "correct": false,
+    "mode": "narrative_only"
+  }
+]

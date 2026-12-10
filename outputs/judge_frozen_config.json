@@ -1,0 +1,22 @@
+{
+  "model": "llama3.1:8b",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0.0,
+  "max_tokens": 512,
+  "prompt_version": "calibration_v1",
+  "prompt_template": "src\\aviation_eval\\sufficiency_calibration_v1.txt",
+  "prompt_sha256": "b79dcd5403b84de36484865e876b6b596cb03a609542a8ca89548a2d42892ddf",
+  "validation_mode": "reference_context",
+  "development_dataset": "data/judge_splits/development.jsonl",
+  "validation_dataset": "data/judge_splits/validation.jsonl",
+  "selection_criterion": "macro_f1",
+  "development_metrics": {
+    "accuracy": 0.9,
+    "macro_f1": 0.6470588235294118,
+    "cohen_kappa": 0.6296296296296297,
+    "schema_validity": 1.0,
+    "recall_none": 1.0,
+    "recall_partial": 0.0,
+    "recall_full": 1.0
+  }
+}

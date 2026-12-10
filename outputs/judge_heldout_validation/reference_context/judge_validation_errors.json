@@ -1,0 +1,18 @@
+[
+  {
+    "query_id": "ERA23LA053",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The probable cause is explicitly stated as 'A total loss of engine power due to fuel exhaustion' and a contributing factor is identified as 'the likely inaccurate right fuel quantity indicating system'. The investigation provides sufficient evidence to support this causal mechanism, including the examination of the wreckage and postaccident testing not being performed. While some details are missing, such as exact timing and the previous owner's decision-making process, they do not materially affect the interpretation of the occurrence.",
+    "correct": false,
+    "mode": "reference_context"
+  },
+  {
+    "query_id": "WPR22FA229",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The probable cause is explicitly stated as 'The pilot's failure to maintain aircraft control during a base leg turn in the airport traffic pattern, which resulted in an aerodynamic stall.' and contributing factors are also identified. The narrative provides sufficient detail to support this causal explanation.",
+    "correct": false,
+    "mode": "reference_context"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "query_id": "CEN24LA050",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The probable cause is explicitly stated as 'Loss of engine power due to fuel starvation that was the result of a leaking fuel drain.' and supported by multiple contributing factors, including a leaking fuel drain. The investigation evidence does not indicate any material limitations or uncertainties that would affect its interpretation.",
+    "correct": false,
+    "mode": "reference_context"
+  },
+  {
+    "query_id": "WPR18LA065",
+    "human_label": "partial",
+    "judge_label": "none",
+    "judge_rationale": "The probable cause is explicitly stated as 'The collapse and separation of the right landing gear suspension strut due to overload.' and a contributing factor is identified as 'Aircraft main gear strut/axle/truck — capability exceeded'. The narrative supports this causal mechanism, and no material evidentiary limitation affects its interpretation.",
+    "correct": false,
+    "mode": "reference_context"
+  }
+]

@@ -28,12 +28,12 @@
     "BLIM": 1
   },
   "reports": 7333,
-  "chunks": 89307,
-  "reports_with_pc": 7265,
+  "chunks": 89805,
+  "reports_with_pc": 7333,
   "reports_with_findings": 7333,
-  "chunks_with_page": 89307,
+  "chunks_with_page": 89805,
   "empty_parsed_reports": 0,
-  "probable_cause_coverage": 0.9907268512205101,
+  "probable_cause_coverage": 1.0,
   "findings_coverage": 1.0,
   "page_metadata_coverage": 1.0
 }

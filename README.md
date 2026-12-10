@@ -1,1 +1,497 @@
 # aviation_occurrence_analyst
+# Aviation Occurrence Analyst
+
+An evidence-grounded LLM-based decision-support system for historical aviation occurrence analysis using NTSB investigation reports.
+
+## 1. Project Overview
+
+### Problem
+
+Aviation safety analysts need to identify historical occurrences that resemble a newly reported event and examine their documented contributing factors. Manually searching thousands of investigation reports is time-consuming, particularly when similar events are described using different terminology.
+
+### Target User
+
+An aviation safety analyst conducting preliminary historical occurrence comparisons.
+
+### Supported Decision
+
+Identify relevant historical occurrences and determine which documented contributing factors warrant further human investigation.
+
+The system does not determine the cause of the current occurrence, issue operational safety instructions, or replace professional accident investigation.
+
+### Why Use an LLM?
+
+Traditional keyword retrieval can identify potentially relevant reports but cannot directly synthesize their contributing factors into an evidence-supported comparison.
+
+An LLM provides:
+
+- Natural-language interpretation of occurrence narratives.
+- Historical occurrence comparison.
+- Contributing factor extraction.
+- Structured evidence attribution.
+- Uncertainty and evidence sufficiency assessment.
+
+The retrieval-only baseline provides a non-generative alternative against which the LLM-based approaches are evaluated.
+
+## 2. Dataset
+
+The historical corpus consists of NTSB aviation investigation reports obtained from a publicly available consolidated dataset.
+
+Source file:
+
+`data/final_reports_2016-23_cons_2024-12-24.csv`
+
+| Property | Value |
+|---|---:|
+| Original CSV records | 7,462 |
+| Verified historical reports | 7,333 |
+| Structural chunks | 89,805 |
+| Maximum structural chunk size | 500 words |
+| Golden evaluation queries | 50 |
+| Retrieval-eligible queries | 46 |
+| Expected refusal queries | 4 |
+| Interpretation-leakage subset | 17 |
+
+The corpus is filtered and verified against the frozen manifest before structural indexing.
+
+The golden dataset contains occurrence narratives, metadata, manually annotated relevant historical reports, contributing factors, evidence references, refusal labels, uncertainty labels and evidence sufficiency labels.
+
+The current query report is excluded from historical retrieval.
+
+### Dataset Files
+
+- `data/golden_set_final.jsonl`: frozen human-annotated evaluation dataset.
+- `data/judge_splits/development.jsonl`: judge development subset.
+- `data/judge_splits/validation.jsonl`: held-out judge validation subset.
+
+The large source CSV is excluded from Git and must be obtained separately using the dataset documentation.
+
+## 3. System Versions
+
+| System | Retrieval | Generation | Evidence validation |
+|---|---|---|---|
+| B0 | Fixed-size BM25 | None | Not applicable |
+| B1 | Fixed-size BM25 | Free-text LLM | No enforced verbatim citations |
+| V1 | Structural BM25 | Structured LLM output | Deterministic citation verification |
+| V2 | Hybrid retrieval and reranking | Structured LLM output | Deterministic citation verification |
+
+### B0 — Retrieval-Only Baseline
+
+Uses fixed-size report chunks and BM25 ranking to retrieve the five most relevant historical reports.
+
+### B1 — Free-Text Generation Baseline
+
+Uses the same retrieval approach as B0, followed by LLM-generated historical comparison.
+
+An additional extraction step converts the free-text output into a representation suitable for evaluation.
+
+### V1 — Structural Evidence-Grounded RAG
+
+Uses report structure to identify sections and page boundaries.
+
+The pipeline retrieves historical reports, obtains relevant investigation evidence, generates a schema-constrained response and verifies its citations.
+
+### V2 — Hybrid Retrieval and Reranking
+
+Extends the structural RAG pipeline with sparse and dense retrieval, metadata-aware ranking and cross-encoder reranking.
+
+The generation and citation verification mechanisms retain the structured evidence-grounded approach.
+
+## 4. Architecture
+
+```text
+Occurrence narrative and metadata
+                |
+                v
+       Historical retrieval
+                |
+                v
+      Historical report lookup
+                |
+                v
+       Evidence preparation
+                |
+                v
+          LLM generation
+                |
+                v
+        Schema validation
+                |
+                v
+       Citation verification
+                |
+                v
+    Structured historical comparison
+                |
+                v
+          Human analyst review
+```
+
+The structured systems use a controlled execution pipeline rather than unrestricted autonomous tool execution.
+
+The final response is intended for human review.
+
+## 5. Structured Output
+
+The structured response includes:
+
+- Occurrence summary.
+- Similar historical occurrences.
+- Historical report identifiers.
+- Similarity explanations.
+- Documented contributing factors.
+- Evidence passages and citation metadata.
+- Refusal decision.
+- Uncertainty classification and rationale.
+- Evidence sufficiency classification and explanation.
+
+Pydantic models enforce the output schema.
+
+Citation verification checks report identifiers, chunk identifiers, source sections, page metadata and verbatim evidence passages.
+
+The system does not autonomously generate operational safety recommendations.
+
+## 6. Tools and Autonomy
+
+The structural pipeline provides two read-only operations:
+
+| Tool | Purpose |
+|---|---|
+| `search_reports` | Retrieve ranked historical reports for an occurrence narrative |
+| `lookup_report` | Retrieve structured investigation evidence for a specified report |
+
+These operations have explicit input and output contracts.
+
+A controlled retrieval and generation sequence is used because the task does not require unrestricted agent autonomy.
+
+The system cannot modify historical investigation records or execute operational aviation decisions. Consequential decisions remain the responsibility of qualified human analysts.
+
+## 7. Structural Parsing
+
+The parser identifies investigation sections, preserves page boundaries and creates chunks containing report identifiers, section labels, page numbers and source text.
+
+Automatic parsing quality assessment was conducted across the complete verified corpus.
+
+| Metric | Result |
+|---|---:|
+| Reports assessed | 7,333 |
+| Chunks generated | 89,805 |
+| Source pages assessed | 48,675 |
+| Probable-cause detection accuracy | 100% |
+| Findings detection accuracy | 100% |
+| Page attribution accuracy | 100% |
+| Chunk authenticity | 100% |
+| Normalized body-text preservation | 100% |
+| Detected parsing errors | 0 |
+| Parser regression tests | 10/10 passed |
+
+These results represent rule-based structural verification against extracted report text, not independent semantic annotation or PDF extraction validation.
+
+See `docs/parsing_assessment.md`.
+
+## 8. Models
+
+| Component | Model |
+|---|---|
+| Generation | qwen3.8-27b |
+| Dense retrieval | BAAI/bge-small-en-v1.5 |
+| Cross-encoder reranking | cross-encoder/ms-marco-MiniLM-L-6-v2 |
+| Independent evaluation judge | llama3.1:8b |
+
+The generation model is accessed through an OpenAI-compatible endpoint.
+
+The evaluation judge runs locally through Ollama.
+
+## 9. Installation
+
+### Tested Environment
+
+- Windows.
+- Python 3.12.3.
+- NVIDIA GeForce RTX 3060 Laptop GPU.
+- PyTorch 2.5.1 with CUDA 12.1.
+- Sentence Transformers 3.3.1.
+- Transformers 4.46.3.
+
+Create a virtual environment:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+For the tested CUDA configuration, install PyTorch using:
+
+```powershell
+python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+```
+
+Install the remaining dependencies:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Configure the Python module path:
+
+```powershell
+$env:PYTHONPATH="src"
+```
+
+The file `requirements-v2-lock.txt` records the exact installed Windows CUDA environment used for the final experiments.
+
+The lock file is platform-specific and may require adjustments for other operating systems or CPU-only installations.
+
+The existing experimental environment passed `pip check` and all parser regression tests. Installation from scratch using the final lock file has not been independently verified.
+
+### Model Configuration
+
+Configure the generation endpoint and API credentials according to the system configuration.
+
+Store credentials in a local `.env` file or environment variables. Do not commit credentials to Git.
+
+For local judge evaluation, install Ollama and obtain the judge model:
+
+```powershell
+ollama pull llama3.1:8b
+```
+
+Configure the judge endpoint:
+
+```dotenv
+JUDGE_BASE_URL=http://127.0.0.1:11434/v1
+JUDGE_MODEL=llama3.1:8b
+JUDGE_API_KEY=ollama
+```
+
+The local judge does not require a paid external API.
+
+## 10. Running the Systems
+
+Run all commands from the repository root with the source corpus and required model configuration available.
+
+### B0
+
+```powershell
+python -m aviation_b0.run --output-dir outputs/b0
+```
+
+### B1
+
+```powershell
+python scripts/run_b1.py
+```
+
+### V1
+
+```powershell
+python scripts/run_v1.py --output-dir outputs/v1
+```
+
+### V2
+
+```powershell
+python scripts/run_v2.py --output-dir outputs/v2_full
+```
+
+Use fresh output directories when repeating experiments to avoid overwriting published results.
+
+Large retrieval indexes and embedding caches are excluded from Git and can be rebuilt.
+
+## 11. Common Evaluation
+
+All four systems are evaluated against the same frozen golden dataset.
+
+The common evaluator computes retrieval metrics, exact factor matching, evidence authenticity, response availability and available structured-output metrics.
+
+### Deterministic Evaluation
+
+```powershell
+python scripts/run_evaluation.py --systems B0 B1 V1 V2 --output-dir outputs/common_deterministic
+```
+
+### Evaluation with LLM Judge
+
+```powershell
+python scripts/run_evaluation.py --judge --systems B0 B1 V1 V2 --cache-dir outputs/shared_judge_cache --output-dir outputs/common_final
+```
+
+The evaluator supports cached judge verdicts to reduce repeated model calls.
+
+The published evaluation results are available in `outputs/common_final`.
+
+## 12. Final Evaluation Results
+
+### Retrieval and Generation Quality
+
+| Metric | B0 | B1 | V1 | V2 |
+|---|---:|---:|---:|---:|
+| Recall@5 | 14.17% | 14.17% | 13.91% | 15.91% |
+| nDCG@5 | 13.42% | 13.42% | 13.70% | 13.48% |
+| Exact factor F1 | N/A | 0.19% | 6.01% | 6.44% |
+| Semantic factor F1 | N/A | 4.02% | 9.27% | 11.39% |
+| Schema validity | N/A | N/A | 100% | 100% |
+| Evidence authenticity | N/A | 0% | 100% | 100% |
+| Citation validity | N/A | N/A | 100% | 100% |
+| Refusal accuracy | N/A | N/A | 94% | 90% |
+| Refusal recall | N/A | N/A | 25% | 25% |
+| Evidence sufficiency accuracy | N/A | N/A | 74% | 76% |
+
+Semantic factor matching is exploratory and has not been independently validated against human equivalence annotations.
+
+Evidence authenticity measures verbatim source presence. Failure of this check does not necessarily imply hallucination, and successful verification does not establish logical entailment.
+
+### Latency and Token Usage
+
+| Metric | B0 | B1 | V1 | V2 |
+|---|---:|---:|---:|---:|
+| Mean recorded latency | N/A | 5.35 s | 9.55 s | 9.46 s |
+| Total prompt tokens | N/A | 95,616 | 241,625 | 236,255 |
+| Total completion tokens | N/A | 34,119 | 64,680 | 61,198 |
+| Total recorded tokens | N/A | 129,735 | 306,305 | 297,453 |
+
+B1 latency and token usage include the additional evaluation extraction step.
+
+B0 does not use an LLM. Its comparable end-to-end latency is not available in the common evaluation artifacts.
+
+Monetary generation costs are not reported because the applicable endpoint pricing is unavailable.
+
+## 13. LLM-as-a-Judge
+
+An independent Llama 3.1 8B model is used for:
+
+- Semantic factor equivalence.
+- Evidence-support assessment.
+- Evidence sufficiency classification.
+
+The evidence sufficiency judge was calibrated on a development subset of 20 queries and evaluated on a disjoint held-out subset of 30 queries.
+
+| Validation metric | Result |
+|---|---:|
+| Held-out queries | 30 |
+| Schema validity | 100% |
+| Accuracy | 93.33% |
+| Macro F1 | 82.05% |
+| Weighted F1 | 91.79% |
+| Cohen's kappa | 0.7248 |
+| Majority-class baseline accuracy | 83.33% |
+
+The selected judge configuration and prompt are frozen. The prompt SHA256 was verified after evaluation.
+
+The validation establishes agreement with human sufficiency labels under the reference-context evaluation condition. It does not independently validate semantic equivalence or evidence-support judgments.
+
+### Judge Execution Statistics
+
+| Metric | Result |
+|---|---:|
+| Cumulative traced calls | 1,730 |
+| Schema-valid traced calls | 1,730 |
+| Total recorded tokens | 658,081 |
+| Mean model-call latency | 3.83 s |
+| New calls in final evaluation | 377 |
+| Cache hits in final evaluation | 1,142 |
+| Failed calls in final evaluation | 0 |
+
+The cumulative statistics include earlier evaluations whose verdicts were reused.
+
+See `docs/judge_validation.md` for methodology and limitations.
+
+## 14. Interpretation Leakage Analysis
+
+Seventeen golden queries contain investigative interpretations that may overlap with final accident conclusions.
+
+V1 was evaluated using both original and preliminary narrative variants.
+
+| Metric | Full narrative | Preliminary narrative |
+|---|---:|---:|
+| Recall@5 | 22.45% | 16.57% |
+| nDCG@5 | 23.20% | 18.63% |
+| Exact factor F1 | 9.04% | 8.01% |
+| Schema validity | 100% | 100% |
+| Citation validity | 100% | 100% |
+
+Removing investigative interpretations reduces retrieval effectiveness while preserving structural response reliability.
+
+See `docs/V1_leakage_analysis.md`.
+
+## 15. Error Analysis
+
+The final error analysis separates missed reference factors according to whether their associated historical reports were retrieved.
+
+| Metric | B1 | V1 | V2 |
+|---|---:|---:|---:|
+| Retrieval-stage factor misses | 632 | 647 | 651 |
+| Generation-stage exact misses | 113 | 62 | 62 |
+| Conditional exact factor recall | 0.88% | 37.37% | 34.74% |
+| Retrieval share of exact misses | 84.83% | 91.26% | 91.30% |
+
+Retrieval is the dominant source of missed reference factors.
+
+Structured generation improves conditional factor extraction and citation verifiability. However, both structured systems correctly refuse only one of four expected refusal queries.
+
+Reproduce the error analysis:
+
+```powershell
+python scripts/analyze_errors.py --evaluation-dir outputs/common_final --golden data/golden_set_final.jsonl --output-dir outputs/error_analysis_final
+```
+
+See `docs/error_analysis.md` for detailed results and limitations.
+
+## 16. Parsing Assessment and Tests
+
+```powershell
+python scripts/assess_parsing_quality.py --output-dir outputs/parsing_quality
+python -m pytest tests/ -v
+```
+
+The parsing assessment evaluates all historical reports without additional LLM calls.
+
+## 17. Security and Responsible Use
+
+The structured pipeline treats retrieved documents as untrusted data.
+
+Its implemented safeguards include:
+
+- Explicit structured-output validation.
+- Restricted historical report identifiers.
+- Deterministic citation verification.
+- Read-only retrieval operations.
+- Evidence insufficiency and refusal decisions.
+- Human review of consequential decisions.
+
+These safeguards do not establish complete resistance to prompt injection or other adversarial inputs.
+
+The dedicated threat model, attack evaluation and before-and-after security results must be included in the final team submission.
+
+
+## 18. Reproducibility and Tracing
+
+The repository retains final predictions, evaluation metrics, per-query results, parser assessment results, judge verdicts and available model-call traces.
+
+The traces record model configuration, prompts, responses, latency and token usage.
+
+Large rebuildable indexes and intermediate development experiments are excluded from Git.
+
+## 19. Limitations
+
+- Historical relevance annotations may be incomplete.
+- Retrieval recall remains low across all systems.
+- Exact factor matching may underestimate valid paraphrases.
+- Semantic matching and evidence-support judgments require further independent validation.
+- Verbatim citations do not guarantee logical entailment.
+- Refusal performance remains insufficient for autonomous consequential decisions.
+- Human labels may rely on final investigation evidence unavailable in preliminary narratives.
+- The system evaluation dataset was also used during development and is not a fully independent held-out benchmark.
+- No statistical significance claims are made.
+- Monetary generation costs and local judge electricity costs are unavailable.
+
+
+## 20. Conclusion
+
+The project demonstrates the benefits of structured evidence-grounded generation for historical aviation occurrence comparison.
+
+V1 and V2 substantially improve factor extraction and citation authenticity compared with free-text generation. V2 achieves the highest macro retrieval recall and factor F1, while V1 achieves the highest nDCG and refusal accuracy.
+
+Retrieval coverage, evidence sufficiency and refusal reliability remain important limitations.
+
+The system is intended to assist qualified aviation safety analysts rather than replace professional investigation or independently make aviation safety decisions.

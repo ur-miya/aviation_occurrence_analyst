@@ -1,0 +1,1802 @@
+[
+  {
+    "system": "B1",
+    "query_id": "ANC19TA017",
+    "report_id": "CEN18FA037",
+    "factor": "Decision to continue VFR into IMC",
+    "evidence": "The pilot's decision to continue visual flight into instrument meteorological conditions is a primary factor in similar loss of control incidents.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC19TA017",
+    "report_id": "ANC19FA033",
+    "factor": "Spatial disorientation",
+    "evidence": "The pilot's reported experience of spatial disorientation upon entering IMC aligns with findings in similar cases where disorientation led to loss of control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC19TA017",
+    "report_id": "CEN17FA354",
+    "factor": "Inadequate weather planning/decision making",
+    "evidence": "The pilot's decision to maneuver in marginal VFR conditions and continue into IMC reflects inadequate preflight weather planning and decision making.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC19TA017",
+    "report_id": "WPR18FA001",
+    "factor": "Mountainous terrain",
+    "evidence": "The presence of mountainous/hilly terrain contributed to the outcome in similar cases involving CFIT in such environments.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC19TA017",
+    "report_id": "ERA23FA131",
+    "factor": "Controlled flight into terrain",
+    "evidence": "The sequence of events resulting in the aircraft entering IMC and colliding with terrain is consistent with controlled flight into terrain (CFIT) findings.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC22LA048",
+    "report_id": "CEN18LA070",
+    "factor": "Loss of directional control during takeoff",
+    "evidence": "The query narrative describes the airplane veering to the right during acceleration, which aligns with the loss of directional control cited in this historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ANC22LA048",
+    "report_id": "CEN17LA274",
+    "factor": "Inadequate abort decision or execution",
+    "evidence": "The historical report highlights the failure to abort takeoff after exceeding normal takeoff distance or reaching rudder control limits, which is comparable to the query pilot's inability to correct the veer and avoid impact after initiating an abort.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16FA169",
+    "report_id": "CEN18FA011",
+    "factor": "Pilot Decision Making/Judgment",
+    "evidence": "The historical report identifies pilot decision making as a key factor in unsafe flight paths, which is comparable to the query's description of complex, non-standard maneuvering.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16FA169",
+    "report_id": "CEN18FA011",
+    "factor": "Pilot Monitoring Environment",
+    "evidence": "The historical finding regarding the pilot's monitoring of the environment is relevant to the query's description of the aircraft's specific course changes and maneuvers.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16FA169",
+    "report_id": "DCA17IA202",
+    "factor": "Pilot Knowledge of Procedures",
+    "evidence": "The historical finding regarding the pilot's knowledge of procedures and regulatory requirements is applicable to the query's context of a personal flight involving specific navigational maneuvers.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA134",
+    "report_id": "WPR17LA036",
+    "factor": "Fuel Starvation or Exhaustion",
+    "evidence": "The historical report identifies fuel starvation during approach as a cause for total loss of engine power, which aligns with the query's phase of flight and outcome.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA134",
+    "report_id": "CEN19LA064",
+    "factor": "Inadequate Fuel Planning or Quantity Determination",
+    "evidence": "The historical report cites inadequate preflight and in-flight fuel planning leading to fuel exhaustion, a plausible factor given the pilot's report of a preflight check that may not have accurately reflected usable fuel.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA134",
+    "report_id": "ERA20TA005",
+    "factor": "Preflight Inspection Limitations",
+    "evidence": "The historical report notes that preflight inspections can fail to detect issues like water contamination, suggesting that the pilot's reported preflight check in the query may not have identified the underlying fuel system issue.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA297",
+    "report_id": "WPR22LA334",
+    "factor": "Exhaust Valve Failure",
+    "evidence": "The historical report identifies a fatigue fracture of the No. 4 exhaust valve head as the cause of partial power loss, directly mirroring the No. 4 valve failure in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA297",
+    "report_id": "CEN17LA317",
+    "factor": "Extended Time Since Overhaul",
+    "evidence": "The historical report cites extended time since the last overhaul as a contributing factor to valve failure, comparable to the query engine's 2,146.9 hours since overhaul exceeding the 1,800-hour TBO.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA297",
+    "report_id": "ERA18LA259",
+    "factor": "Fatigue and Wear",
+    "evidence": "The historical report attributes partial power loss to a fractured exhaust valve resulting from fatigue, wear, or corrosion, consistent with the age and usage of the query engine.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA297",
+    "report_id": "CEN17LA317",
+    "factor": "Maintenance Deficiency",
+    "evidence": "The historical report lists \"Not serviced/maintained\" as a finding, aligning with the query's documentation showing the valve was not repaired or replaced despite exceeding recommended intervals.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN16LA297",
+    "report_id": "ERA18LA259",
+    "factor": "Forced Landing on Unsuitable Terrain",
+    "evidence": "The historical report notes that a fractured exhaust valve resulted in a forced landing on unsuitable terrain, similar to the query's landing in a field with a berm impact.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN17LA329",
+    "report_id": "CEN16LA234",
+    "factor": "Engine Mechanical Failure",
+    "evidence": "The query's description of a loud bang and shuddering following CHT anomalies is consistent with the mechanical failure of an engine component, such as the exhaust valve key spring failure cited in this historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN17LA329",
+    "report_id": "WPR17LA148",
+    "factor": "Forced Landing in Unprepared Terrain",
+    "evidence": "The pilot's forced landing in a bean field, which resulted in the nose wheel collapsing, mirrors the contribution of rough or unprepared terrain to the outcome in this historical case.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN17LA329",
+    "report_id": "WPR17LA148",
+    "factor": "Loss of Engine Power",
+    "evidence": "The pilot's reduction of throttle to idle and subsequent forced landing indicates a loss of engine power, a factor identified in this historical report, although the specific cause in the query remains to be determined.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN18LA313",
+    "report_id": "WPR18LA158",
+    "factor": "Tail Rotor Hub Fatigue Failure",
+    "evidence": "The historical report identifies propeller hub fracture due to high-cycle fatigue, which is mechanically analogous to the fatigue crack initiation and propagation observed in the query's tail rotor hub boss.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN18LA313",
+    "report_id": "WPR19LA255",
+    "factor": "Tail Rotor Blade Separation",
+    "evidence": "The historical report cites in-flight separation of a tail rotor blade due to a fatigue crack, directly mirroring the query's finding of a tail rotor blade fracturing and separating at the spar.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN18LA313",
+    "report_id": "WPR22LA221",
+    "factor": "Dynamic Rollover During Landing",
+    "evidence": "The historical report notes a subsequent rollover of the helicopter following a tail rotor event, consistent with the query's outcome where the helicopter experienced a dynamic rollover during the emergency landing sequence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA124",
+    "report_id": "CEN18FA371",
+    "factor": "Failure to secure inoperative engine",
+    "evidence": "The historical report identifies the pilot's failure to secure the right engine following a loss of power as a key contributing factor to the subsequent aerodynamic stall.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA124",
+    "report_id": "CEN18FA371",
+    "factor": "Failure to properly configure aircraft for emergency",
+    "evidence": "The historical report cites the pilot's failure to properly configure the airplane for the go-around, which parallels the query pilot's failure to ensure flaps were up.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA124",
+    "report_id": "CEN18FA371",
+    "factor": "Incorrect use of equipment/systems",
+    "evidence": "The historical findings list \"Personnel issues Use of equip/system - Pilot\" and \"Personnel issues Use of checklist - Pilot,\" supporting the query narrative's indication that the pilot did not follow emergency procedures.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA124",
+    "report_id": "ERA18FA244",
+    "factor": "Loss of control due to engine failure",
+    "evidence": "The historical report attributes the accident to the pilot's loss of control during approach following a total loss of engine power, highlighting the critical nature of handling engine-out scenarios in the approach phase.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA155",
+    "report_id": "WPR20FA031",
+    "factor": "Spatial Disorientation",
+    "evidence": "The historical report identifies spatial disorientation as the direct cause of loss of control in dark night conditions, which aligns with the query's likely cause.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA155",
+    "report_id": "ANC17FA049",
+    "factor": "Lack of Instrument Rating",
+    "evidence": "The historical report cites the pilot's status as non-instrument-rated as a key factor in the decision to fly into dark night conditions leading to disorientation.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA155",
+    "report_id": "WPR20FA031",
+    "factor": "Limited Night Experience",
+    "evidence": "The historical report notes that limited experience flying in night conditions contributed to the accident, comparable to the query pilot's lack of recent flight activity.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19FA155",
+    "report_id": "ERA19FA181",
+    "factor": "Dark Night Conditions",
+    "evidence": "The historical report identifies dark night conditions as an environmental factor affecting operation, consistent with the query's remote, unlit accident site.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA125",
+    "report_id": "GAA18CA404",
+    "factor": "Loss of directional control during landing roll",
+    "evidence": "The historical report identifies the pilot's failure to maintain directional control during the landing roll as the probable cause, mirroring the query's veering event.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA125",
+    "report_id": "WPR19LA180",
+    "factor": "Pilot error in aircraft control",
+    "evidence": "Findings from this report attribute the incident to personnel issues regarding aircraft control, consistent with the pilot's reported input during the query occurrence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA125",
+    "report_id": "ERA19TA192",
+    "factor": "Crosswind effect on operation",
+    "evidence": "This report cites crosswind conditions as an environmental factor affecting operations, which aligns with the query pilot's report of counteracting crosswinds.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA125",
+    "report_id": "CEN19LA198",
+    "factor": "Runway excursion due to control failure",
+    "evidence": "The probable cause in this case was the failure to maintain directional control resulting in a ground loop, a mechanism similar to the query's veering and subsequent excursion.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA130",
+    "report_id": "CEN17LA041",
+    "factor": "Fuel Selector Valve Malfunction or Debris",
+    "evidence": "The historical report identifies debris in the fuel selector valve as a cause for restricted fuel flow and engine power loss, which aligns with the query's symptom of the engine running rough before total failure.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA130",
+    "report_id": "CEN16LA115",
+    "factor": "Improper Fuel Selector Positioning",
+    "evidence": "The historical report notes that improper placement of the fuel selector handle between tank positions can restrict fuel flow, a plausible mechanical explanation for the initial rough running and subsequent power loss in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA130",
+    "report_id": "WPR18LA040",
+    "factor": "Inadequate Fuel Management or Planning",
+    "evidence": "The historical report cites inadequate in-flight fuel management as a cause for fuel starvation, which is a common underlying factor for engine roughness and power loss during cruise.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA130",
+    "report_id": "WPR18LA040",
+    "factor": "Failure to Follow Proper Procedures After Power Loss",
+    "evidence": "The historical report highlights the pilot's failure to follow proper procedures after losing engine power as a contributing factor to the accident outcome, relevant to the query's forced landing impact.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN19LA130",
+    "report_id": "CEN17LA041",
+    "factor": "Forced Landing on Rough Terrain",
+    "evidence": "The historical report describes a forced landing on rough terrain following fuel starvation, which is directly comparable to the query's impact with trees and resulting structural damage.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA188",
+    "report_id": "ERA22LA410",
+    "factor": "Incorrect Service/Maintenance",
+    "evidence": "Historical data indicates that incorrect service or maintenance during engine overhauls can lead to incompatible component installation and complete loss of power.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA188",
+    "report_id": "CEN16LA273",
+    "factor": "Reciprocating Engine Cylinder Section Failure",
+    "evidence": "Similar incidents involving separated rocker arm assemblies have resulted in partial loss of engine power and subsequent forced landings.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA188",
+    "report_id": "WPR22LA334",
+    "factor": "Fence Collision Impact",
+    "evidence": "Environmental hazards such as fences can exacerbate damage during a forced landing following a loss of engine power.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA397",
+    "report_id": "ANC18LA021",
+    "factor": "Pilot's improper decision making regarding takeoff conditions",
+    "evidence": "Historical data indicates that improper decisions to attempt takeoff in conditions with insufficient performance margins can result in loss of control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA397",
+    "report_id": "ERA18TA144",
+    "factor": "Failure to maintain aircraft control during maneuver",
+    "evidence": "The pilot's failure to maintain control while executing a maneuver (exiting runway in the historical case, 180° turn in the query) is a comparable factor.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN23LA397",
+    "report_id": "ERA23FA078",
+    "factor": "Incorrect action performance during initial climb",
+    "evidence": "The historical report cites improper control inputs during the takeoff initial climb as a cause for loss of control, similar to the query's failed climb and turn.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA050",
+    "report_id": "ERA17LA212",
+    "factor": "Inadequate Fuel Management",
+    "evidence": "The pilot's belief that he was operating on the right tank while actually operating on the leaking left tank indicates a failure in proper fuel management and monitoring.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA050",
+    "report_id": "WPR18LA040",
+    "factor": "Failure to Follow Emergency Procedures",
+    "evidence": "The pilot's unsuccessful attempts to restore power, including switching tanks, suggest a potential failure to follow proper emergency procedures or checklist items for fuel starvation.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA050",
+    "report_id": "ERA23LA232",
+    "factor": "Preflight Inspection Deficiency",
+    "evidence": "The presence of a deformed and gouged o-ring seal in the fuel tank drain suggests a potential deficiency in preflight inspection or maintenance that failed to identify the compromised seal.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA053",
+    "report_id": "GAA16LA325",
+    "factor": "Main Rotor Blade Damage",
+    "evidence": "Historical report GAA16LA325 identifies substantial damage to main rotor blades as a key finding associated with windscreen failure and structural impact.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA053",
+    "report_id": "DCA20IA034",
+    "factor": "Structural Damage to Fantail/Stabilizer",
+    "evidence": "Historical report DCA20IA034 notes damage to the horizontal stabilizer, which is comparable to the monocoque structure damage of the fantail observed in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "CEN24LA053",
+    "report_id": "CEN16LA330",
+    "factor": "Pitch Control Cuff Vulnerability",
+    "evidence": "Historical report CEN16LA330 highlights the main rotor head system and pitch control cuff as critical areas susceptible to failure or damage, aligning with the specific damage location in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA290",
+    "report_id": "ERA19FA210",
+    "factor": "Decision making/judgment - Flight crew",
+    "evidence": "The pilot's decision to continue a manual spiraling descent in mountainous terrain while maintaining VFR conditions, rather than adhering to a safer approach profile or aborting, mirrors the poor judgment seen in historical cases where pilots continued flights into hazardous conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA290",
+    "report_id": "ERA19FA210",
+    "factor": "Monitoring equip/instruments - Flight crew",
+    "evidence": "The pilot's failure to adequately monitor the aircraft's position relative to rising terrain until the sensor operator called out the hazard, resulting in a late reaction, is comparable to the failure to monitor instruments and respond to warnings in similar incidents.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA290",
+    "report_id": "WPR18FA001",
+    "factor": "Mountainous/hilly terrain - Contributed to outcome",
+    "evidence": "The presence of rising terrain in the Mustang Mountains northwest of the airport, which the aircraft entered while descending, directly contributed to the controlled flight into terrain, similar to the environmental factor cited in historical mountainous terrain accidents.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA290",
+    "report_id": "ERA17FA274",
+    "factor": "Aircraft control - Pilot",
+    "evidence": "The pilot's inability to arrest the descent and maneuver the aircraft away from the terrain in time, leading to a high rate of descent into the ground, reflects a loss of effective control management during the critical final phase of flight.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA290",
+    "report_id": "ERA19FA210",
+    "factor": "CRM/MRM techniques - Flight crew",
+    "evidence": "The reliance on the Sensor Operator to identify the terrain hazard before the Pilot-in-Command fully reacted suggests a potential gap in crew resource management and shared situational awareness, comparable to the inadequate CRM cited in historical multi-crew accidents.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA462",
+    "report_id": "DCA16IA215",
+    "factor": "Convective turbulence",
+    "evidence": "Historical investigations identify convective turbulence as a primary environmental factor causing personnel injuries in similar enroute scenarios.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA462",
+    "report_id": "DCA17LA183",
+    "factor": "Convective turbulence",
+    "evidence": "Encounters with convective turbulence are a recurring cause of injury and operational disruption in comparable flight phases.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA462",
+    "report_id": "DCA23LA175",
+    "factor": "Convective turbulence",
+    "evidence": "The direct encounter with convective turbulence is cited as the probable cause in similar historical cases involving personnel effects.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "DCA23LA462",
+    "report_id": "DCA19CA034",
+    "factor": "Convective turbulence",
+    "evidence": "Severe turbulence encounters are identified as the probable cause in historical reports affecting aircraft operation and personnel.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA16LA137",
+    "report_id": "DCA23LA378",
+    "factor": "Environmental turbulence encounter",
+    "evidence": "The historical report identifies an inadvertent encounter with convectively induced turbulence during descent as the probable cause, which aligns with the query's description of severe turbulence during descent.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA16LA137",
+    "report_id": "DCA23LA378",
+    "factor": "Lack of turbulence awareness",
+    "evidence": "The findings cite \"Awareness of condition\" regarding convective turbulence, suggesting the pilot may not have been fully aware of the specific turbulence hazards present in the approach path.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA144",
+    "report_id": "CEN22LA414",
+    "factor": "Pilot decision making/judgment",
+    "evidence": "The query narrative describes the pilot intentionally maneuvering toward rising terrain and trees, mirroring the decision-making failure identified in CEN22LA414.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA144",
+    "report_id": "CEN22LA414",
+    "factor": "Failure to maintain clearance from rising terrain",
+    "evidence": "The aircraft's inability to clear the trees and terrain in the query aligns with the failure to maintain clearance from rising terrain cited in CEN22LA414.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA144",
+    "report_id": "CEN18LA206",
+    "factor": "Impact with trees",
+    "evidence": "The query occurrence involved the landing gear striking trees, which is a direct environmental factor contributing to the outcome as seen in CEN18LA206.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA144",
+    "report_id": "GAA18CA325",
+    "factor": "Failure to maintain altitude",
+    "evidence": "The aircraft did not climb quickly enough to clear the obstacles, consistent with the failure to maintain altitude noted in GAA18CA325.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA279",
+    "report_id": "ANC17FA009",
+    "factor": "Altitude - Not attained/maintained",
+    "evidence": "The query aircraft flew at GPS altitudes between 250 to 350 ft, which is comparable to the \"altitude that was too low to allow for recovery\" cited in the historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA279",
+    "report_id": "ANC17FA009",
+    "factor": "Monitoring environment - Pilot",
+    "evidence": "The pilot's failure to recognize altitude deviations in the query narrative mirrors the historical finding of \"inability to recognize altitude deviations... due to the sun glare\" (adapted here to low visibility/IMC).",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA279",
+    "report_id": "CEN18FA053",
+    "factor": "Decision making/judgment - Pilot",
+    "evidence": "The decision to operate in low cloud conditions with limited forward visibility reflects the \"decision making/judgment\" issues identified in the historical report involving dark night conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA317",
+    "report_id": "WPR17LA093",
+    "factor": "Throttle Cable Separation",
+    "evidence": "Historical data indicates that separation of the throttle cable can result in a partial loss of engine power and a disconnect between control input and engine response.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA317",
+    "report_id": "WPR17LA093",
+    "factor": "Mechanical Failure of Control System",
+    "evidence": "The query narrative describes a mechanical disconnect where the pilot could move the control (twist-grip) but saw no engine response, mirroring the mechanical failure mode of a separated throttle cable.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA317",
+    "report_id": "ANC18LA059",
+    "factor": "Undetermined Mechanical Cause",
+    "evidence": "In similar cases of partial power loss where no obvious mechanical malfunction was found post-accident, the cause remains undetermined, suggesting potential for subtle mechanical or fuel system issues not immediately visible.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17FA317",
+    "report_id": "ERA19LA145",
+    "factor": "Undetermined Cause During Takeoff",
+    "evidence": "Historical reports note that partial loss of engine power during takeoff can occur for reasons that cannot be determined based on available information, highlighting the difficulty in diagnosing such events without specific evidence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17LA252",
+    "report_id": "CEN23LA247",
+    "factor": "Pilot's failure to maintain aircraft control during landing",
+    "evidence": "The historical report identifies the failure to attain/maintain aircraft control during maneuvering over a lake as a primary cause, comparable to the query's loss of control during roll oscillations.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17LA252",
+    "report_id": "CEN17LA283",
+    "factor": "Environmental impact of choppy surface on operation",
+    "evidence": "The historical report cites choppy surface conditions as an environmental factor affecting aircraft operation, which aligns with the query's description of a choppy lake.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA17LA252",
+    "report_id": "CEN17LA283",
+    "factor": "Pilot's decision making/judgment regarding landing conditions",
+    "evidence": "The historical report highlights improper decision making by the pilot in the context of adverse environmental conditions (choppy water), suggesting a similar judgment error in the query's attempt to land in heavy boat traffic and chop.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18FA016",
+    "report_id": "ERA17FA190",
+    "factor": "Spatial disorientation",
+    "evidence": "The historical report identifies spatial disorientation as a primary cause of loss of control during a missed approach in IMC, which aligns with the query's radar data showing a descending spiral.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18FA016",
+    "report_id": "ERA16FA100",
+    "factor": "Loss of aircraft control",
+    "evidence": "The comparable case cites loss of airplane control during a missed approach in IMC due to spatial disorientation, mirroring the query's phase of flight and outcome.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18FA016",
+    "report_id": "ERA18FA114",
+    "factor": "Decision making/judgment",
+    "evidence": "The historical finding regarding the pilot's decision to continue into IMC despite lack of currency is relevant to the query's context of a non-instrument-rated pilot operating in night IMC.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18FA016",
+    "report_id": "ERA18FA114",
+    "factor": "Use of available resources",
+    "evidence": "The query narrative highlights the pilot's specific action to verify weather via AWOS, which relates to the historical finding concerning the pilot's failure to request additional assistance or use resources effectively.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18FA016",
+    "report_id": "ERA17FA066",
+    "factor": "Weather planning",
+    "evidence": "The historical report cites weather planning as a contributing factor in flights into adverse conditions, which is pertinent to the query's operation in night IMC with low ceilings.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA158",
+    "report_id": "WPR18LA166",
+    "factor": "Delayed decision to abort takeoff",
+    "evidence": "The pilot's delayed decision to abort the takeoff is a common factor in similar runway overrun and rejection scenarios.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA158",
+    "report_id": "WPR17LA160",
+    "factor": "Improper rejected takeoff technique",
+    "evidence": "The pilot's failure to properly conduct a rejected takeoff, specifically regarding aircraft control and braking, is comparable to the ground loop caused by full rudder application in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA158",
+    "report_id": "WPR18LA275",
+    "factor": "Decision making/judgment regarding runway conditions",
+    "evidence": "The pilot's failure to identify that he was not utilizing the full runway for takeoff highlights the critical importance of assessing available runway length before committing to a takeoff.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA158",
+    "report_id": "WPR17LA160",
+    "factor": "Environmental constraint (Trees)",
+    "evidence": "The presence of trees at the end of the runway was a decision-related condition that contributed to the outcome in a similar case.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA165",
+    "report_id": "ERA17LA307",
+    "factor": "Improper Torque Application",
+    "evidence": "Historical evidence indicates that maintenance personnel's failure to apply proper torque to through bolts can result in shifting main bearings and crankshaft failure.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA165",
+    "report_id": "ERA18FA137",
+    "factor": "Fretting Due to Preload Failure",
+    "evidence": "Inadequate thru-bolt preload tension has been linked to fretting between engine crankcase halves, which is consistent with the pitting found in the query occurrence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA165",
+    "report_id": "CEN18LA159",
+    "factor": "Bearing Displacement and Lubrication Loss",
+    "evidence": "Improper torque on engine through-bolt nuts can cause relative movement between crankcase halves, leading to main journal bearing damage and loss of oil lubrication.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA165",
+    "report_id": "ERA19LA062",
+    "factor": "Maintenance Error During Component Replacement",
+    "evidence": "Improper assembly of the engine during overhaul or maintenance can result in lubrication restrictions due to bearing shifts, mirroring the query's context of recent camshaft/lifter replacement.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18LA165",
+    "report_id": "CEN16LA107",
+    "factor": "Crankshaft Fatigue Failure",
+    "evidence": "Improper torque of the crankcase through bolts is a documented cause of crankshaft failure, aligning with the fatigue fracture observed in the query engine.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18TA144",
+    "report_id": "GAA18CA086",
+    "factor": "Rotor Speed Management",
+    "evidence": "The historical case highlights the critical importance of managing main rotor rotation during ground operations, as failure to stop or control rotation can lead to blade strikes.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA18TA144",
+    "report_id": "ERA22LA269",
+    "factor": "Rotor Blade Strike Mechanism",
+    "evidence": "The historical finding regarding \"blade flapping\" and rotor parameters not being maintained provides a comparable mechanism for how rotor blades can strike the aircraft or ground when speed or control is not properly managed.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA22LA430",
+    "report_id": "ERA17FA153",
+    "factor": "Crosswind Conditions",
+    "evidence": "The query narrative explicitly states the airplane was in a left crosswind, a condition identified in similar reports as a factor in loss of control during go-arounds.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA22LA430",
+    "report_id": "GAA19CA050",
+    "factor": "Improper Go-Around Procedure",
+    "evidence": "The pilot initiated the go-around at a 90-degree left angle, which aligns with the \"improper go-around procedure\" cited in similar cases where pilots failed to maintain proper heading or bank control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA22LA430",
+    "report_id": "GAA19CA409",
+    "factor": "Loss of Lateral/Bank Control",
+    "evidence": "The description of the airplane \"crabbing hard\" and turning 90 degrees suggests a failure to maintain lateral/bank control, a finding present in similar crosswind go-around incidents.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA22LA430",
+    "report_id": "ERA17FA153",
+    "factor": "Angle of Attack Exceedance Risk",
+    "evidence": "The combination of a low approach and a sharp 90-degree turn during a go-around creates a high risk of exceeding the critical angle of attack, a probable cause in similar tailwheel/crosswind scenarios.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA043",
+    "report_id": "WPR18LA203",
+    "factor": "Delayed decision to conduct a go-around",
+    "evidence": "The pilot stated it was \"too late\" to go around after recognizing the approach was unstable and groundspeed was high.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA043",
+    "report_id": "WPR18LA203",
+    "factor": "Unstable approach/glide path",
+    "evidence": "The pilot was \"too high on approach,\" indicating the aircraft was not on a stabilized glide path prior to the final segment.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA043",
+    "report_id": "GAA19CA050",
+    "factor": "Collision with obstacle",
+    "evidence": "The historical report identifies an environmental obstacle (pole) as contributing to the outcome of a landing area overshoot, similar to the log pile collision in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA053",
+    "report_id": "CEN20LA036",
+    "factor": "Fuel Quantity Indicator Malfunction",
+    "evidence": "The query narrative indicates the right fuel gauge likely displayed more fuel than actually on board, mirroring the \"Aircraft Fuel quantity indicator - Malfunction\" finding in the historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA053",
+    "report_id": "WPR19LA049",
+    "factor": "Pilot Fuel Planning Error",
+    "evidence": "The pilot's reliance on inaccurate gauge readings for a short-duration flight without verifying actual fuel levels aligns with the \"Personnel issues Fuel planning - Pilot\" factor identified in the historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA23LA053",
+    "report_id": "CEN20LA036",
+    "factor": "Failure to Visually Confirm Fuel",
+    "evidence": "The pilot's decision to depart based solely on gauge indications without a visual check of the fuel tanks corresponds to the \"Personnel issues Expectation/assumption - Pilot\" and failure to visually confirm fuel in the historical report.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA24LA020",
+    "report_id": "CEN22LA165",
+    "factor": "Directional Control Loss",
+    "evidence": "The historical finding of \"Aircraft Directional control - Not attained/maintained\" aligns with the query narrative where the airplane veered left off the runway despite pilot input.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA24LA020",
+    "report_id": "ERA23LA165",
+    "factor": "Crosswind/Gust Effects",
+    "evidence": "The query mentions \"gusting wind\" during the initial go-around, which is comparable to the \"gusting crosswind conditions\" cited in this report as a factor in losing directional control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA24LA020",
+    "report_id": "WPR18LA216",
+    "factor": "Pilot Control Input",
+    "evidence": "The finding of \"Personnel issues Aircraft control - Pilot\" is relevant as the query pilot attempted to apply brakes and maintain control but failed to prevent the excursion.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "ERA24LA020",
+    "report_id": "WPR22LA248",
+    "factor": "Braking Efficacy",
+    "evidence": "The query notes the pilot applied wheel brakes but the aircraft still veered off, similar to the \"Aircraft Brake - Incorrect use/operation\" or inadequate braking findings in this historical case.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA16CA397",
+    "report_id": "GAA16CA465",
+    "factor": "Directional Control Loss",
+    "evidence": "The historical report identifies failure to maintain directional control during an attempted go-around as a primary cause of runway excursion and nose-over, which parallels the query's aborted landing scenario.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA16CA397",
+    "report_id": "GAA17CA579",
+    "factor": "Pitch Control Loss",
+    "evidence": "The historical report cites failure to maintain pitch control during landing as a cause of bounced landings, relevant to the query where the aircraft \"settled\" after adding power, suggesting potential difficulty in managing pitch attitude during the transition from landing to climb.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA16CA397",
+    "report_id": "GAA16CA465",
+    "factor": "Pilot Error in Go-Around",
+    "evidence": "The historical report attributes the accident to the pilot's failure to maintain control during an attempted go-around, aligning with the query narrative where the pilot added full power during an aborted landing.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA081",
+    "report_id": "ERA18LA054",
+    "factor": "Instructor Remedial Action",
+    "evidence": "The historical report identifies the flight instructor’s inadequate remedial action as a contributing factor to loss of control on takeoff.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA081",
+    "report_id": "ERA18LA054",
+    "factor": "Student Control Inputs",
+    "evidence": "The historical report cites the student pilot’s improper control inputs as the primary cause of loss of control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA081",
+    "report_id": "GAA17CA166",
+    "factor": "Instructor Control Inputs",
+    "evidence": "The historical report attributes the accident to the flight instructor's incorrect control inputs during takeoff.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA292",
+    "report_id": "GAA17CA250",
+    "factor": "Environmental issues Gust/dust - Effect on operation",
+    "evidence": "The historical report identifies \"Dust devil/whirlwind - Effect on operation\" as a finding, which is directly comparable to the query narrative's description of a \"gust of wind and dust\" affecting the aircraft.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA292",
+    "report_id": "GAA17CA198",
+    "factor": "Personnel issues Aircraft control - Pilot",
+    "evidence": "The historical report cites \"Aircraft control - Pilot\" as a finding, relevant to the query where the pilot failed to maintain runway alignment after the gust caused the trike to veer.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA561",
+    "report_id": "ANC19LA053",
+    "factor": "Inadvertent Brake Application",
+    "evidence": "The probable cause was identified as the pilot's inadvertent application of the airplane's brakes, which resulted in a nose over.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA561",
+    "report_id": "GAA17CA224",
+    "factor": "Loss of Directional Control",
+    "evidence": "The pilot receiving instruction failed to maintain directional control during the landing roll, which was a primary factor in the occurrence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA561",
+    "report_id": "GAA17CA224",
+    "factor": "Incorrect Brake Usage",
+    "evidence": "The probable cause included the pilot receiving instruction's incorrect brake usage during the landing roll.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA561",
+    "report_id": "GAA17CA199",
+    "factor": "Unintentional Brake Operation",
+    "evidence": "The student pilot's subsequent inadvertent brake application following a loss of directional control resulted in a nose-over.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA17CA561",
+    "report_id": "GAA20CA082",
+    "factor": "Student Pilot Control Failure",
+    "evidence": "The pilot receiving instruction failed to maintain directional control and inadvertently applied the left brake pedal during the landing roll.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA034",
+    "report_id": "GAA19CA252",
+    "factor": "Improper net gun firing resulting in rotor impact",
+    "evidence": "The historical report identifies the gunner's improper net gun firing as the probable cause, which resulted in a net weight impacting the rotor blades, directly mirroring the query's observation of rotor discoloration after a net shot.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA034",
+    "report_id": "WPR18FA074",
+    "factor": "Failure to ensure net clearance from aircraft components",
+    "evidence": "The historical report cites the gunner's failure to ensure the net maintained clearance from the tail rotor as the probable cause, suggesting a similar lack of clearance verification may have allowed the net to strike the main rotor in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA034",
+    "report_id": "WPR18FA074",
+    "factor": "Passenger (Gunner) incorrect action performance",
+    "evidence": "The findings list \"Personnel issues Incorrect action performance - Passenger,\" indicating that the operational error originated from the cabin crew rather than the pilot, consistent with the query where the gunner initiated the shot.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA047",
+    "report_id": "CEN20LA029",
+    "factor": "Loss of directional control during takeoff",
+    "evidence": "The historical report identifies the pilot's failure to maintain directional control during takeoff as a primary cause of a similar nose-over incident.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA047",
+    "report_id": "GAA18CA123",
+    "factor": "Crosswind conditions affecting operation",
+    "evidence": "The historical report cites crosswind and gusts as environmental factors that contributed to the loss of lateral and directional control during a go-around.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA047",
+    "report_id": "ERA17LA091",
+    "factor": "Improper pilot input or control application",
+    "evidence": "The historical report links improper braking/control usage during takeoff to a nose-over accident, comparable to the pilot's reported application of downward pressure in the query.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA047",
+    "report_id": "ERA19LA187",
+    "factor": "Lack of experience with specific aircraft type",
+    "evidence": "The historical report notes that lack of experience in the make and model of the airplane contributed to a loss of directional control during takeoff.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA186",
+    "report_id": "GAA19CA192",
+    "factor": "Improper Landing Flare",
+    "evidence": "The query pilot reported flaring too early, which aligns with the historical finding of an \"improper landing flare\" leading to a hard landing or bounce.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA186",
+    "report_id": "GAA18CA302",
+    "factor": "Loss of Directional Control",
+    "evidence": "The query narrative describes the airplane drifting to the left and the pilot over-correcting, mirroring the historical failure to \"maintain directional control during landing with a crosswind.\"",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA186",
+    "report_id": "GAA16CA453",
+    "factor": "Crosswind Effect",
+    "evidence": "The occurrence involved a slight right crosswind, comparable to the historical \"Crosswind - Effect on operation\" finding which contributed to the loss of control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA186",
+    "report_id": "GAA18CA302",
+    "factor": "Failure to Maintain Airspeed",
+    "evidence": "The query pilot's over-correction after the wing strike led to a stall, consistent with the historical \"failure to maintain airspeed during an aborted landing.\"",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA265",
+    "report_id": "GAA19CA452",
+    "factor": "Failure to monitor environment",
+    "evidence": "The historical report identifies the pilot's failure to maintain clearance from a telephone pole during an agricultural application flight as the probable cause, directly mirroring the query's collision with a pole.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA265",
+    "report_id": "GAA17CA385",
+    "factor": "Failure to see and avoid obstacles",
+    "evidence": "The historical report cites the pilot's failure to see and avoid a tower during an agricultural application flight, supporting the factor of inadequate visual scanning for fixed obstacles.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA265",
+    "report_id": "WPR18LA107",
+    "factor": "Failure to maintain sufficient altitude",
+    "evidence": "The historical report attributes the accident to the pilot's failure to maintain sufficient altitude to avoid power lines, suggesting that low altitude operations during application may have contributed to the query's collision.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA471",
+    "report_id": "GAA18CA282",
+    "factor": "Lateral Control Loss",
+    "evidence": "The historical report identifies the failure to maintain lateral control during a soft-field takeoff as the probable cause, which aligns with the query's description of the airplane drifting left and the wing dipping.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA471",
+    "report_id": "GAA19CA496",
+    "factor": "Soft Surface Effect",
+    "evidence": "The historical report cites the effect of a soft surface on operation as a finding, which is relevant given the query specifies a soft-field runway.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA471",
+    "report_id": "CEN16LA300",
+    "factor": "Lateral Control Not Maintained",
+    "evidence": "The historical report lists \"Aircraft Lateral/bank control - Not attained/maintained\" as a finding, consistent with the query's narrative of the left wing dipping and contacting the ground.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA18CA471",
+    "report_id": "CEN23LA108",
+    "factor": "Delayed Soft-Field Procedure",
+    "evidence": "The historical report identifies a delayed soft-field takeoff procedure as a cause for inadequate airspeed and climb rate, which is a potential procedural factor in soft-field operations, though the query does not explicitly confirm a delay.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA454",
+    "report_id": "GAA20CA033",
+    "factor": "Failure to maintain clearance from wires",
+    "evidence": "The historical report identifies the pilot's failure to maintain clearance from power wires while maneuvering at a low altitude as the probable cause.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA454",
+    "report_id": "WPR16FA120",
+    "factor": "Inadequate visual lookout for wires",
+    "evidence": "The historical report cites the pilot's inadequate visual lookout, which resulted in a failure to maintain clearance from guy wires during an aerial application flight.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA454",
+    "report_id": "WPR22LA140",
+    "factor": "Failure to see and avoid wires",
+    "evidence": "The historical report attributes the accident to the pilot’s failure to see and avoid wires while conducting an aerial application flight.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA454",
+    "report_id": "WPR19TA061",
+    "factor": "Low altitude operation",
+    "evidence": "The historical report notes that the pilot failed to maintain clearance from power transmission wires while flying at low altitude.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA525",
+    "report_id": "GAA19CA052",
+    "factor": "Improper Glidepath",
+    "evidence": "The historical report identifies an improper glidepath during a night landing as the probable cause for a similar collision with approach infrastructure.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA525",
+    "report_id": "GAA19CA052",
+    "factor": "Dark Conditions",
+    "evidence": "The historical findings cite dark conditions as an environmental issue affecting personnel during a night landing accident.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA525",
+    "report_id": "DCA18IA081",
+    "factor": "Runway/Approach Lighting Status",
+    "evidence": "The historical report identifies airport lighting issues as a contributing factor to the outcome, which aligns with the query's NOTAMs regarding out-of-service visual approach slope indicators and end lighting.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA535",
+    "report_id": "WPR19TA018",
+    "factor": "Failure to maintain adequate airspeed during maneuvering",
+    "evidence": "The historical report identifies the pilot's failure to maintain airspeed during a sharp turn at low altitude as the direct cause of an aerodynamic stall, which parallels the query's description of the aircraft getting \"too slow\" while maneuvering.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA535",
+    "report_id": "GAA17CA453",
+    "factor": "Exceedance of critical angle of attack leading to aerodynamic stall",
+    "evidence": "The historical report cites the pilot's exceedance of the airplane's critical angle of attack while maneuvering as the probable cause of an aerodynamic stall at low altitude, consistent with the query's report of an aerodynamic stall.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "GAA19CA535",
+    "report_id": "CEN17LA027",
+    "factor": "Loss of aircraft control during low-altitude application operations",
+    "evidence": "The historical report attributes the accident to the pilot's failure to maintain clearance and control during agricultural application operations, providing a comparable context for loss of control during similar low-altitude spraying tasks.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR17FA065",
+    "factor": "Decision to continue VFR flight into IMC",
+    "evidence": "The historical report identifies the pilot's continued visual flight rules flight into instrument meteorological conditions as the primary cause of controlled flight into terrain.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR17FA065",
+    "factor": "Inadequate preflight weather planning",
+    "evidence": "The historical findings cite the pilot's inadequate preflight weather planning as a contributing factor to the accident.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR17FA065",
+    "factor": "Poor decision-making",
+    "evidence": "The historical report explicitly lists the pilot's poor decision-making as a contributing factor to the outcome.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR17FA065",
+    "factor": "Flight over mountainous terrain",
+    "evidence": "The historical findings indicate that mountainous or hilly terrain contributed to the outcome of the accident.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR18FA001",
+    "factor": "Lack of instrument rating",
+    "evidence": "The historical report highlights that the pilot was noninstrument-rated, which limited their ability to safely navigate IMC conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA105",
+    "report_id": "WPR18FA001",
+    "factor": "Forecasted weather below VFR minima",
+    "evidence": "The historical probable cause notes that the pilot departed with en route weather conditions forecasted to be less than visual meteorological conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA215",
+    "report_id": "WPR19FA083",
+    "factor": "Failure to Maintain Terrain Clearance",
+    "evidence": "The historical report identifies a student pilot's failure to maintain clearance from mountainous terrain as a probable cause for a similar controlled flight into terrain accident.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA215",
+    "report_id": "ERA19LA022",
+    "factor": "Decision Making/Judgment in Night Operations",
+    "evidence": "The historical report cites a student pilot's improper decision to conduct a solo cross-country flight at night as a contributing factor to an accident involving terrain impact.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17FA215",
+    "report_id": "WPR19FA083",
+    "factor": "Monitoring Environment",
+    "evidence": "The historical report highlights personnel issues related to monitoring the environment as a finding in a case involving a student pilot failing to maintain terrain clearance.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17LA138",
+    "report_id": "WPR18TA236",
+    "factor": "Fuel Starvation/Management",
+    "evidence": "Historical data indicates that total loss of engine power can result from fuel starvation due to inadequate preflight inspection or fluid management errors.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17LA138",
+    "report_id": "ERA23FA188",
+    "factor": "Engine Detonation",
+    "evidence": "Similar incidents have identified engine detonation, often linked to fuel grade or spark plug degradation, as a cause for power loss leading to collision with terrain or structures.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR17LA138",
+    "report_id": "ERA23LA383",
+    "factor": "Undetermined Mechanical Failure",
+    "evidence": "Historical reports note that total loss of engine power during initial climb can occur for undetermined reasons, suggesting potential mechanical issues not immediately visible during preflight.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR18LA065",
+    "report_id": "WPR17LA080",
+    "factor": "Loss of directional control during landing",
+    "evidence": "Historical data indicates that pilot failure to maintain directional control is a common factor in ground loop incidents during the landing phase.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR18LA065",
+    "report_id": "ANC16LA059",
+    "factor": "Landing gear suspension failure",
+    "evidence": "Preexisting fatigue fractures in the suspension system can lead to gear failure and subsequent loss of directional control during landing.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR18LA065",
+    "report_id": "CEN18TA296",
+    "factor": "Unidentified landing gear failure",
+    "evidence": "Main landing gear failures can occur for undetermined reasons, resulting in a loss of directional control during the ground roll.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "GAA19CA192",
+    "factor": "Improper Landing Flare",
+    "evidence": "The student pilot's improper landing flare resulted in a hard landing, which is consistent with the query pilot's failure to attain a proper flare leading to a bounce.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "GAA19CA192",
+    "factor": "Failure to Maintain Directional Control",
+    "evidence": "The pilot's subsequent failure to maintain directional control in gusting crosswind conditions resulted in a runway excursion and nose-over, mirroring the query occurrence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "GAA19CA192",
+    "factor": "Effect of Gusts on Operation",
+    "evidence": "Gusts were identified as an environmental issue affecting operation, aligning with the query's mention of gusting crosswind conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "GAA19CA192",
+    "factor": "Effect of Crosswind on Operation",
+    "evidence": "Crosswind was cited as an environmental issue affecting operation, supporting the query's context of a left crosswind component.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "CEN17LA144",
+    "factor": "Pilot Decision Making/Judgment",
+    "evidence": "The failure to conduct a go-around after a bounced landing represents a decision-making error comparable to the instructor's failure to maintain proper airspeed and angle of attack during a go-around in similar conditions.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA006",
+    "report_id": "ERA17LA026",
+    "factor": "Crosswind Response/Compensation",
+    "evidence": "The pilot's improper landing flare in gusting crosswind conditions led to structural failure, indicating that inadequate compensation for crosswind is a critical factor in such scenarios.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA171",
+    "report_id": "CEN23LA319",
+    "factor": "Empennage Flutter",
+    "evidence": "The historical report identifies tail boom structure failure due to cyclic torsion overloading as a result of flutter in the empennage, which matches the query's damage pattern.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR19LA171",
+    "report_id": "CEN23LA319",
+    "factor": "Undetermined Flutter Cause",
+    "evidence": "The historical report explicitly states that the reason for the flutter could not be determined, mirroring the query's inability to identify the specific trigger for the event.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR22FA229",
+    "report_id": "WPR17FA155",
+    "factor": "Pilot distraction due to mechanical failure",
+    "evidence": "The historical report identifies pilot distraction due to an equipment failure as a contributing factor to loss of control, which aligns with the query pilot's reported focus on landing gear trouble.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR22FA229",
+    "report_id": "WPR17FA155",
+    "factor": "Failure to maintain adequate airspeed during maneuvering",
+    "evidence": "The query narrative describes a roll into the ground during a turn, a scenario consistent with the historical finding of failure to maintain airspeed while maneuvering for landing.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR22FA229",
+    "report_id": "WPR22FA331",
+    "factor": "Pilot's failure to maintain aircraft control",
+    "evidence": "The historical report cites pilot control issues as a primary factor in post-takeoff accidents, comparable to the query pilot's loss of control during the return pattern.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR22FA229",
+    "report_id": "CEN16FA172",
+    "factor": "Loss of control at low altitude",
+    "evidence": "The historical report notes loss of control at low altitude as a result of maneuvering issues, which is consistent with the query occurrence's impact during a low-altitude turn.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR23LA277",
+    "report_id": "WPR23LA146",
+    "factor": "Wake Turbulence Encounter",
+    "evidence": "The query pilot was cautioned of wake turbulence from a preceding aircraft, mirroring the environmental hazard identified in the historical case where wake turbulence led to loss of control.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR23LA277",
+    "report_id": "WPR22LA072",
+    "factor": "Loss of Aircraft Control",
+    "evidence": "The pilot's corrective action resulted in a roll force and ground contact, comparable to the loss of airplane control cited in the historical report involving wake turbulence.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR23LA277",
+    "report_id": "ANC24LA010",
+    "factor": "Failure to Maintain Stabilized Approach",
+    "evidence": "The pilot contacted the runway misaligned with the centerline, indicating a failure to maintain the required descent/approach/glide path and alignment as seen in the historical case.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  },
+  {
+    "system": "B1",
+    "query_id": "WPR23LA277",
+    "report_id": "WPR16FA172",
+    "factor": "Pilot Decision Making/Judgment",
+    "evidence": "The pilot's decision to aim for a touchdown point beyond the wake turbulence and the subsequent corrective input reflect the decision-making and judgment factors attributed to pilots in similar wake turbulence scenarios.",
+    "historical": true,
+    "evidence_available": true,
+    "authentic": false
+  }
+]

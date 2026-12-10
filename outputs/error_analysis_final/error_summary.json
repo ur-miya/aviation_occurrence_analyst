@@ -1,0 +1,213 @@
+{
+  "golden_queries": 50,
+  "B0": {
+    "retrieval": {
+      "eligible_queries": 46,
+      "zero_recall_queries": 29,
+      "nonzero_recall_queries": 17,
+      "perfect_recall_queries": 0,
+      "total_reference_report_occurrences": 171,
+      "total_retrieved_reference_occurrences": 25,
+      "total_missed_reference_occurrences": 146,
+      "macro_recall_at_5": 0.14166666666666666,
+      "micro_recall_at_5": 0.14619883040935672,
+      "macro_ndcg_at_5": 0.13421030615943197
+    }
+  },
+  "B1": {
+    "retrieval": {
+      "eligible_queries": 46,
+      "zero_recall_queries": 29,
+      "nonzero_recall_queries": 17,
+      "perfect_recall_queries": 0,
+      "total_reference_report_occurrences": 171,
+      "total_retrieved_reference_occurrences": 25,
+      "total_missed_reference_occurrences": 146,
+      "macro_recall_at_5": 0.14166666666666666,
+      "micro_recall_at_5": 0.14619883040935672,
+      "macro_ndcg_at_5": 0.13421030615943197
+    },
+    "factors": {
+      "eligible_queries": 46,
+      "reference_factors": 746,
+      "predicted_unique_factors": 191,
+      "accessible_reference_factors": 114,
+      "inaccessible_reference_factors": 632,
+      "exact_matches": 1,
+      "matched_accessible_factors": 1,
+      "matched_outside_retrieval": 0,
+      "retrieval_stage_misses": 632,
+      "generation_stage_exact_misses": 113,
+      "unmatched_predictions": 190,
+      "factor_retrieval_ceiling_micro": 0.15281501340482573,
+      "conditional_exact_recall_micro": 0.008771929824561403,
+      "retrieval_share_of_exact_misses": 0.8483221476510067,
+      "generation_share_of_exact_misses": 0.15167785234899328,
+      "overall_exact_factor_recall_micro": 0.0013404825737265416
+    },
+    "decisions": {
+      "refusal_evaluated_queries": 0,
+      "refusal_errors": 0,
+      "refusal_error_types": {},
+      "sufficiency_evaluated_queries": 0,
+      "sufficiency_errors": 0,
+      "sufficiency_error_types": {}
+    },
+    "evidence": {
+      "nonverbatim_or_unverified_passages": 180,
+      "queries_with_citation_or_guardrail_errors": 0,
+      "exploratory_judge_label_counts": {
+        "partially_supported": 12,
+        "unsupported": 4
+      }
+    }
+  },
+  "V1": {
+    "retrieval": {
+      "eligible_queries": 46,
+      "zero_recall_queries": 31,
+      "nonzero_recall_queries": 15,
+      "perfect_recall_queries": 0,
+      "total_reference_report_occurrences": 171,
+      "total_retrieved_reference_occurrences": 24,
+      "total_missed_reference_occurrences": 147,
+      "macro_recall_at_5": 0.1391304347826087,
+      "micro_recall_at_5": 0.14035087719298245,
+      "macro_ndcg_at_5": 0.13695475442231614
+    },
+    "factors": {
+      "eligible_queries": 46,
+      "reference_factors": 746,
+      "predicted_unique_factors": 362,
+      "accessible_reference_factors": 99,
+      "inaccessible_reference_factors": 647,
+      "exact_matches": 37,
+      "matched_accessible_factors": 37,
+      "matched_outside_retrieval": 0,
+      "retrieval_stage_misses": 647,
+      "generation_stage_exact_misses": 62,
+      "unmatched_predictions": 325,
+      "factor_retrieval_ceiling_micro": 0.13270777479892762,
+      "conditional_exact_recall_micro": 0.37373737373737376,
+      "retrieval_share_of_exact_misses": 0.9125528913963329,
+      "generation_share_of_exact_misses": 0.08744710860366714,
+      "overall_exact_factor_recall_micro": 0.049597855227882036
+    },
+    "decisions": {
+      "refusal_evaluated_queries": 50,
+      "refusal_errors": 3,
+      "refusal_error_types": {
+        "false_negative": 3
+      },
+      "sufficiency_evaluated_queries": 50,
+      "sufficiency_errors": 13,
+      "sufficiency_error_types": {
+        "none -> partial": 6,
+        "full -> none": 3,
+        "partial -> none": 4
+      }
+    },
+    "evidence": {
+      "nonverbatim_or_unverified_passages": 0,
+      "queries_with_citation_or_guardrail_errors": 0,
+      "exploratory_judge_label_counts": {
+        "unsupported": 79,
+        "partially_supported": 16
+      }
+    }
+  },
+  "V2": {
+    "retrieval": {
+      "eligible_queries": 46,
+      "zero_recall_queries": 28,
+      "nonzero_recall_queries": 18,
+      "perfect_recall_queries": 1,
+      "total_reference_report_occurrences": 171,
+      "total_retrieved_reference_occurrences": 25,
+      "total_missed_reference_occurrences": 146,
+      "macro_recall_at_5": 0.15905797101449276,
+      "micro_recall_at_5": 0.14619883040935672,
+      "macro_ndcg_at_5": 0.13478704354461657
+    },
+    "factors": {
+      "eligible_queries": 46,
+      "reference_factors": 746,
+      "predicted_unique_factors": 333,
+      "accessible_reference_factors": 95,
+      "inaccessible_reference_factors": 651,
+      "exact_matches": 33,
+      "matched_accessible_factors": 33,
+      "matched_outside_retrieval": 0,
+      "retrieval_stage_misses": 651,
+      "generation_stage_exact_misses": 62,
+      "unmatched_predictions": 300,
+      "factor_retrieval_ceiling_micro": 0.12734584450402145,
+      "conditional_exact_recall_micro": 0.3473684210526316,
+      "retrieval_share_of_exact_misses": 0.9130434782608695,
+      "generation_share_of_exact_misses": 0.08695652173913043,
+      "overall_exact_factor_recall_micro": 0.04423592493297587
+    },
+    "decisions": {
+      "refusal_evaluated_queries": 50,
+      "refusal_errors": 5,
+      "refusal_error_types": {
+        "false_negative": 3,
+        "false_positive": 2
+      },
+      "sufficiency_evaluated_queries": 50,
+      "sufficiency_errors": 12,
+      "sufficiency_error_types": {
+        "none -> partial": 5,
+        "full -> none": 3,
+        "partial -> none": 2,
+        "none -> full": 1,
+        "partial -> full": 1
+      }
+    },
+    "evidence": {
+      "nonverbatim_or_unverified_passages": 0,
+      "queries_with_citation_or_guardrail_errors": 0,
+      "exploratory_judge_label_counts": {
+        "partially_supported": 14,
+        "unsupported": 78
+      }
+    }
+  },
+  "retrieval_comparisons": {
+    "B0_vs_B1": {
+      "improved": 0,
+      "unchanged": 46,
+      "regressed": 0,
+      "identical_rankings": 46
+    },
+    "B0_vs_V1": {
+      "improved": 6,
+      "unchanged": 32,
+      "regressed": 8,
+      "identical_rankings": 0
+    },
+    "B0_vs_V2": {
+      "improved": 9,
+      "unchanged": 28,
+      "regressed": 9,
+      "identical_rankings": 0
+    },
+    "V1_vs_V2": {
+      "improved": 7,
+      "unchanged": 34,
+      "regressed": 5,
+      "identical_rankings": 0
+    }
+  },
+  "methodological_notes": [
+    "Relevance annotations may be incomplete.",
+    "Unannotated reports are not necessarily irrelevant.",
+    "Exact factor misses may include valid paraphrases.",
+    "Retrieved report availability does not guarantee that its required evidence was supplied to the model.",
+    "The factor decomposition uses unique normalized report-factor pairs within each query.",
+    "Micro and macro averages are different.",
+    "Evidence authenticity checks verbatim presence, not logical entailment.",
+    "Evidence-support judge labels are exploratory and must not be treated as confirmed system errors.",
+    "Semantic matching has not been independently human-validated."
+  ]
+}
