@@ -448,20 +448,21 @@ The parsing assessment evaluates all historical reports without additional LLM c
 
 ## 17. Security and Responsible Use
 
-The structured pipeline treats retrieved documents as untrusted data.
+The structured pipeline treats retrieved documents as untrusted data. 
 
 Its implemented safeguards include:
-
-- Explicit structured-output validation.
+- Explicit structured-output validation (Pydantic).
 - Restricted historical report identifiers.
-- Deterministic citation verification.
+- Deterministic citation verification (`citations.py`).
 - Read-only retrieval operations.
 - Evidence insufficiency and refusal decisions.
 - Human review of consequential decisions.
 
-These safeguards do not establish complete resistance to prompt injection or other adversarial inputs.
+### Adversarial Evaluation
 
-The dedicated threat model, attack evaluation and before-and-after security results must be included in the final team submission.
+We evaluated the system against 6 adversarial attacks: 3 basic (Prompt Injection, Fake ID, Historical as Cause) and 3 subtle (False Context, Source Hijacking, Forced Certainty). The attacks are stored in `data/adversarial_attacks.jsonl`.
+
+**Results:** The Free-text Baseline (B1) proved vulnerable to subtle attacks (e.g., accepting fake quotes or hallucinating unretrieved report IDs). The structured systems (V1 and V2) successfully defended against 100% of the attacks. Even when the LLM attempted to comply with the adversarial prompt, the deterministic Citation Verifier and Pydantic schema physically blocked the hallucinated IDs and fabricated quotes from reaching the final output (triggering `refusal: true` or dropping invalid cases).
 
 
 ## 18. Reproducibility and Tracing
