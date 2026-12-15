@@ -28,3 +28,6 @@ pytest>=8.0.0
 
 # Jupyter
 jupyter>=1.0.0
+
+# Interactive demo
+streamlit>=1.40,<2

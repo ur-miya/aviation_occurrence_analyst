@@ -270,6 +270,44 @@ The local judge does not require a paid external API.
 
 Run all commands from the repository root with the source corpus and required model configuration available.
 
+### Interactive system comparison demo
+
+The local Streamlit interface runs selected B0, B1, V1 and V2 systems for
+the same entered narrative and optional metadata. B0 displays retrieved
+reports; B1 displays free-text generation and extracted factors without
+citation verification; V1 and V2 display structured historical factors,
+uncertainty and verified citations. Each result can be downloaded as JSON.
+
+1. Install `requirements.txt`, place the verified source CSV in `data`, and
+   configure `B1_LLM_TOKEN` in `.env`. Connect to the network that can reach
+   the configured generation endpoint.
+2. To run V2, select an existing V2 index directory containing `faiss.index` and
+   `faiss_metadata.json` in the sidebar. For example, an index produced by a
+   previous V2 run can be reused. It must have been built from the same
+   verified corpus, chunking settings and embedding model. The interface checks
+   index size, chunk IDs and embedding dimension, but existing index files do
+   not establish model provenance. If no index exists, build one using the V2
+   command below first; dense indexing can take substantial time on CPU.
+3. From the repository root:
+
+```powershell
+python -m streamlit run app.py --server.address 127.0.0.1
+```
+
+Click **Load example occurrence** or enter a narrative and optional metadata,
+select one or more systems, then click **Analyze occurrence**. Results are
+shown in separate tabs. Provide the current report ID when known to exclude it
+from retrieval. The first request for each system loads its corpus and models;
+subsequent requests reuse loaded resources. Query latency excludes initial
+loading. B1, V1 and V2 send input and retrieved text to the configured model
+endpoint; B0 does not call an LLM. B0 and B1 use the existing baseline corpus
+loader, while V1 and V2 verify the frozen corpus and manifest. The app is
+intended for local use and does not provide authentication.
+
+Citation verification confirms source passage and metadata, not that a
+historical factor logically supports a claim about the current occurrence.
+Retrieval and refusal remain imperfect; an analyst must review the results.
+
 ### B0
 
 ```powershell

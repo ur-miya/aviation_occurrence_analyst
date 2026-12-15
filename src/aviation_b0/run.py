@@ -15,10 +15,13 @@ from aviation_b0.models import Prediction
 from aviation_b0.retriever import ReportRetriever
 
 
-def _build_or_load_index(config: B0Config) -> tuple[BM25Index, list[str], set[str], dict[str, str | int]]:
+def _build_or_load_index(
+    config: B0Config, write_manifest_file: bool = True
+) -> tuple[BM25Index, list[str], set[str], dict[str, str | int]]:
     df = load_corpus(config.corpus_path)
     manifest = build_corpus_manifest(config.corpus_path, row_count=len(df))
-    write_manifest(config.corpus_manifest_path, manifest)
+    if write_manifest_file:
+        write_manifest(config.corpus_manifest_path, manifest)
     manifest_hash = manifest["corpus_sha256"]
 
     index_file = config.index_dir / (
