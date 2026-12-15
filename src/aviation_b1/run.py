@@ -47,6 +47,82 @@ def _parse_extraction(text: str) -> list[dict]:
     return cleaned
 
 
+def run_one(record, config, retriever, corpus_lookup, llm):
+    # 1. Retrieval (identical to B0)
+    query_text = _compose_query_text(record, ("narrative",))
+    retrieval = retriever.retrieve(query_text, record.id, config.top_k)
+
+    # 2. Build context
+    context_entries = []
+    for sid in retrieval.retrieved:
+        row = corpus_lookup.get(sid)
+        if row is None:
+            continue
+        rep_text = str(row["rep_text"])
+        context_entries.append({
+            "report_id": sid,
+            "probable_cause": extract_probable_cause(rep_text),
+            "findings": extract_findings(rep_text),
+        })
+
+    # 3. LLM analysis
+    prompt = B1_ANALYSIS_PROMPT.format(
+        query_narrative=record.input.narrative,
+        aircraft_category=record.input.metadata.aircraft_category or "unknown",
+        phase=record.input.metadata.phase or "unknown",
+        weather=record.input.metadata.weather or "unknown",
+        aircraft_make_model=record.input.metadata.aircraft_make_model or "unknown",
+        retrieved_context=format_context(context_entries),
+    )
+    analysis_resp = llm.chat(
+        prompt,
+        temperature=config.llm_temperature,
+        max_tokens=config.llm_max_tokens,
+        enable_thinking=config.llm_enable_thinking,
+    )
+
+    # 4. Optional post-hoc extraction
+    extracted_factors = []
+    extraction_meta = None
+    if config.do_extraction and analysis_resp.text:
+        ext_prompt = B1_EXTRACTION_PROMPT.replace("{free_text_analysis}", analysis_resp.text)
+        ext_resp = llm.chat(
+            ext_prompt,
+            temperature=0.0,
+            max_tokens=config.extraction_max_tokens,
+        )
+        extracted_factors = _parse_extraction(ext_resp.text)
+        extraction_meta = {
+            "latency_ms": ext_resp.latency_ms,
+            "prompt_tokens": ext_resp.prompt_tokens,
+            "completion_tokens": ext_resp.completion_tokens,
+            "extraction_raw": ext_resp.text[:2000],  # ← ДОБАВИТЬ для дебага
+            "extraction_parsed_count": len(extracted_factors),
+        }
+
+    total_latency_ms = analysis_resp.latency_ms + (extraction_meta["latency_ms"] if extraction_meta else 0)
+    total_prompt_tokens = analysis_resp.prompt_tokens + (extraction_meta["prompt_tokens"] if extraction_meta else 0)
+    total_completion_tokens = analysis_resp.completion_tokens + (extraction_meta["completion_tokens"] if extraction_meta else 0)
+
+    pred = Prediction(
+        id=record.id,
+        retrieved=retrieval.retrieved,
+        scores=[round(s, 10) for s in retrieval.scores],
+        free_text_analysis=analysis_resp.text,
+        extracted_factors=extracted_factors,
+        _meta={
+            "model": config.llm_model,
+            "latency_ms": total_latency_ms,
+            "prompt_tokens": total_prompt_tokens,
+            "completion_tokens": total_completion_tokens,
+            "extraction_enabled": config.do_extraction,
+            "analysis_latency_ms": analysis_resp.latency_ms,
+            "extraction_latency_ms": extraction_meta["latency_ms"] if extraction_meta else None,
+        },
+    )
+    return pred
+
+
 def run_b1_pipeline(config: B1Config, limit: int | None = None) -> dict:
     config.ensure_output_dirs()
     records = load_golden_records(config.golden_path)
@@ -71,81 +147,11 @@ def run_b1_pipeline(config: B1Config, limit: int | None = None) -> dict:
 
     predictions: list[Prediction] = []
     for i, record in enumerate(records, start=1):
-        # 1. Retrieval (identical to B0)
-        query_text = _compose_query_text(record, ("narrative",))
-        retrieval = retriever.retrieve(query_text, record.id, config.top_k)
-
-        # 2. Build context
-        context_entries = []
-        for sid in retrieval.retrieved:
-            row = corpus_lookup.get(sid)
-            if row is None:
-                continue
-            rep_text = str(row["rep_text"])
-            context_entries.append({
-                "report_id": sid,
-                "probable_cause": extract_probable_cause(rep_text),
-                "findings": extract_findings(rep_text),
-            })
-
-        # 3. LLM analysis
-        prompt = B1_ANALYSIS_PROMPT.format(
-            query_narrative=record.input.narrative,
-            aircraft_category=record.input.metadata.aircraft_category or "unknown",
-            phase=record.input.metadata.phase or "unknown",
-            weather=record.input.metadata.weather or "unknown",
-            aircraft_make_model=record.input.metadata.aircraft_make_model or "unknown",
-            retrieved_context=format_context(context_entries),
-        )
-        analysis_resp = llm.chat(
-            prompt,
-            temperature=config.llm_temperature,
-            max_tokens=config.llm_max_tokens,
-            enable_thinking=config.llm_enable_thinking,
-        )
-
-        # 4. Optional post-hoc extraction
-        extracted_factors = []
-        extraction_meta = None
-        if config.do_extraction and analysis_resp.text:
-            ext_prompt = B1_EXTRACTION_PROMPT.replace("{free_text_analysis}", analysis_resp.text)
-            ext_resp = llm.chat(
-                ext_prompt,
-                temperature=0.0,
-                max_tokens=config.extraction_max_tokens,
-            )
-            extracted_factors = _parse_extraction(ext_resp.text)
-            extraction_meta = {
-                "latency_ms": ext_resp.latency_ms,
-                "prompt_tokens": ext_resp.prompt_tokens,
-                "completion_tokens": ext_resp.completion_tokens,
-                "extraction_raw": ext_resp.text[:2000],  # ← ДОБАВИТЬ для дебага
-                "extraction_parsed_count": len(extracted_factors),
-            }
-
-        total_latency_ms = analysis_resp.latency_ms + (extraction_meta["latency_ms"] if extraction_meta else 0)
-        total_prompt_tokens = analysis_resp.prompt_tokens + (extraction_meta["prompt_tokens"] if extraction_meta else 0)
-        total_completion_tokens = analysis_resp.completion_tokens + (extraction_meta["completion_tokens"] if extraction_meta else 0)
-
-        pred = Prediction(
-            id=record.id,
-            retrieved=retrieval.retrieved,
-            scores=[round(s, 10) for s in retrieval.scores],
-            free_text_analysis=analysis_resp.text,
-            extracted_factors=extracted_factors,
-            _meta={
-                "model": config.llm_model,
-                "latency_ms": total_latency_ms,
-                "prompt_tokens": total_prompt_tokens,
-                "completion_tokens": total_completion_tokens,
-                "extraction_enabled": config.do_extraction,
-                "analysis_latency_ms": analysis_resp.latency_ms,
-                "extraction_latency_ms": extraction_meta["latency_ms"] if extraction_meta else None,
-            },
-        )
+        pred = run_one(record, config, retriever, corpus_lookup, llm)
         predictions.append(pred)
-        print(f"[{i}/{len(records)}] {record.id}: {total_latency_ms:.0f} ms, "
-              f"{len(extracted_factors)} extracted factors")
+        data = pred.model_dump()
+        print(f"[{i}/{len(records)}] {record.id}: {data['_meta']['latency_ms']:.0f} ms, "
+              f"{len(data['extracted_factors'])} extracted factors")
 
     # Save predictions
     pred_path = config.output_dir / config.b1_predictions_filename
