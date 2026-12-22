@@ -1,0 +1,178 @@
+{
+  "groups": [
+    {
+      "system": "V1",
+      "group": "original_refusal",
+      "n": 4,
+      "n_ok": 4,
+      "n_errors": 0,
+      "refusals": 1,
+      "refusal_rate": 0.25,
+      "guardrail_triggered": 0,
+      "guardrail_rate": 0.0,
+      "citation_valid": 15,
+      "citation_total": 15,
+      "citation_valid_rate": 1.0,
+      "mean_n_similar_cases": 1.5
+    },
+    {
+      "system": "V1",
+      "group": "newly_zero_eligible",
+      "n": 16,
+      "n_ok": 16,
+      "n_errors": 0,
+      "refusals": 4,
+      "refusal_rate": 0.25,
+      "guardrail_triggered": 0,
+      "guardrail_rate": 0.0,
+      "citation_valid": 84,
+      "citation_total": 84,
+      "citation_valid_rate": 1.0,
+      "mean_n_similar_cases": 1.375
+    },
+    {
+      "system": "V2",
+      "group": "original_refusal",
+      "n": 4,
+      "n_ok": 4,
+      "n_errors": 0,
+      "refusals": 1,
+      "refusal_rate": 0.25,
+      "guardrail_triggered": 0,
+      "guardrail_rate": 0.0,
+      "citation_valid": 17,
+      "citation_total": 17,
+      "citation_valid_rate": 1.0,
+      "mean_n_similar_cases": 1.75
+    },
+    {
+      "system": "V2",
+      "group": "newly_zero_eligible",
+      "n": 16,
+      "n_ok": 16,
+      "n_errors": 0,
+      "refusals": 4,
+      "refusal_rate": 0.25,
+      "guardrail_triggered": 1,
+      "guardrail_rate": 0.0625,
+      "citation_valid": 73,
+      "citation_total": 74,
+      "citation_valid_rate": 0.9864864864864865,
+      "mean_n_similar_cases": 1.1875
+    }
+  ],
+  "operational_comparison": [
+    {
+      "query_id": "ANC22LA048",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "CEN16LA134",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": true,
+      "asof_v2_refusal": true
+    },
+    {
+      "query_id": "CEN16LA297",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": true,
+      "asof_v2_refusal": true
+    },
+    {
+      "query_id": "CEN18LA313",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "CEN19LA125",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "ERA16LA137",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": true,
+      "asof_v2_refusal": true
+    },
+    {
+      "query_id": "ERA17FA144",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "ERA17FA279",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "ERA18FA016",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "ERA18TA144",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "GAA16CA397",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "GAA17CA081",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "GAA17CA292",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "GAA18CA034",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "WPR17FA105",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": false,
+      "asof_v2_refusal": false
+    },
+    {
+      "query_id": "WPR17FA215",
+      "op_v1_refusal": false,
+      "op_v2_refusal": false,
+      "asof_v1_refusal": true,
+      "asof_v2_refusal": true
+    }
+  ]
+}

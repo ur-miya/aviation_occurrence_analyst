@@ -84,3 +84,12 @@ src/aviation_eval/prompts_calibration_v2.py
 src/aviation_eval/prompts_evidence_v1.py
 src/aviation_eval/prompts_evidence_v2.py
 
+
+scripts/verify_faiss_consistency.py
+tests/conftest.py
+scripts/check_attacks_defense_v2.py
+scripts/check_attacks_defense.py
+scripts/extra_ref.py
+
+
+

@@ -1,0 +1,24 @@
+{
+  "missing_query_ids": [],
+  "missing_similar_report_ids": [],
+  "mode_stats": {
+    "operational_snapshot": {
+      "n_queries": 50,
+      "n_queries_no_eligible": 4,
+      "n_dropped_future_total": 0,
+      "n_queries_refusal_after_filter": 4
+    },
+    "historical_as_of_query_publication": {
+      "n_queries": 50,
+      "n_queries_no_eligible": 11,
+      "n_dropped_future_total": 72,
+      "n_queries_refusal_after_filter": 11
+    },
+    "historical_as_of_event": {
+      "n_queries": 50,
+      "n_queries_no_eligible": 20,
+      "n_dropped_future_total": 117,
+      "n_queries_refusal_after_filter": 20
+    }
+  }
+}

@@ -1,3 +1,4 @@
+"""V2 config"""
 from dataclasses import dataclass
 from pathlib import Path
 from aviation_v1.config import V1Config

@@ -1,0 +1,122 @@
+[
+  {
+    "system": "B0",
+    "mode": "operational_snapshot",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 46,
+    "n_queries_no_eligible_labels": 4,
+    "n_dropped_future_labels_total": 0,
+    "recall_at_5": 0.14166666666666666,
+    "ndcg_at_5": 0.13421030615943197
+  },
+  {
+    "system": "B1",
+    "mode": "operational_snapshot",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 46,
+    "n_queries_no_eligible_labels": 4,
+    "n_dropped_future_labels_total": 0,
+    "recall_at_5": 0.14166666666666666,
+    "ndcg_at_5": 0.13421030615943197
+  },
+  {
+    "system": "B0",
+    "mode": "historical_as_of_query_publication",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 39,
+    "n_queries_no_eligible_labels": 11,
+    "n_dropped_future_labels_total": 72,
+    "recall_at_5": 0.26282051282051283,
+    "ndcg_at_5": 0.21667230247515518
+  },
+  {
+    "system": "B1",
+    "mode": "historical_as_of_query_publication",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 39,
+    "n_queries_no_eligible_labels": 11,
+    "n_dropped_future_labels_total": 72,
+    "recall_at_5": 0.26282051282051283,
+    "ndcg_at_5": 0.21667230247515518
+  },
+  {
+    "system": "B0",
+    "mode": "historical_as_of_event",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 30,
+    "n_queries_no_eligible_labels": 20,
+    "n_dropped_future_labels_total": 117,
+    "recall_at_5": 0.20833333333333334,
+    "ndcg_at_5": 0.15419555276898145
+  },
+  {
+    "system": "B1",
+    "mode": "historical_as_of_event",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 30,
+    "n_queries_no_eligible_labels": 20,
+    "n_dropped_future_labels_total": 117,
+    "recall_at_5": 0.20833333333333334,
+    "ndcg_at_5": 0.15419555276898145
+  },
+  {
+    "system": "V1",
+    "mode": "operational_snapshot",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 46,
+    "n_queries_no_eligible_labels": 4,
+    "n_dropped_future_labels_total": 0,
+    "recall_at_5": 0.1391304347826087,
+    "ndcg_at_5": 0.13695475442231614
+  },
+  {
+    "system": "V1",
+    "mode": "historical_as_of_query_publication",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 39,
+    "n_queries_no_eligible_labels": 11,
+    "n_dropped_future_labels_total": 72,
+    "recall_at_5": 0.24786324786324784,
+    "ndcg_at_5": 0.185737605315737
+  },
+  {
+    "system": "V1",
+    "mode": "historical_as_of_event",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 30,
+    "n_queries_no_eligible_labels": 20,
+    "n_dropped_future_labels_total": 117,
+    "recall_at_5": 0.15,
+    "ndcg_at_5": 0.12916688999694578
+  },
+  {
+    "system": "V2",
+    "mode": "operational_snapshot",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 46,
+    "n_queries_no_eligible_labels": 4,
+    "n_dropped_future_labels_total": 0,
+    "recall_at_5": 0.15905797101449276,
+    "ndcg_at_5": 0.13478704354461657
+  },
+  {
+    "system": "V2",
+    "mode": "historical_as_of_query_publication",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 39,
+    "n_queries_no_eligible_labels": 11,
+    "n_dropped_future_labels_total": 72,
+    "recall_at_5": 0.23076923076923078,
+    "ndcg_at_5": 0.15822202774348287
+  },
+  {
+    "system": "V2",
+    "mode": "historical_as_of_event",
+    "n_queries": 50,
+    "n_queries_with_eligible_labels": 30,
+    "n_queries_no_eligible_labels": 20,
+    "n_dropped_future_labels_total": 117,
+    "recall_at_5": 0.2,
+    "ndcg_at_5": 0.10912352048230277
+  }
+]

@@ -1,3 +1,4 @@
+"""V1 run"""
 import json
 import re
 import time
@@ -41,7 +42,7 @@ def load_records(path):
     ]
 
 
-def run_one(record, config, tools, llm, preliminary=False):
+def run_one(record, config, tools, llm, preliminary=False, allowed_report_ids=None):
     start = time.perf_counter()
 
     rid = record["id"]
@@ -59,7 +60,8 @@ def run_one(record, config, tools, llm, preliminary=False):
     hits = tools.search_reports(
         narrative,
         rid,
-        config.top_k
+        config.top_k,
+        allowed_report_ids=allowed_report_ids,
     )
 
     ids = [hit["report_id"] for hit in hits]

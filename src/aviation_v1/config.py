@@ -1,4 +1,4 @@
-
+"""V1 config"""
 from dataclasses import dataclass
 from pathlib import Path
 

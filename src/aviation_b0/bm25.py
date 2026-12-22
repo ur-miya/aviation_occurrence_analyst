@@ -105,6 +105,57 @@ class BM25Index:
             scores[doc_indices] += float(qtf) * self.idf[term_idx] * (numer / denom)
 
         return scores
+    
+    def score_with_filter(
+        self, query_text: str, allowed_mask: np.ndarray
+    ) -> np.ndarray:
+        # Score with BM25 restricted to allowed_mask subset.
+        n_total = self.doc_term_matrix_csr.shape[0]
+        scores = np.zeros(n_total, dtype=np.float64)
+
+        allowed_idx = np.where(allowed_mask)[0]
+        if len(allowed_idx) == 0 or n_total == 0:
+            return scores
+
+        sub_matrix = self.doc_term_matrix_csr[allowed_idx]
+        sub_doc_lengths = self.doc_lengths[allowed_idx]
+        n_docs = float(len(allowed_idx))
+
+        doc_freq = np.asarray((sub_matrix > 0).sum(axis=0)).ravel()
+        idf = np.log1p((n_docs - doc_freq + 0.5) / (doc_freq + 0.5))
+
+        avg_len = float(sub_doc_lengths.mean())
+        if avg_len <= 0:
+            return scores
+
+        query_tokens = tokenize(query_text)
+        if not query_tokens:
+            return scores
+
+        query_tf = Counter(query_tokens)
+        denom_doc_len = self.k1 * (
+            1.0 - self.b + self.b * (sub_doc_lengths / avg_len)
+        )
+        sub_csc = sub_matrix.tocsc()
+
+        sub_scores = np.zeros(len(allowed_idx), dtype=np.float64)
+        for term, qtf in query_tf.items():
+            term_idx = self.vocabulary.get(term)
+            if term_idx is None:
+                continue
+            col = sub_csc.getcol(term_idx)
+            if col.nnz == 0:
+                continue
+            sub_doc_idx = col.indices
+            tf_values = col.data
+            numer = tf_values * (self.k1 + 1.0)
+            denom = tf_values + denom_doc_len[sub_doc_idx]
+            sub_scores[sub_doc_idx] += (
+                float(qtf) * idf[term_idx] * (numer / denom)
+            )
+
+        scores[allowed_idx] = sub_scores
+        return scores
 
 
 def bm25_score_single_term(

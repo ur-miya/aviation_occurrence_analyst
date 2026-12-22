@@ -1,3 +1,4 @@
+"""V2 run"""
 import json
 import re
 import time
@@ -32,7 +33,7 @@ def load_records(path):
     ]
 
 
-def run_one(record, config, tools, llm, preliminary=False):
+def run_one(record, config, tools, llm, preliminary=False, allowed_report_ids=None):
     start = time.perf_counter()
     rid = record["id"]
     inp = record["input"]
@@ -41,7 +42,13 @@ def run_one(record, config, tools, llm, preliminary=False):
 
     # Tool 1: HYBRID historical report retrieval
     retrieval_start = time.perf_counter()
-    hits = tools.search_reports(narrative, inp.get("metadata", {}), rid, config.top_k)
+    hits = tools.search_reports(
+        narrative,
+        inp.get("metadata", {}),
+        rid,
+        config.top_k,
+        allowed_report_ids=allowed_report_ids,
+    )
     ids = [hit["report_id"] for hit in hits]
 
     if rid in ids:

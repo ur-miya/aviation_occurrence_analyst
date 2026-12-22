@@ -394,7 +394,38 @@ B0 does not use an LLM. Its comparable end-to-end latency is not available in th
 
 Monetary generation costs are not reported because the applicable endpoint pricing is unavailable.
 
-## 13. LLM-as-a-Judge
+### Temporal validity (as-of search)
+
+The operational snapshot above uses a frozen corpus dated 2024-12-24 and has no per-query as-of date. As a supplementary analysis, retrieval was re-run with the index and relevance labels restricted to reports published by `search_date`:
+
+| System | Mode | Recall@5 | nDCG@5 | dropped_future_labels |
+|---|---|---:|---:|---:|
+| B0 | operational_snapshot | 14.17% | 13.42% | 0 |
+| B0 | historical_as_of_query_publication | 26.28% | 21.67% | 72 |
+| B0 | historical_as_of_event | 20.83% | 15.42% | 117 |
+| V1 | operational_snapshot | 13.91% | 13.70% | 0 |
+| V1 | historical_as_of_query_publication | 24.79% | 18.57% | 72 |
+| V1 | historical_as_of_event | 15.00% | 12.92% | 117 |
+| V2 | operational_snapshot | 15.91% | 13.48% | 0 |
+| V2 | historical_as_of_query_publication | 23.08% | 15.82% | 72 |
+| V2 | historical_as_of_event | 20.00% | 10.91% | 117 |
+
+Absolute Recall@5 in as-of modes is higher because the eligible corpus and the eligible label set are smaller. Lift over a random-retrieval baseline remains high (~100–200×) in all modes; see `docs/temporal_validity.md` for the random-baseline interpretation. The leakage signal is 72 / 117 future annotated labels removed and 11 / 20 queries that have no eligible labels under the restricted view.
+
+### Refusal under as-of-event retrieval
+
+Of the 16 newly zero-eligible queries (zero annotated relevant reports under `historical_as_of_event`), V1 and V2 refuse on 4 (25%) and answer on 12 (75%) with verbatim-valid citations that are not relevant by annotation. Citation verification confirms source authenticity, not evidence relevance; the same 4 queries refuse in both V1 and V2, indicating LLM contextual judgment is the primary refusal driver. Full details in `docs/temporal_validity.md`.
+
+Reproduce:
+
+```bash
+python scripts/enrich_manifest_with_dates.py
+python scripts/enrich_golden_with_dates.py
+python scripts/run_retrieval_asof.py
+python scripts/analyze_asof_leakage.py
+```
+
+### 13. LLM-as-a-Judge
 
 An independent Llama 3.1 8B model is used for:
 
