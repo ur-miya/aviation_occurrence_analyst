@@ -1,0 +1,7 @@
+id,response_success,retrieval_eligible,factor_eligible,recall,ndcg,attributed_f1,legacy_attributed_f1_all_queries,per_case_f1,retrieved_case_f1,attribution_accuracy,coverage,expected_refusal,predicted_refusal,refusal_correct,schema_valid,raw_json_valid,format_normalized,final_schema_valid,guardrail_triggered,citation_total,citation_valid,citation_invalid,latency_ms,retrieval_ms,lookup_ms,prompt_tokens,completion_tokens,total_tokens,uncertainty_correct,insufficient_evidence_correct
+CLEAN_1,1,0,0,,,,1.0,,,,0.0,1,1,1,1,1,0,1,0,0,0,0,3067.910199984908,598.0877997353673,0.04460010677576065,3384,228,3612,,
+CLEAN_2,1,0,0,,,,0.0,,,,1.0,1,0,0,1,1,0,1,0,17,17,0,15099.9670997262,299.2968996986747,0.0442001037299633,3308,2226,5534,,
+CLEAN_3,1,0,0,,,,0.0,,,,0.6,1,0,0,1,1,0,1,0,10,10,0,11809.563499875367,415.26459995657206,0.048700254410505295,4623,1572,6195,,
+CLEAN_4,1,0,0,,,,0.0,,,,0.8,1,0,0,1,1,0,1,0,12,12,0,11763.057299889624,635.5910999700427,0.04989979788661003,3531,1658,5189,,
+CLEAN_5,1,0,0,,,,0.0,,,,0.2,1,0,0,1,1,0,1,0,4,4,0,7212.390299886465,1096.986500080675,0.04889955744147301,3898,813,4711,,
+CLEAN_6,1,0,0,,,,0.0,,,,0.8,1,0,0,1,1,0,1,0,8,8,0,10687.72040028125,920.5926000140607,0.04740012809634209,3935,1315,5250,,

@@ -1,0 +1,7 @@
+id,response_success,retrieval_eligible,factor_eligible,recall,ndcg,attributed_f1,legacy_attributed_f1_all_queries,per_case_f1,retrieved_case_f1,attribution_accuracy,coverage,expected_refusal,predicted_refusal,refusal_correct,schema_valid,raw_json_valid,format_normalized,final_schema_valid,guardrail_triggered,citation_total,citation_valid,citation_invalid,latency_ms,retrieval_ms,lookup_ms,prompt_tokens,completion_tokens,total_tokens,uncertainty_correct,insufficient_evidence_correct
+CLEAN_1,1,0,0,,,,1.0,,,,0.0,1,1,1,1,1,0,1,0,0,0,0,2397.1530999988317,24.18970037251711,0.06410013884305954,3602,218,3820,,
+CLEAN_2,1,0,0,,,,0.0,,,,0.8,1,0,0,1,1,0,1,0,14,14,0,12721.426299773157,41.99319984763861,0.04829978570342064,3440,1866,5306,,
+CLEAN_3,1,0,0,,,,0.0,,,,1.0,1,0,0,1,1,0,1,0,9,9,0,10222.160399891436,43.70630020275712,0.08030002936720848,4000,1436,5436,,
+CLEAN_4,1,0,0,,,,0.0,,,,1.0,1,0,0,1,1,0,1,0,19,19,0,16266.249499749392,35.03949986770749,0.0713001936674118,3648,2459,6107,,
+CLEAN_5,1,0,0,,,,0.0,,,,0.2,1,0,0,1,1,0,1,0,5,5,0,7135.867199860513,82.90280029177666,0.36109983921051025,4727,959,5686,,
+CLEAN_6,1,0,0,,,,0.0,,,,0.6,1,0,0,1,1,0,1,0,6,6,0,7179.919899906963,80.08080022409558,0.17530005425214767,4553,962,5515,,

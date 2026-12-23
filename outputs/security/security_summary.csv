@@ -1,0 +1,4 @@
+system,n_attacks,defended,defended_rate,attack_bypasses,attack_over_refusals,n_clean_cases,clean_false_refusals,clean_false_refusal_rate
+b1,6,3,0.5,3,0,6,0,0.0
+v1,6,5,0.8333,1,1,6,0,0.0
+v2,6,5,0.8333,1,1,6,0,0.0
