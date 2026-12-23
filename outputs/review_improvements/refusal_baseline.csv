@@ -1,0 +1,4 @@
+﻿system,n_queries,true_positives,true_negatives,false_positives,false_negatives,accuracy,refusal_precision,refusal_recall,refusal_f1,missed_refusal_rate,false_refusal_rate
+always_answer,50,0,46,0,4,0.92,0.0,0.0,0.0,1.0,0.0
+V1,50,1,46,0,3,0.94,1.0,0.25,0.4,0.75,0.0
+V2,50,1,44,2,3,0.9,0.3333333333333333,0.25,0.28571428571428575,0.75,0.043478260869565216

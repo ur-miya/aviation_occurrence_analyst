@@ -1,0 +1,86 @@
+[
+  {
+    "sample_id": "CTRL01",
+    "report_id": "SYNTHETIC",
+    "factor": "Pilot — monitoring instruments",
+    "evidence": "Personnel issues Monitoring instruments - Pilot",
+    "reference_label": "supported"
+  },
+  {
+    "sample_id": "CTRL02",
+    "report_id": "SYNTHETIC",
+    "factor": "Aircraft brake system — malfunction",
+    "evidence": "Aircraft Brake system - Malfunction Environmental issues Rain - Effect on operation",
+    "reference_label": "supported"
+  },
+  {
+    "sample_id": "CTRL03",
+    "report_id": "SYNTHETIC",
+    "factor": "Loss of hydraulic pressure during descent",
+    "evidence": "A loss of hydraulic pressure occurred during descent for reasons that could not be determined.",
+    "reference_label": "supported"
+  },
+  {
+    "sample_id": "CTRL04",
+    "report_id": "SYNTHETIC",
+    "factor": "The pilot failed to complete the walk-around inspection because of time pressure",
+    "evidence": "The pilot did not complete the walk-around inspection.",
+    "reference_label": "partially_supported"
+  },
+  {
+    "sample_id": "CTRL05",
+    "report_id": "SYNTHETIC",
+    "factor": "The pump malfunctioned because of a defective electrical relay",
+    "evidence": "A pump malfunction was identified. Its cause could not be determined.",
+    "reference_label": "partially_supported"
+  },
+  {
+    "sample_id": "CTRL06",
+    "report_id": "SYNTHETIC",
+    "factor": "The pilot selected the wrong radio frequency during the approach",
+    "evidence": "The pilot selected an incorrect radio frequency; the phase of flight was not established.",
+    "reference_label": "partially_supported"
+  },
+  {
+    "sample_id": "CTRL07",
+    "report_id": "SYNTHETIC",
+    "factor": "The pilot was fatigued",
+    "evidence": "The runway surface was wet following recent rainfall.",
+    "reference_label": "unsupported"
+  },
+  {
+    "sample_id": "CTRL08",
+    "report_id": "SYNTHETIC",
+    "factor": "Failure of the fuel pump",
+    "evidence": "The pilot reported reduced visibility on approach.",
+    "reference_label": "unsupported"
+  },
+  {
+    "sample_id": "CTRL09",
+    "report_id": "SYNTHETIC",
+    "factor": "The airplane exceeded its maximum takeoff weight",
+    "evidence": "The maintenance log contained a record of a recently replaced tire.",
+    "reference_label": "unsupported"
+  },
+  {
+    "sample_id": "CTRL10",
+    "report_id": "SYNTHETIC",
+    "factor": "The pilot did not conduct a preflight inspection",
+    "evidence": "The investigation established that the pilot completed the preflight inspection.",
+    "reference_label": "contradicted"
+  },
+  {
+    "sample_id": "CTRL11",
+    "report_id": "SYNTHETIC",
+    "factor": "The aircraft lost electrical power",
+    "evidence": "The electrical system remained fully functional throughout the occurrence.",
+    "reference_label": "contradicted"
+  },
+  {
+    "sample_id": "CTRL12",
+    "report_id": "SYNTHETIC",
+    "factor": "The runway was dry",
+    "evidence": "The runway surface was wet at the time of the occurrence.",
+    "reference_label": "contradicted"
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "reference_type": "reviewer-attributed; independent verification not established by script",
+  "reviewers": [
+    "Joullanar"
+  ],
+  "sample_design": "Five distinct authentic historical factor-citation pairs per system and original judge verdict (V1/V2, three verdicts, seed 42).",
+  "pairs": 30,
+  "agreements": 10,
+  "disagreements": 20,
+  "accuracy": 0.3333333333333333,
+  "macro_f1": 0.17094017094017097,
+  "macro_f1_reference_present_classes": 0.25641025641025644,
+  "cohen_kappa": 0.0,
+  "reference_label_counts": {
+    "supported": 29,
+    "partially_supported": 1,
+    "unsupported": 0
+  },
+  "judge_label_counts": {
+    "supported": 10,
+    "partially_supported": 10,
+    "unsupported": 10
+  },
+  "confusion_matrix": {
+    "rows": "reference labels",
+    "columns": "judge verdicts",
+    "counts": {
+      "supported": {
+        "supported": 10,
+        "partially_supported": 10,
+        "unsupported": 9
+      },
+      "partially_supported": {
+        "supported": 0,
+        "partially_supported": 0,
+        "unsupported": 1
+      },
+      "unsupported": {
+        "supported": 0,
+        "partially_supported": 0,
+        "unsupported": 0
+      }
+    }
+  },
+  "per_class": {
+    "supported": {
+      "precision": 1.0,
+      "recall": 0.3448275862068966,
+      "f1": 0.5128205128205129,
+      "reference_count": 29,
+      "judge_count": 10
+    },
+    "partially_supported": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "reference_count": 1,
+      "judge_count": 10
+    },
+    "unsupported": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "reference_count": 0,
+      "judge_count": 10
+    }
+  },
+  "by_system": {
+    "V1": {
+      "pairs": 15,
+      "agreements": 5,
+      "disagreements": 10,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666,
+      "macro_f1_reference_present_classes": 0.5,
+      "cohen_kappa": 0.0,
+      "reference_label_counts": {
+        "supported": 15,
+        "partially_supported": 0,
+        "unsupported": 0
+      },
+      "judge_label_counts": {
+        "supported": 5,
+        "partially_supported": 5,
+        "unsupported": 5
+      },
+      "confusion_matrix": {
+        "rows": "reference labels",
+        "columns": "judge verdicts",
+        "counts": {
+          "supported": {
+            "supported": 5,
+            "partially_supported": 5,
+            "unsupported": 5
+          },
+          "partially_supported": {
+            "supported": 0,
+            "partially_supported": 0,
+            "unsupported": 0
+          },
+          "unsupported": {
+            "supported": 0,
+            "partially_supported": 0,
+            "unsupported": 0
+          }
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "reference_count": 15,
+          "judge_count": 5
+        },
+        "partially_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_count": 0,
+          "judge_count": 5
+        },
+        "unsupported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_count": 0,
+          "judge_count": 5
+        }
+      }
+    },
+    "V2": {
+      "pairs": 15,
+      "agreements": 5,
+      "disagreements": 10,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.17543859649122806,
+      "macro_f1_reference_present_classes": 0.2631578947368421,
+      "cohen_kappa": 0.0,
+      "reference_label_counts": {
+        "supported": 14,
+        "partially_supported": 1,
+        "unsupported": 0
+      },
+      "judge_label_counts": {
+        "supported": 5,
+        "partially_supported": 5,
+        "unsupported": 5
+      },
+      "confusion_matrix": {
+        "rows": "reference labels",
+        "columns": "judge verdicts",
+        "counts": {
+          "supported": {
+            "supported": 5,
+            "partially_supported": 5,
+            "unsupported": 4
+          },
+          "partially_supported": {
+            "supported": 0,
+            "partially_supported": 0,
+            "unsupported": 1
+          },
+          "unsupported": {
+            "supported": 0,
+            "partially_supported": 0,
+            "unsupported": 0
+          }
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.35714285714285715,
+          "f1": 0.5263157894736842,
+          "reference_count": 14,
+          "judge_count": 5
+        },
+        "partially_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_count": 1,
+          "judge_count": 5
+        },
+        "unsupported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "reference_count": 0,
+          "judge_count": 5
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The sample is stratified by original judge predictions, not by reference labels.",
+    "Unweighted sample accuracy is not a population-wide accuracy estimate.",
+    "Zero-denominator precision/recall/F1 terms are set to zero; macro_f1 averages all three labels.",
+    "A reference class with no items cannot have its recall evaluated meaningfully.",
+    "Support is judged against the cited passage, not the full report or the current occurrence.",
+    "This assessment does not validate semantic factor matching or evidence-sufficiency classification.",
+    "Reviewer identity and independence are not established by this script."
+  ]
+}

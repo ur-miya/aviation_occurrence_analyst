@@ -1,0 +1,9 @@
+{
+  "queries": 28,
+  "unique_reports": 136,
+  "report_query_pairs": 140,
+  "review_packets": 28,
+  "missing_analysis_ids": [],
+  "corpus_sha256": "acdbe209d719f3ca16371c35a27e825f76fb5fecae26ced3978d85b66d86793f",
+  "golden_labels_included_in_packets": false
+}
