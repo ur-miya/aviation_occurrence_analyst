@@ -1,0 +1,31 @@
+{
+  "review_status": "review_completed",
+  "reviewers": [
+    "Joullanar"
+  ],
+  "reviewed_queries": 28,
+  "reviewed_pairs": 140,
+  "pair_counts": {
+    "relevant": 68,
+    "partially_relevant": 48,
+    "irrelevant": 24,
+    "uncertain": 0
+  },
+  "query_outcome_counts": {
+    "potential_incomplete_reference": 24,
+    "no_relevant_retrieval_identified": 2,
+    "partial_matches_only": 2
+  },
+  "query_outcome_percentages": {
+    "potential_incomplete_reference": 85.71,
+    "no_relevant_retrieval_identified": 7.14,
+    "partial_matches_only": 7.14
+  },
+  "limitations": [
+    "The reviewed subset has zero annotated retrieval hits in the original benchmark.",
+    "Relevant unannotated reports are candidate missing labels, not confirmed exhaustive ground truth.",
+    "Partial matches are not counted as strong relevance.",
+    "A query with no relevant match in the top five may still have relevant reports elsewhere.",
+    "The frozen reference set and original retrieval metrics are unchanged."
+  ]
+}

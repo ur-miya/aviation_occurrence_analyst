@@ -1,0 +1,337 @@
+{
+  "model": "llama3.1:8b",
+  "development_review": {
+    "original_saved_judge": {
+      "pairs": 30,
+      "agreements": 10,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.17094017094017097,
+      "macro_f1_labels": [
+        "supported",
+        "partially_supported",
+        "unsupported"
+      ],
+      "cohen_kappa": 0.0,
+      "invalid_responses": 0,
+      "reference_counts": {
+        "supported": 29,
+        "partially_supported": 1
+      },
+      "prediction_counts": {
+        "partially_supported": 10,
+        "unsupported": 10,
+        "supported": 10
+      },
+      "confusion_matrix": {
+        "supported": {
+          "supported": 10,
+          "partially_supported": 10,
+          "unsupported": 9,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "partially_supported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 1,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "unsupported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.3448275862068966,
+          "f1": 0.5128205128205129,
+          "reference_count": 29,
+          "predicted_count": 10
+        },
+        "partially_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "reference_count": 1,
+          "predicted_count": 10
+        },
+        "unsupported": {
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0,
+          "reference_count": 0,
+          "predicted_count": 10
+        }
+      }
+    },
+    "calibrated_prompt": {
+      "pairs": 30,
+      "agreements": 23,
+      "accuracy": 0.7666666666666667,
+      "macro_f1": 0.3616557734204793,
+      "macro_f1_labels": [
+        "supported",
+        "partially_supported",
+        "unsupported"
+      ],
+      "cohen_kappa": 0.17322834645669322,
+      "invalid_responses": 0,
+      "reference_counts": {
+        "supported": 29,
+        "partially_supported": 1
+      },
+      "prediction_counts": {
+        "supported": 22,
+        "partially_supported": 8
+      },
+      "confusion_matrix": {
+        "supported": {
+          "supported": 22,
+          "partially_supported": 7,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "partially_supported": {
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "unsupported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.7586206896551724,
+          "f1": 0.8627450980392156,
+          "reference_count": 29,
+          "predicted_count": 22
+        },
+        "partially_supported": {
+          "precision": 0.125,
+          "recall": 1.0,
+          "f1": 0.2222222222222222,
+          "reference_count": 1,
+          "predicted_count": 8
+        },
+        "unsupported": {
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "reference_count": 0,
+          "predicted_count": 0
+        }
+      }
+    }
+  },
+  "synthetic_diagnostic": {
+    "original_prompt": {
+      "pairs": 12,
+      "agreements": 4,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.24038461538461536,
+      "macro_f1_labels": [
+        "supported",
+        "partially_supported",
+        "unsupported",
+        "contradicted"
+      ],
+      "cohen_kappa": 0.11111111111111109,
+      "invalid_responses": 0,
+      "reference_counts": {
+        "supported": 3,
+        "partially_supported": 3,
+        "unsupported": 3,
+        "contradicted": 3
+      },
+      "prediction_counts": {
+        "supported": 1,
+        "partially_supported": 1,
+        "unsupported": 10
+      },
+      "confusion_matrix": {
+        "supported": {
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 1,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "partially_supported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 3,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "unsupported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 3,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 3,
+          "contradicted": 0,
+          "invalid_response": 0
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "reference_count": 3,
+          "predicted_count": 1
+        },
+        "partially_supported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "reference_count": 3,
+          "predicted_count": 1
+        },
+        "unsupported": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1": 0.4615384615384615,
+          "reference_count": 3,
+          "predicted_count": 10
+        },
+        "contradicted": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "reference_count": 3,
+          "predicted_count": 0
+        }
+      }
+    },
+    "calibrated_prompt": {
+      "pairs": 12,
+      "agreements": 5,
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.34469696969696967,
+      "macro_f1_labels": [
+        "supported",
+        "partially_supported",
+        "unsupported",
+        "contradicted"
+      ],
+      "cohen_kappa": 0.22222222222222224,
+      "invalid_responses": 0,
+      "reference_counts": {
+        "supported": 3,
+        "partially_supported": 3,
+        "unsupported": 3,
+        "contradicted": 3
+      },
+      "prediction_counts": {
+        "supported": 1,
+        "partially_supported": 3,
+        "unsupported": 8
+      },
+      "confusion_matrix": {
+        "supported": {
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 0,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "partially_supported": {
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 2,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "unsupported": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 3,
+          "contradicted": 0,
+          "invalid_response": 0
+        },
+        "contradicted": {
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 3,
+          "contradicted": 0,
+          "invalid_response": 0
+        }
+      },
+      "per_class": {
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "reference_count": 3,
+          "predicted_count": 1
+        },
+        "partially_supported": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333,
+          "reference_count": 3,
+          "predicted_count": 3
+        },
+        "unsupported": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454,
+          "reference_count": 3,
+          "predicted_count": 8
+        },
+        "contradicted": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "reference_count": 3,
+          "predicted_count": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The reviewed pairs informed prompt revision and are development data, not held-out validation.",
+    "The reviewed sample was stratified by original judge predictions and has no unsupported or contradicted reference examples.",
+    "Original reviewed verdicts are saved results; current request protocol may differ from the original evaluator wrapper.",
+    "Both diagnostic variants use the same local model, decoding parameters and request protocol.",
+    "Synthetic controls are deliberately constructed examples, not human-annotated historical cases or a held-out test.",
+    "A unique schema-valid JSON object may be extracted from surrounding prose or Markdown; raw responses and parsing status are retained.",
+    "Invalid responses count as disagreements and are reported separately.",
+    "Three-class development macro-F1 and four-class diagnostic macro-F1 are not directly comparable.",
+    "No original evaluation metrics or production prompts were changed."
+  ]
+}
